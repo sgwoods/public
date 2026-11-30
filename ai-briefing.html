@@ -40,14 +40,28 @@
   <section class="panel">
     <h2>Current release</h2>
     <ul>
-      <li><b>v0.2.62-beta</b>, public code commit <code>1604f7ecb639</code> (2026-11-18T17:51:48Z)</li>
+      <li><b>v0.2.63-beta</b>, public code commit <code>01d1f49992bf</code> (2026-11-30T20:31:52Z)</li>
       <li>Latest edition: 2026-11-30 · 54 editions and 37 deep dives published</li>
-      <li>Status exported 2026-11-30T14:16:54Z by the project's own pipeline</li>
+      <li>Status exported 2026-11-30T20:32:00Z by the project's own pipeline</li>
     </ul>
   </section>
 
   <section class="panel">
     <h2>Release notes</h2>
+    <h3>v0.2.63-beta · 2026-11-30</h3>
+    <ul>
+      <li>Evening preflight probes <code>claude -p</code> with a one-word call and alerts (Mac notification + email) when it fails; the root cause of 11-22 → 11-30 was &quot;OAuth session expired and could not be refreshed&quot; — a <code>claude /login</code>.</li>
+      <li><b>Claude CLI tile on the status board</b>: when <code>claude -p</code> fails, the edition still ships degraded (mechanical selection, no editorial, no deep dive) and until now nothing said so. 11-22 → 11-29: every daily run failed its Claude stages (cost 0, &quot;stop_sequence&quot;: a login or usage-limit answer) and the alert never came. The error now carries the CLI&#x27;s own message instead of the JSON preamble.</li>
+      <li>Email send: the mail script gets 600 s (was 180: on 11-23 and 11-27 the site went live, the send &quot;timed out&quot; and the edition was never emailed); read calls are retried once; a send is never retried blind.</li>
+      <li>Status board and run queue read the clock in <code>schedule.timezone</code> (the Mac moved to Stockholm on 11-22: Home said &quot;no run today; due at 05:00&quot; at 07:50 local, and the queue&#x27;s morning window would have shifted by five hours). Record ages still use the Mac&#x27;s clock, which is what stamps them.</li>
+      <li>The overnight caffeinate window and the pmset wake schedule follow <code>schedule.timezone</code>, converted to the Mac&#x27;s own clock (awake until the cutoff + 45 min; wake 5 min before the first overnight slot): on 11-21 the Mac slept through the 05:00 Toronto run because both were written for a Toronto-clocked Mac. <code>./np --awake-until</code>.</li>
+      <li>Deep-dive draft email in the takes-email format (Steven, 11-20): the draft in the mail, section by section; two slots at the end, D (your take) and N (notes for the editor), each with an &quot;Add&quot; button that opens a reply; the one-page form with two boxes; the Google Doc kept (CarPlay: talk it through with Claude, which writes the Doc&#x27;s two sections). The morning run merges reply, form and Doc; the latest words win. Mail script: <code>takes</code> accepts D and N — deploy it after the release (Queue → deploy-mailer).</li>
+      <li>Run-queue tick watchdog: a tick that starts no job within 20 min (<code>runner.tick_max_minutes</code>) exits, so a hang on the network can no longer freeze the queue (11-20: frozen 10:14 → jobs deferred for good until a process kill).</li>
+      <li>A scheduled run due while the Mac is offline now waits up to 75 min for the network and starts the moment it is back (<code>schedule.wait_for_network_minutes</code>, was 10): on 11-20 three runs skipped and the edition was 4.5 h late.</li>
+      <li>Hold: a network error repeated every poll (11-18: four lines x 12) is logged once, then every tenth time.</li>
+      <li>Site check after a publish: when the site isn&#x27;t live because the connection dropped, wait for the network and check again before holding the email as &quot;not live&quot;.</li>
+      <li>Push timeout 35 min (was 20): real pushes took 12-15 min on hotel Wi-Fi. Name check skips &quot;AI-…&quot; compounds.</li>
+    </ul>
     <h3>v0.2.62-beta · 2026-11-18</h3>
     <ul>
       <li>Publish retries through a flaky connection: a push that fails is retried every 10 min for up to 2 h (<code>publish.retry_every_minutes</code>, <code>publish.retry_minutes</code>), waiting for DNS between tries, instead of leaving the edition for the next scheduled slot (11-17: the hotel Wi-Fi dropped exactly at the push; the edition went out 90 min late). A push still running after 20 min is cut and retried rather than holding the morning run.</li>
@@ -56,30 +70,6 @@
       <li>Morning check gets its own launchd agent (<code>./np service install morning</code>, or the Queue page&#x27;s service-install with kind <code>morning</code>): on 11-15 it never ran because it rode the daily agent, whose 05:00 instance was still holding the edition at 08:00 and launchd starts no second instance.</li>
       <li>Status board: the Runner tile allows the idle tick cadence (every ~20 min; 11-15/16 false alarms) and points a stuck runner at Control.</li>
       <li>A nightly rehearsal whose compare &quot;needs review&quot; is no longer reported as failed; it simply records no pass, so the next ship soaks.</li>
-    </ul>
-    <h3>v0.2.61-beta · 2026-11-14</h3>
-    <ul>
-      <li>Operations without Terminal (the Queue page, the status board), selection, the morning check, names.</li>
-      <li>Selection: how the day&#x27;s stories are chosen (review: docs/plans/selection-review-2026-11-13 in the project; the</li>
-      <li>14-day audit found the filter dropping legal-AI, robotics and deal items and the Nvidia governance story, 23 of 62</li>
-      <li>Must-read leads that were Bluesky posts, and no record of why anything was picked).</li>
-      <li>Name check in the listen check (Steven, 11-12: &quot;Huang&quot; read as &quot;H-wong&quot;, &quot;AMD&quot; as &quot;a, MD&quot;): names in the voiced script that the published episode&#x27;s transcript does not contain as written, with what was heard in their place (respelled words reported under their real spelling). Quality page: the last week&#x27;s candidates with an audition button (hear it with the current table) and an add box that writes pronunciations.yaml (guarded: approve before the next publish). Acronyms starting with A are spelled &quot;Ay-M-D&quot; by default unless the table or a short word list says otherwise.</li>
-      <li><code>schedule.timezone</code> (e.g. America/Toronto): the daily schedule, the takes cutoff and the morning check are read in that zone wherever the Mac is (Steven travelling, 11-11); the status board shows a Clock tile when the Mac&#x27;s zone differs. Empty = the Mac&#x27;s clock, as before. File timestamps stay in the Mac&#x27;s local time.</li>
-      <li>After a publish, the wait for the live site also waits for podcast.xml to carry the day&#x27;s episode and the MP3 to be served, so the as-published listen check never reads yesterday&#x27;s feed (the 11-14 race).</li>
-      <li>Subject line follows Must read 1: the first Top-of-mind bullet only while it is about Must read 1; when the fact check cut it (11-12: story 2 took the subject), Must read 1&#x27;s headline.</li>
-      <li>Special editions carry their real release time in both feeds (was a flat 18:00, which future-dated the 11-12 item).</li>
-      <li>System status board (Steven, 11-11): a &quot;System&quot; strip at the top of Home, one tile per link in the chain (Ingestion, Today&#x27;s run, Edition, Podcast, Slack, Runner, Release gate, Takes, Morning check, Special), green / amber / red with a timestamp, a one-line reason and the button that fixes it; headline &quot;All well as of HH:MM&quot; or &quot;N problems: …&quot;, also printed after the morning run (phone notification only when something is red). <code>./np health</code> (exit 1 if anything is red), <code>/api/health</code>. <code>pipeline/health.py</code>; nothing calls the network.</li>
-      <li>Dashboard → System → Queue: queue any run-queue job (ship, release, publish, send-held, takes-done, approve, correct, remaster, rescue-item, morning-check, rollback, tests, gate…) with its arguments as fields and a typed &quot;yes&quot; recorded as the approval — the end of Terminal pastes for jobs Claude cannot queue from the chat app.</li>
-      <li><code>./np morning --force</code> / recipe <code>morning-check</code>: re-run today by hand while the edition is held (rebuild regardless of the judgement call).</li>
-      <li>Filter prompt rewritten around an explicit KEEP list (research and capabilities incl. robotics and a lab&#x27;s own announcements, business value and incidents, legal AI, deals of any size, AI economics, the companies and people making the market incl. governance once it reaches a board or regulator, sovereign/Canadian/European, policy, tracked persons; &quot;when unsure, KEEP&quot;).</li>
-      <li>Fail-open before the model: publications (not social posts) from portfolio, follow-closely and configured beat sources (<code>filter_keep_flags/tiers/sources</code>), and any item with a deal amount, are never dropped by the model filter; only rule drops apply (duplicates, empty, excluded URLs). 102 of the last 1,658 drops would have passed.</li>
-      <li>A second look: Claude reviews the day&#x27;s model-dropped publication items once (<code>rescue</code>, cap 40) and rescues what an early-stage AI investor would want; rescued items are analysed with the rest.</li>
-      <li>Headline-only feeds (Sifted, Hugging Face, OpenAI news, TechCrunch) get their article read before the filter, through the local headless browser when the page needs JavaScript; the model judges the article, not an empty item.</li>
-      <li>Claude selects: after cluster, one call with the top 25 candidates (plus beat stories at importance ≥ 3), perspective and house views, yesterday&#x27;s edition; it returns the Must reads, Worth knowing and Money picks with a one-line reason each, the next five left out and why, and a note on the lead. Code keeps its guards (grounded, not sponsored, no post-only lead in Must read, per-source caps, fatigue, the capability slot and a portfolio/beat slot) and demotes rather than drops; the mechanical selector runs if the call fails.</li>
-      <li>Dashboard → Editions → Selection: per day, every pick with its reason and fate, what was left out, what the filter kept without the model, rescued, and dropped (model vs rule) — with a one-click rescue on any drop (<code>./np rescue DAY ID</code>, run-queue recipe <code>rescue-item</code>). The takes email gains a 5-line &quot;Left out today&quot;.</li>
-      <li>Morning check (08:00, on the daily agent&#x27;s tick, during the hold): a light fetch (feeds, Bluesky, X), the new items analysed, one Claude call on whether anything would displace the lead or enter the top three; if so the cutoff is extended 20 min, Steven is told, the edition is rebuilt and a fresh takes email goes out (the 11-12 Huang re-run, automated). <code>morning:</code> in config.yaml; off with <code>enabled: false</code>.</li>
-      <li>Listen check: a section not heard in the full transcript gets a second pass over its own time window before any alert; the alert says &quot;not heard by the check&quot; and asks for a listen first (11-14 false alarm after the sound logo). Sound-logo levels halved under speech.</li>
-      <li>Docs: ARCHITECTURE.md, FACT-CHECKING.md and DEEP-DIVES.md brought up to v0.2.60 (overnight analysis and nightly rehearsal, protected files and release merges, the current run-queue recipes, the accuracy audit before the takes email and its F1/F2 choices, the Pages build check, credential links, pronunciation, the technical deep-dive candidate); the daily-run, release-flow and run-queue diagrams no longer show the old clock windows.</li>
     </ul>
     <p><a href="https://sgwoods.github.io/ai-briefing/releases/index.html">All release notes</a></p>
   </section>
@@ -101,7 +91,7 @@
 
   <section class="panel" id="repository-freshness"
            data-project-freshness="ai-briefing"
-           data-source-commit="1604f7ecb639e374dea2d383ffa552b99318d494"
+           data-source-commit="01d1f49992bf62c18b3838cc601f2655fcb11c25"
            data-source-dirty="false" aria-live="polite">
     <h2>Repository freshness</h2>
     <p>See <a href="index.html#repository-activity">the latest hub observation</a>.
