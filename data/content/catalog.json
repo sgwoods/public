@@ -5354,7 +5354,7 @@
       "sha256": "ff9aaf6ae1e3399f2f6805108dec9d2604c9dc2137688f1362e0bceee6664fde"
     }
   ],
-  "evaluated_on": "2026-12-09",
+  "evaluated_on": "2026-12-10",
   "file_kinds": {
     "binary": 180,
     "code": 811,
@@ -5387,10 +5387,10 @@
     "CONTENT-INVENTORY.md"
   ],
   "outputs_sha256": {
-    "CONTENT-INVENTORY.md": "ba6661f6424356e4f13e5d451b6266d6b6bb28e897ce3b3e4463e5d6b4c2197f",
-    "data/content/artifacts.jsonl": "33f326cb6e2d6977d34ef68d57b048c9d2c3f3f1390273099a2d3697e27d7e3e",
-    "data/content/sources.json": "a35efc704d45950b6fe6e16ca69091a43ffb74c672ec11c768803572a75492bc",
-    "data/content/update-requests.json": "e125d8c792cd46116e22bbd3efbe60d111e2b62e51cdb404dd6fdb05501c2099"
+    "CONTENT-INVENTORY.md": "f11e37c2699e29bdb6bd4605a6c3996e0794f60659d5d05fb723d41b84b1ef5d",
+    "data/content/artifacts.jsonl": "e579dc114015d6a8aa308ee0aa972922b025491ab1ebb14942723254b965d155",
+    "data/content/sources.json": "d24e45c7fa94649145b23c05807bb5e56217aa8219ec3e1292b5bf9deb59656e",
+    "data/content/update-requests.json": "ff9ae98f5e60b984860e6b57a2a48e4793718a65e759a5462402c799755f6609"
   },
   "project_status_manifests": [
     "canberra-research/project-manifest.json",
@@ -5427,7 +5427,7 @@
   "schema_version": "1.0",
   "scope": "Every versioned regular file plus descriptors for the five generated inventory outputs; no ignored/untracked/private files or other repositories.",
   "source_records": 136,
-  "source_tree_sha256": "183e960d9c453c1b90d138c9369e79bdaeecebf90758a26e9df69f7a9c02ed17",
+  "source_tree_sha256": "ce200e809b712cb4f6083ab9e930cf85cfb1812131559b4427b8c3cc2e25e83e",
   "sources": "data/content/sources.json",
   "update_requests": "data/content/update-requests.json"
 }
