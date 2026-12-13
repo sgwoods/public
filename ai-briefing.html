@@ -40,15 +40,34 @@
   <section class="panel">
     <h2>Current release</h2>
     <ul>
-      <li><b>v0.2.63-beta</b>, public code commit <code>01d1f49992bf</code> (2026-11-30T20:31:52Z)</li>
+      <li><b>v0.2.64-beta</b>, public code commit <code>89a72cfce226</code> (2026-12-13T15:11:59Z)</li>
       <li>Latest edition: 2026-12-13 · 67 editions and 50 deep dives published</li>
       <li>Deep dive the same day: <a href="https://sgwoods.github.io/ai-briefing/2026-12-13/deep-dive/index.html">read or listen</a></li>
-      <li>Status exported 2026-12-13T14:07:01Z by the project's own pipeline</li>
+      <li>Status exported 2026-12-13T15:12:53Z by the project's own pipeline</li>
     </ul>
   </section>
 
   <section class="panel">
     <h2>Release notes</h2>
+    <h3>v0.2.64-beta · 2026-12-13</h3>
+    <ul>
+      <li>Network outages (12-01 → 12-08: no DNS on five mornings). Before the fetch the run resolves two known hosts (<code>network.check_hosts</code>). With no DNS the 05:00 run re-checks every 10 min until <code>network.wait_until</code> (07:30, schedule timezone); still down, the edition is built from the archive and only the owner is told (Mac notification and an action-needed email). Overnight runs and the 08:00 check skip the fetch instead. If more than half the web sources fail with network errors mid-fetch, the run waits 10 min and retries the failed ones once. All of it is on the run record (<code>network</code>, <code>limited</code>, <code>fetch.outage</code>) and never in the edition, email, site or podcast (Steven, 12-12). Replaces <code>schedule.wait_for_network_minutes</code>.</li>
+      <li>A run building from the archive because the network is down no longer also waits up to an hour for <code>claude -p</code>: it probes once and goes on (Steven, 12-13).</li>
+      <li>netguard: a failed DNS lookup is a <code>DNSError</code> (still refused, not cached) instead of &quot;BlockedURL: blocked non-public URL&quot;. Private, loopback and link-local addresses are blocked as before.</li>
+      <li>Source health leaves outage runs out (older ones found by the same &gt;50% test), so an outage morning no longer marks ~78 sources failing (89 → 11 on 12-02). The Ingestion tile says &quot;network outage&quot;.</li>
+      <li>X: x.yaml <code>skip:</code> lists handles never fetched (nor sent to the weekly digest), from <code>accounts:</code> or Steven&#x27;s lists.</li>
+      <li>Newsletters: optional <code>sender_name:</code> regex on the From display name, like <code>subject:</code>. TLDR dropped its &quot;TLDR&quot; subject prefix, so TLDR Tech had delivered 0 items in 14 days; TLDR AI and TLDR Tech are now told apart by &quot;TLDR AI&quot; and &quot;TLDR&quot;. AINews and Melanie Mitchell&#x27;s newsletter are <code>backup: true</code> (their web feeds carry them).</li>
+      <li>pronunciations.yaml is live content: off the protected list and committed with the run&#x27;s archive commit, so dashboard and operator edits in production are no longer left uncommitted.</li>
+      <li>Weekly pronunciation review (<code>pipeline/pronreview.py</code>, <code>./np pronounce review [DAYS]</code>, a section in the Saturday critic email): misheard names from the listen check, the speech lint tokens, prefix compounds the voice reads with a reduced prefix (&quot;pretraining&quot; said &quot;prih-training&quot;; Whisper hears both the same), and words the voice&#x27;s G2P doesn&#x27;t know, each with an example and, where possible, a proposed entry checked against the voice&#x27;s phonemes.</li>
+      <li>Working agreement (CLAUDE.md), docs/STATE.md hand-off, docs/SETUP.md; Steven&#x27;s files are edited by Claude on his OK.</li>
+      <li>Docs: DEEP-DIVES describes the daily dive&#x27;s sceptic interjections (<code>deepdive.interjections</code>); ARCHITECTURE notes the 120-second IMAP timeout (<code>email_sources.timeout_seconds</code>).</li>
+      <li>Daily deep dive: sceptic interjections (Steven, 12-10, &quot;let&#x27;s do the suggestion for the interjections&quot;). In the evidence and readings sections Michael, the briefing&#x27;s host, breaks in two or three times with the question a careful listener would ask and Bella answers; the other sections stay hers. Same two voices and checks as the Saturday flagship; the opener says &quot;Michael stays on to test the evidence&quot;; the written page shows the exchange with speaker labels. <code>deepdive.interjections</code> (enabled, sections, turns) switches it; the critic measures it.</li>
+      <li>Claude outage behaviour (11-22 → 11-30: eight editions shipped as 40-second podcast shells with no deep dive and no word to anyone). At the start of the Claude stages the run probes <code>claude -p</code> and waits for it (<code>llm.claude_code.wait_minutes</code> 60, every <code>retry_every_minutes</code> 10) before writing the edition without it, with a Mac notification and an &quot;Action needed&quot; email when it does. <b>Episode floor</b>: a script that kept no story section (or one, after model losses) is not voiced; the written edition still goes out, the podcast is held with a notification and an email, and <code>remaster DAY</code> fills it in. <b>No deep dive today</b> sends the same pair and puts the day&#x27;s topic back at the top of Up next; topics left &quot;scheduled&quot; for a day that had no deep dive are re-queued automatically (nine were stranded). Status board: the Podcast tile shows minutes and goes red for a held or sub-2-minute episode on a day with stories (with a Remaster button); new Deep dive tile.</li>
+      <li>Run queue: a second job queued in the same second gets its own id (<code>-2</code>, <code>-3</code>) instead of silently replacing the first (seven remasters queued in one loop had collapsed to one).</li>
+      <li>Docs: ARCHITECTURE, FACT-CHECKING and the daily-run diagram brought up to v0.2.63: schedule in Eastern via <code>schedule.timezone</code> (<code>clock.py</code>), stay-awake window and wake time, 75-min network wait, morning check agent, publish retries and push timeout, runner tick watchdog, <code>morning-check</code> and <code>rescue-item</code> recipes, A-acronym spelling, listen-check name candidates; the diagram shows Claude&#x27;s selection step.</li>
+      <li>Docs: ARCHITECTURE: the Claude CLI status tile and clock handling on the status board, email send wait and read retry, run-queue windows in <code>schedule.timezone</code>.</li>
+      <li>Docs: ARCHITECTURE and DEEP-DIVES for the Claude outage changes: the <code>claude -p</code> wait before the Claude stages, the evening preflight&#x27;s login probe, the episode floor, the Podcast and Deep dive tiles, missing and stranded deep dives back in Up next, and same-second run-queue ids.</li>
+    </ul>
     <h3>v0.2.63-beta · 2026-11-30</h3>
     <ul>
       <li>Evening preflight probes <code>claude -p</code> with a one-word call and alerts (Mac notification + email) when it fails; the root cause of 11-22 → 11-30 was &quot;OAuth session expired and could not be refreshed&quot; — a <code>claude /login</code>.</li>
@@ -62,15 +81,6 @@
       <li>Hold: a network error repeated every poll (11-18: four lines x 12) is logged once, then every tenth time.</li>
       <li>Site check after a publish: when the site isn&#x27;t live because the connection dropped, wait for the network and check again before holding the email as &quot;not live&quot;.</li>
       <li>Push timeout 35 min (was 20): real pushes took 12-15 min on hotel Wi-Fi. Name check skips &quot;AI-…&quot; compounds.</li>
-    </ul>
-    <h3>v0.2.62-beta · 2026-11-18</h3>
-    <ul>
-      <li>Publish retries through a flaky connection: a push that fails is retried every 10 min for up to 2 h (<code>publish.retry_every_minutes</code>, <code>publish.retry_minutes</code>), waiting for DNS between tries, instead of leaving the edition for the next scheduled slot (11-17: the hotel Wi-Fi dropped exactly at the push; the edition went out 90 min late). A push still running after 20 min is cut and retried rather than holding the morning run.</li>
-      <li><b>Fix: &quot;AI&quot; was being spelled &quot;Ay-I&quot; and voiced as &quot;I.I.&quot; (the 11-16 episode).</b> The A-acronym rule now covers 3-4 letters only and spells with spaces (&quot;Ay M D&quot;), the form the table already uses and the transcript hears right. The 11-16 episode is re-recorded (<code>remaster</code>).</li>
-      <li><code>schedule.timezone: America/Toronto</code> set: the schedule, takes cutoff and morning check follow Toronto while Steven travels.</li>
-      <li>Morning check gets its own launchd agent (<code>./np service install morning</code>, or the Queue page&#x27;s service-install with kind <code>morning</code>): on 11-15 it never ran because it rode the daily agent, whose 05:00 instance was still holding the edition at 08:00 and launchd starts no second instance.</li>
-      <li>Status board: the Runner tile allows the idle tick cadence (every ~20 min; 11-15/16 false alarms) and points a stuck runner at Control.</li>
-      <li>A nightly rehearsal whose compare &quot;needs review&quot; is no longer reported as failed; it simply records no pass, so the next ship soaks.</li>
     </ul>
     <p><a href="https://sgwoods.github.io/ai-briefing/releases/index.html">All release notes</a></p>
   </section>
@@ -92,7 +102,7 @@
 
   <section class="panel" id="repository-freshness"
            data-project-freshness="ai-briefing"
-           data-source-commit="01d1f49992bf62c18b3838cc601f2655fcb11c25"
+           data-source-commit="89a72cfce22672d6d09542b421f9e73528823556"
            data-source-dirty="false" aria-live="polite">
     <h2>Repository freshness</h2>
     <p>See <a href="index.html#repository-activity">the latest hub observation</a>.
