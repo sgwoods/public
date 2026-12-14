@@ -40,15 +40,21 @@
   <section class="panel">
     <h2>Current release</h2>
     <ul>
-      <li><b>v0.2.64-beta</b>, public code commit <code>89a72cfce226</code> (2026-12-13T15:11:59Z)</li>
+      <li><b>v0.2.65-beta</b>, public code commit <code>4794fda1a547</code> (2026-12-14T18:38:51Z)</li>
       <li>Latest edition: 2026-12-14 · 68 editions and 51 deep dives published</li>
       <li>Deep dive the same day: <a href="https://sgwoods.github.io/ai-briefing/2026-12-14/deep-dive/index.html">read or listen</a></li>
-      <li>Status exported 2026-12-14T14:20:08Z by the project's own pipeline</li>
+      <li>Status exported 2026-12-14T18:39:03Z by the project's own pipeline</li>
     </ul>
   </section>
 
   <section class="panel">
     <h2>Release notes</h2>
+    <h3>v0.2.65-beta · 2026-12-14</h3>
+    <ul>
+      <li>Slack: #cto-musings is read by the AI Briefing bot (<code>slack.channels</code>, id C02LG8YPU5V), not the Slack Connect user token, which had failed since 11-12 when the briefing workspace&#x27;s trial ended (<code>slack.enabled: false</code>; the code stays). A channel&#x27;s new <code>authors:</code> list keeps the owner&#x27;s links with the owner&#x27;s label (follow closely) and the owner&#x27;s words on a link as take candidates, as before; everyone else&#x27;s links stay plain shared links, posters never stored. <code>archive: true</code> keeps every post privately in <code>data/slack/&lt;channel&gt;/</code> for historical reviews (Steven, 12-14); <code>./np slack archive cto-musings all</code> backfills. Slack errors now say the real reason (looked up by id).</li>
+      <li>Morning check: no longer crashes when a new item carries a written critique (12-14: the 08:00 check failed with <code>&#x27;str&#x27; object has no attribute &#x27;get&#x27;</code> and judged nothing; the edition stood).</li>
+      <li>Deep dives: a <b>Brief for the editor</b> on every scheduled, queued or suggested topic (Steven, 12-13), not only when a topic is added. It is the topic&#x27;s angle (now up to 1,000 characters), carried into the writer prompt by <code>angle_for()</code> as before. Edit it in a box under each topic on the dashboard&#x27;s Deep dives page (with search hints) and on the email queue page (the evening note gains a &quot;✎ Brief the editor&quot; button). Or send it by email: <b>B: &lt;brief&gt;</b> in a reply to the evening note (or the draft email, or the one-page form) — the 15:30 draft reads the latest B for tomorrow and is written from it; a B after the draft makes the 05:00 run revise to follow it. Mail script: <code>dd</code> op <code>brief</code>, <code>takes</code> slot B, a <code>brief</code> column on the queue tab (deploy-mailer after the release).</li>
+    </ul>
     <h3>v0.2.64-beta · 2026-12-13</h3>
     <ul>
       <li>Network outages (12-01 → 12-08: no DNS on five mornings). Before the fetch the run resolves two known hosts (<code>network.check_hosts</code>). With no DNS the 05:00 run re-checks every 10 min until <code>network.wait_until</code> (07:30, schedule timezone); still down, the edition is built from the archive and only the owner is told (Mac notification and an action-needed email). Overnight runs and the 08:00 check skip the fetch instead. If more than half the web sources fail with network errors mid-fetch, the run waits 10 min and retries the failed ones once. All of it is on the run record (<code>network</code>, <code>limited</code>, <code>fetch.outage</code>) and never in the edition, email, site or podcast (Steven, 12-12). Replaces <code>schedule.wait_for_network_minutes</code>.</li>
@@ -67,20 +73,6 @@
       <li>Docs: ARCHITECTURE, FACT-CHECKING and the daily-run diagram brought up to v0.2.63: schedule in Eastern via <code>schedule.timezone</code> (<code>clock.py</code>), stay-awake window and wake time, 75-min network wait, morning check agent, publish retries and push timeout, runner tick watchdog, <code>morning-check</code> and <code>rescue-item</code> recipes, A-acronym spelling, listen-check name candidates; the diagram shows Claude&#x27;s selection step.</li>
       <li>Docs: ARCHITECTURE: the Claude CLI status tile and clock handling on the status board, email send wait and read retry, run-queue windows in <code>schedule.timezone</code>.</li>
       <li>Docs: ARCHITECTURE and DEEP-DIVES for the Claude outage changes: the <code>claude -p</code> wait before the Claude stages, the evening preflight&#x27;s login probe, the episode floor, the Podcast and Deep dive tiles, missing and stranded deep dives back in Up next, and same-second run-queue ids.</li>
-    </ul>
-    <h3>v0.2.63-beta · 2026-11-30</h3>
-    <ul>
-      <li>Evening preflight probes <code>claude -p</code> with a one-word call and alerts (Mac notification + email) when it fails; the root cause of 11-22 → 11-30 was &quot;OAuth session expired and could not be refreshed&quot; — a <code>claude /login</code>.</li>
-      <li><b>Claude CLI tile on the status board</b>: when <code>claude -p</code> fails, the edition still ships degraded (mechanical selection, no editorial, no deep dive) and until now nothing said so. 11-22 → 11-29: every daily run failed its Claude stages (cost 0, &quot;stop_sequence&quot;: a login or usage-limit answer) and the alert never came. The error now carries the CLI&#x27;s own message instead of the JSON preamble.</li>
-      <li>Email send: the mail script gets 600 s (was 180: on 11-23 and 11-27 the site went live, the send &quot;timed out&quot; and the edition was never emailed); read calls are retried once; a send is never retried blind.</li>
-      <li>Status board and run queue read the clock in <code>schedule.timezone</code> (the Mac moved to Stockholm on 11-22: Home said &quot;no run today; due at 05:00&quot; at 07:50 local, and the queue&#x27;s morning window would have shifted by five hours). Record ages still use the Mac&#x27;s clock, which is what stamps them.</li>
-      <li>The overnight caffeinate window and the pmset wake schedule follow <code>schedule.timezone</code>, converted to the Mac&#x27;s own clock (awake until the cutoff + 45 min; wake 5 min before the first overnight slot): on 11-21 the Mac slept through the 05:00 Toronto run because both were written for a Toronto-clocked Mac. <code>./np --awake-until</code>.</li>
-      <li>Deep-dive draft email in the takes-email format (Steven, 11-20): the draft in the mail, section by section; two slots at the end, D (your take) and N (notes for the editor), each with an &quot;Add&quot; button that opens a reply; the one-page form with two boxes; the Google Doc kept (CarPlay: talk it through with Claude, which writes the Doc&#x27;s two sections). The morning run merges reply, form and Doc; the latest words win. Mail script: <code>takes</code> accepts D and N — deploy it after the release (Queue → deploy-mailer).</li>
-      <li>Run-queue tick watchdog: a tick that starts no job within 20 min (<code>runner.tick_max_minutes</code>) exits, so a hang on the network can no longer freeze the queue (11-20: frozen 10:14 → jobs deferred for good until a process kill).</li>
-      <li>A scheduled run due while the Mac is offline now waits up to 75 min for the network and starts the moment it is back (<code>schedule.wait_for_network_minutes</code>, was 10): on 11-20 three runs skipped and the edition was 4.5 h late.</li>
-      <li>Hold: a network error repeated every poll (11-18: four lines x 12) is logged once, then every tenth time.</li>
-      <li>Site check after a publish: when the site isn&#x27;t live because the connection dropped, wait for the network and check again before holding the email as &quot;not live&quot;.</li>
-      <li>Push timeout 35 min (was 20): real pushes took 12-15 min on hotel Wi-Fi. Name check skips &quot;AI-…&quot; compounds.</li>
     </ul>
     <p><a href="https://sgwoods.github.io/ai-briefing/releases/index.html">All release notes</a></p>
   </section>
@@ -102,7 +94,7 @@
 
   <section class="panel" id="repository-freshness"
            data-project-freshness="ai-briefing"
-           data-source-commit="89a72cfce22672d6d09542b421f9e73528823556"
+           data-source-commit="4794fda1a547a61473eabeac2f7182bfe1a71bfc"
            data-source-dirty="false" aria-live="polite">
     <h2>Repository freshness</h2>
     <p>See <a href="index.html#repository-activity">the latest hub observation</a>.
