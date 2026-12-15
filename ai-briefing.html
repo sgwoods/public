@@ -40,38 +40,47 @@
   <section class="panel">
     <h2>Current release</h2>
     <ul>
-      <li><b>v0.2.66-beta</b>, public code commit <code>e1d8a8790d77</code> (2026-12-14T23:19:10Z)</li>
+      <li><b>v0.2.67-beta</b>, public code commit <code>c2dd443d73e0</code> (2026-12-15T18:47:00Z)</li>
       <li>Latest edition: 2026-12-15 · 69 editions and 52 deep dives published</li>
       <li>Deep dive the same day: <a href="https://sgwoods.github.io/ai-briefing/2026-12-15/deep-dive/index.html">read or listen</a></li>
-      <li>Status exported 2026-12-15T14:04:50Z by the project's own pipeline</li>
+      <li>Status exported 2026-12-15T18:47:13Z by the project's own pipeline</li>
     </ul>
   </section>
 
   <section class="panel">
     <h2>Release notes</h2>
+    <h3>v0.2.67-beta · 2026-12-15</h3>
+    <ul>
+      <li>Owner&#x27;s name and opinions</li>
+      <li>Privacy: Slack channel names and ids</li>
+      <li>Public code repo refresh</li>
+      <li>One email at 15:30: the deep-dive draft with the editor&#x27;s note</li>
+      <li>Written edition: word cap, long sentences, links</li>
+      <li>Deep dive &quot;why today&quot; within 7 days</li>
+      <li>Spoken craft</li>
+      <li>Source yield report</li>
+      <li>Missing-edition watchdog</li>
+      <li>Wall clocks on every network read</li>
+      <li>Fidelity gate and headline check</li>
+      <li>Watchlist gate: what each company does</li>
+      <li>Hub contract check</li>
+      <li>and 1 more change</li>
+    </ul>
     <h3>v0.2.66-beta · 2026-12-14</h3>
     <ul>
-      <li><b>Podcast downloads</b> (Steven, 12-14): podcast apps fetch episodes straight from GitHub Pages, which keeps no logs, so the feed&#x27;s enclosures now go through OP3 (op3.dev, free and open), which counts the download and redirects to the MP3 (<code>podcast.downloads: op3</code>; production only). The listen check fetches the MP3 directly.</li>
-      <li>Slack links to the edition carry <code>?utm_source=slack</code>, so clicks from the channel show as such (Steven, 12-14).</li>
-      <li>Email links to the reader&#x27;s own edition carry <code>?utm_source=email</code>, so GoatCounter tells email readers from others; the share links stay plain. The weekly report shows site visits by source (Steven, 12-14: some read in the Slack channel, some by podcast).</li>
-      <li><b>Dashboard: readers first</b> (Steven, 12-14: &quot;keep the dashboard increasingly focused on quality, usage, feedback and engagement&quot;). A new Readers page (/readers) puts the last 7 days beside the 7 before: emails sent, active subscribers, joined, left, sign-ups not yet confirmed, reader replies (their triage summary only), star ratings, Slack reactions and replies, site views and plays, and editions passing every check, from the weekly report&#x27;s numbers (<code>weekly.compare</code>). The live counts are kept 15 minutes. Today opens with the same numbers as a strip linking to Readers, Quality and Feedback, above the system tiles, and never waits on a live call. The Readers menu (Readers, Subscribers, Campaigns, Feedback, Quality) now comes first after Today.</li>
-      <li><b>Site analytics</b> (Steven, 12-14): GoatCounter (free, no cookies) counts page views on the public site and plays of its audio players as events (<code>analytics.goatcounter.code: ai-newsletter</code>; production pages only, never previews). The weekly report reads views and plays with a read-only token (<code>GOATCOUNTER_TOKEN</code>). Podcast apps download from the feed and are not counted.</li>
-      <li><b>Weekly report</b> (Steven, 12-14: &quot;one weekly email saturday am including quality and critic and metrics&quot;). The Saturday critic email now carries the week&#x27;s numbers (<code>pipeline/weekly.py</code>): emails sent, subscribers (joined, left, not yet confirmed), reader replies, star ratings, Slack reactions and replies on the bot&#x27;s posts, site visits (GoatCounter, pending sign-up), the quality scorecard and the checks missed most, sources dead all week, and links to the dashboard&#x27;s Quality, Feedback, Subscribers, Sources, Watchlist and Deep dives pages. A week with no critic result still gets the numbers: the daily run sends them on Saturday after the edition&#x27;s email (<code>weekly_report:</code> in config.yaml).</li>
-      <li>Feedback: copies of one reply count once (&quot;duplicate&quot;) and the editor&#x27;s own W:/D:/B: replies are takes (&quot;take&quot;), not reader feedback (<code>feedback.tidy</code>, run at every fetch). On 12-14 that marked 3 copies and 2 takes.</li>
-      <li>Pronunciations fixed automatically (Steven, 12-12 to 12-14; <code>pipeline/pronauto.py</code>). Before voicing the edition and the deep dive, prefix compounds written solid (&quot;pretraining&quot; → &quot;pre-training&quot;) are added to pronunciations.yaml when the voice&#x27;s dictionary (misaki) verifies them, under a dated comment, and that same voicing uses them (&quot;pronunciation: auto-added …&quot; in the log and on the run record). Unknown words that split into two known words (&quot;Anyscale&quot; → &quot;Any-scale&quot;) are proposals only, never written before voicing: misaki can&#x27;t tell a wrong guess from a right one (Microsoft is said right as it is). After the email, up to 8 of the week&#x27;s remaining unknown names and split proposals a day are researched by Claude with web search: sourced answers whose page loads are added with the source, &quot;fine&quot; ones are recorded, the rest become numbered questions in the Saturday critic email, which also lists the week&#x27;s automatic and researched entries. Decisions in <code>data/pronunciation/decisions.jsonl</code> (nothing researched twice; a deleted auto entry stays deleted). <code>./np pronounce auto [DAY] [--dry] [--no-research]</code>; config <code>pronunciation:</code> (auto, research, research_max) and the <code>pronounce</code> llm stage.</li>
-      <li>Speech: a table entry no longer replaces text inside <code>[word](/phonemes/)</code> markup, so a shorter entry can&#x27;t nest inside a longer one&#x27;s markup (12-14: &quot;Marietje Schaake&quot; and &quot;Schaake&quot; gave <code>[[Schaake](/…/)](/…/)</code>).</li>
-      <li><b>Public names in the code export</b> (Steven, 12-14: &quot;names of companies and founders are fine if they are in the public domain&quot;). owner.yaml <code>export_public</code> lists names the export scan lets through; the fund, relations and private-network people stay private. The watchlist relevance tests are now exported, minus Atlas (no public site).</li>
-      <li><b>Not relevant, and why</b> (Steven, 12-14: the evening note&#x27;s watchlist mentions for Ranger, Modem, Motion, Atlas and Vessel, and yacht and cruise stories for a name without qualifiers, were other things with the same name). Every deep-dive suggestion and watchlist mention in the evening note has a &quot;✕ Not relevant&quot; button; it opens the email queue page, which always asks &quot;Why? e.g. a different company with the same name&quot; (optional). The same box is on the queue page and on the dashboard&#x27;s Deep dives and Watchlist pages. A suggestion is dismissed; a mention is hidden from the note and the dashboard. Every mark goes to <code>data/feedback/not-relevant.jsonl</code> (<code>pipeline/notrelevant.py</code>); clicks from email apply at the next run (<code>deepdive.apply_remote</code>, op <code>irrelevant</code>).</li>
-      <li>Watchlist news: Google News and GDELT headlines now go through the company&#x27;s qualifiers and startup cues (title plus the description or the address&#x27;s words), as archive items always did; before, only the name in the headline was needed. Common-word names (qualifiers, or no query and a dictionary word) then pass a local-model gate (<code>pipeline/watchgate.py</code>, llm.local, qwen3:30b): &quot;Is this headline about &lt;company&gt;, &lt;one line&gt;?&quot;, with Steven&#x27;s latest not-relevant marks for that company (and his reasons) as no&#x27;s and earlier kept mentions as yes&#x27;s. The no&#x27;s are dropped and logged to <code>data/watchlist/gated.jsonl</code>; verdicts are cached by url; at most 40 calls a run (<code>watchlist.gate_max_calls</code>); <code>watchlist.gate: false</code> turns it off; if the local model is down, headlines pass. On the ten false headlines of 12-02 to 12-14 the qualifiers alone drop 7; the gate drops the other 3. Known weakness: a generic startup cue anywhere near the name counts (&quot;Andrew Ranger MP on concerns over cuts to youth employment funding&quot; passes the qualifiers on &quot;funding&quot;), so for those only the gate helps.</li>
-      <li>Deep-dive suggestions: the pick prompt lists the latest 20 suggestions Steven marked not relevant, with his reasons.</li>
-      <li>Weekly critic email: &quot;Marked not relevant this week&quot;, grouped by company, with a proposed watchlist.yaml change (query exclusions, a qualifier) for any company marked twice or more, as text for Steven&#x27;s OK; nothing writes it.</li>
-      <li><b>Deploy the mail script at ship</b> (Code.gs: the <code>dd</code> action&#x27;s <code>irrelevant</code> op and the queue page&#x27;s why box): Queue → deploy-mailer.</li>
-    </ul>
-    <h3>v0.2.65-beta · 2026-12-14</h3>
-    <ul>
-      <li>Slack: #cto-musings is read by the AI Briefing bot (<code>slack.channels</code>, id C02LG8YPU5V), not the Slack Connect user token, which had failed since 11-12 when the briefing workspace&#x27;s trial ended (<code>slack.enabled: false</code>; the code stays). A channel&#x27;s new <code>authors:</code> list keeps the owner&#x27;s links with the owner&#x27;s label (follow closely) and the owner&#x27;s words on a link as take candidates, as before; everyone else&#x27;s links stay plain shared links, posters never stored. <code>archive: true</code> keeps every post privately in <code>data/slack/&lt;channel&gt;/</code> for historical reviews (Steven, 12-14); <code>./np slack archive cto-musings all</code> backfills. Slack errors now say the real reason (looked up by id).</li>
-      <li>Morning check: no longer crashes when a new item carries a written critique (12-14: the 08:00 check failed with <code>&#x27;str&#x27; object has no attribute &#x27;get&#x27;</code> and judged nothing; the edition stood).</li>
-      <li>Deep dives: a <b>Brief for the editor</b> on every scheduled, queued or suggested topic (Steven, 12-13), not only when a topic is added. It is the topic&#x27;s angle (now up to 1,000 characters), carried into the writer prompt by <code>angle_for()</code> as before. Edit it in a box under each topic on the dashboard&#x27;s Deep dives page (with search hints) and on the email queue page (the evening note gains a &quot;✎ Brief the editor&quot; button). Or send it by email: <b>B: &lt;brief&gt;</b> in a reply to the evening note (or the draft email, or the one-page form) — the 15:30 draft reads the latest B for tomorrow and is written from it; a B after the draft makes the 05:00 run revise to follow it. Mail script: <code>dd</code> op <code>brief</code>, <code>takes</code> slot B, a <code>brief</code> column on the queue tab (deploy-mailer after the release).</li>
+      <li>Podcast downloads</li>
+      <li>Dashboard: readers first</li>
+      <li>Site analytics</li>
+      <li>Weekly report</li>
+      <li>Feedback</li>
+      <li>Speech</li>
+      <li>Public names in the code export</li>
+      <li>Not relevant, and why</li>
+      <li>Watchlist news</li>
+      <li>Deep-dive suggestions</li>
+      <li>Weekly critic email</li>
+      <li>Deploy the mail script at ship</li>
+      <li>and 3 more changes</li>
     </ul>
     <p><a href="https://sgwoods.github.io/ai-briefing/releases/index.html">All release notes</a></p>
   </section>
@@ -93,7 +102,7 @@
 
   <section class="panel" id="repository-freshness"
            data-project-freshness="ai-briefing"
-           data-source-commit="e1d8a8790d77ad7d9b6e412a13c1677cf372c914"
+           data-source-commit="c2dd443d73e07f711d9e1577a9ea95f614d8d925"
            data-source-dirty="false" aria-live="polite">
     <h2>Repository freshness</h2>
     <p>See <a href="index.html#repository-activity">the latest hub observation</a>.
