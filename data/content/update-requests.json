@@ -1,6 +1,6 @@
 {
-  "catalog_source_tree_sha256": "fea06e16429e89fc67a19111dae983ac50b85414f6f22e4fd8daf6cc1e83a5b4",
-  "evaluated_on": "2026-12-16",
+  "catalog_source_tree_sha256": "4d2c2772088620595127431cefd04696de48c3c10db72bf77995008a7c770aae",
+  "evaluated_on": "2026-12-17",
   "requests": [
     {
       "automatic_fetch": false,
