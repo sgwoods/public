@@ -1,6 +1,6 @@
 # Public Repo Operating Model
 
-Updated: `2026-10-27`
+Updated: `2026-12-26`
 
 This file defines the intended ongoing role of `sgwoods/public`.
 
@@ -88,6 +88,15 @@ The standalone repo may publish selected outputs into `public`, but it should on
 - any intentionally owned exported artifacts for that project
 
 It should not directly edit shared homepage presentation logic.
+
+Approved working-volume reports use the separate aggregate-only
+`data/activity/<project_id>.json` interface. The owner's private reporting broker
+may supply explicitly approved reports and existing private-summary metadata;
+its source mappings, histories and credentials never enter this repository or
+its workflow. This does not transfer ownership of release facts or authorize
+discovered private projects to appear publicly. See
+[the working-activity contract](WORKING-ACTIVITY-INTERFACE.md) and
+[the private-summary contract](PRIVATE-PROJECT-STATUS.md).
 
 ### 3. Shared-public subprojects
 

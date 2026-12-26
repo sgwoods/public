@@ -4,8 +4,10 @@ The homepage tracks 16 project summaries after the October 22 follow-up: six
 public software/publication projects, seven shared archive projects, and three
 private summaries. Windigo is the former generic confidential entry, not another
 project. Kanban is excluded. Public activity charts cover 13 source/archive
-projects. Private cards separately show approved fixed-window aggregate reports,
-not a combined or rolling chart. These are different counts for different purposes.
+projects. Nine software projects now also have approved 28-day working-volume
+charts, including the three private summaries. The seven archives retain their
+public-content charts. Private cards separately show approved fixed-window
+default-branch metadata. These are different counts for different purposes.
 
 ## Two Activity Views
 
@@ -21,11 +23,14 @@ are distinct categories. Missing reports are N/A, not zero. Never add these coun
 to the public charts, since the same work can occur in both. Each row has its own
 window and check time; uncommitted edits and hours are not counted.
 
-The initial AI Briefing baseline contains 391 unclassified commits across October
+The initial AI Briefing baseline contained 391 unclassified commits across October
 5-22, using Toronto dates. It is not 391 verified code changes or an installed
-automatic exporter. Aurora, Star Swarm, and other software projects
-await source-owned reports. Private projects' earlier fixed-window metadata cards
-cannot be converted into invented daily histories. Firstmate has no separate
+automatic exporter. The December 26 owner-side broker replaces that stale
+baseline with measured mapped GitHub history for all nine software projects.
+Actual unpushed or other-machine working lanes remain outside that measurement;
+zero remote commits cannot establish no coding. Private projects' earlier
+fixed-window metadata cards were not converted into invented daily histories.
+Firstmate has no separate
 portfolio or working-report entry. Its repository and agent-state backups are
 not proxies for Star Swarm's coding activity.
 
@@ -76,6 +81,8 @@ of unauthenticated GitHub requests.
   default, private repositories, and local uncommitted work are outside these public series.
 - A completed successful history request with no commits is zero. Missing,
   failed, incompatible, or insufficient-window history is **Unavailable/N/A**.
+  Completed historical buckets require coverage through their end, not merely
+  their start; only the current day/week may be partial through its check time.
   Partial series are never presented as a complete total. Prior evidence is
   retained on failure, and the refresh reports failure visibly.
 
@@ -87,8 +94,12 @@ priority decisions use [the portfolio overview](PROJECT-SUITE-OVERVIEW.md).
 Private summaries follow [PRIVATE-PROJECT-STATUS.md](PRIVATE-PROJECT-STATUS.md).
 Their initial owner-authorized review publishes aggregate counts and dates only,
 never private source histories. A fixed-window zero does not rule out local or
-other-branch work. No private release was verified. Source-owned sanitized exports
-are the next setup step; daily public checks do not refresh these private reports.
+other-branch work. No private release was verified. The approved private owner-side
+broker now refreshes the existing three metadata summaries and aggregate working
+reports six-hourly when the owner's Mac, Codex and authenticated access are
+available. Daily public checks cannot read private sources or refresh those
+reports. Checks older than 48 hours warn explicitly; failed checks retain the
+last good report without advancing its date.
 
 ## Checks
 
