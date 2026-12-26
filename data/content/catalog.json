@@ -5357,7 +5357,7 @@
   "evaluated_on": "2026-12-26",
   "file_kinds": {
     "binary": 180,
-    "code": 811,
+    "code": 812,
     "compressed_archive": 253,
     "generated_inventory": 5,
     "html": 467,
@@ -5366,13 +5366,13 @@
     "legacy_text": 807,
     "pdf": 45,
     "recording": 2,
-    "structured_data": 62,
-    "text": 228
+    "structured_data": 70,
+    "text": 229
   },
   "handoff": "IMAC-CONTENT-HANDOFF.md",
   "human_overview": "CONTENT-INVENTORY.md",
-  "indexed_paths": 3284,
-  "input_files": 3279,
+  "indexed_paths": 3294,
+  "input_files": 3289,
   "operating_model": {
     "other_machines": "consume_approved_content_and_request_updates",
     "private_production": "maintainer_controlled_private_staging_only",
@@ -5387,10 +5387,10 @@
     "CONTENT-INVENTORY.md"
   ],
   "outputs_sha256": {
-    "CONTENT-INVENTORY.md": "f86b02ace884f826df59d556d22b330c4346997561b25518ed4df378e8329d8f",
-    "data/content/artifacts.jsonl": "0ec8e428fed1de0f2658e146a94a79a5223ad946e61b43866eac6421f2a389ff",
+    "CONTENT-INVENTORY.md": "9435a6c1ce3d6a9a4b4c6e08597dca7f1b2b4771f3b381d0667f16601fa986c7",
+    "data/content/artifacts.jsonl": "ea26b6c09151883da83e7996740f35c096d4533a27452b275fdd1601ddbc5248",
     "data/content/sources.json": "6290107f2fcdd1edc9313549ee90a140d49425ac5b57757a7b542c07a5eb94c5",
-    "data/content/update-requests.json": "5158b80eb120913420b9a19357ebd22f2a7c58875b3903fb9ed79188fed20fe0"
+    "data/content/update-requests.json": "ceb4644f2bbcf23cadef12bde9347892a31651d0984955511b978f94234a5f81"
   },
   "project_status_manifests": [
     "canberra-research/project-manifest.json",
@@ -5427,7 +5427,7 @@
   "schema_version": "1.0",
   "scope": "Every versioned regular file plus descriptors for the five generated inventory outputs; no ignored/untracked/private files or other repositories.",
   "source_records": 136,
-  "source_tree_sha256": "a15793f59aa36ca205405481db71db789d29a9f0b8be226109cf0d9fe78a5a29",
+  "source_tree_sha256": "6b5f8ff9a3c2dbb48f94d8136dbce56060d1a2e096d6eb7c3c645e72a19daabc",
   "sources": "data/content/sources.json",
   "update_requests": "data/content/update-requests.json"
 }
