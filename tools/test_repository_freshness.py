@@ -54,7 +54,7 @@ class ProjectPageFreshnessTests(unittest.TestCase):
         self.assertIn("not yet completed a successful repository check", output)
         self.assertNotIn("October 12", output)
         output = render_freshness(self.payload, dict(self.observation, checked_at="2026-10-03T19:00:00Z"), self.now)
-        self.assertIn("over eight days old", output)
+        self.assertIn("over 48 hours old", output)
 
     def test_render_preserves_project_labels_and_escapes_observed_fields(self):
         payload = dict(self.payload, display_name="Test", repo_url="https://github.com/example/test",

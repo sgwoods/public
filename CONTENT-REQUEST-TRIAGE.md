@@ -4,11 +4,11 @@ Current cycle: [Text-first recovery and review gates](CONTENT-TEXT-RECOVERY.md).
 
 Generated from `data/content/request-triage.json`; change that reviewed decision register, not this report.
 
-Reviewed: **2026-10-27**. Baseline: **57 signals**, pinned to `68b94d9b7178a5e2a9a248a2ac7d804d2ef74f8d`.
+Reviewed: **2026-12-26**. Baseline: **57 signals**, pinned to `68b94d9b7178a5e2a9a248a2ac7d804d2ef74f8d`.
 
 **26 deferred**; **1 quarantined**; **23 ready**; **7 resolved**.
 
-Text-first recovery and parallel work approved by Steven. No existing private transcript is known; local Riddick ASR production is tracked separately and is not a reviewed/public transcript. Three private paper-reading copies were produced. A wrong-speaker video association was removed, a short promo/date misclassification corrected, and the 2017 joint presentation verified. Search-only outreach policy and LinkedIn deferral are explicit. Source approval/release labels remain unchanged; no raw transcript or reading text is published.
+December 26 portfolio/reporting audit retained the prior text-first decisions and privacy boundaries and triaged five newly due current-profile review signals. Existing private production remains unreviewed; source approval, identity and release labels are unchanged. No outreach, raw text publication or new external verification is asserted by this triage.
 
 This is a dated triage, not a daily re-review or a claim that all gaps are closed. New signals and reopened resolutions are reported by `python3 tools/triage_content_requests.py status`. The generated signal queue remains separate.
 
@@ -174,6 +174,14 @@ Effort: Defer; approximately 10-20 minutes for private identity/duration review 
 
 Stop gate: Do not spend transcription/review effort or infer speaker identity from its filename.
 
+### 12. Bounded current-profile reviews
+
+5 baseline signals. Keep changeable profiles honest without treating old historical publications as expired.
+
+Effort: One bounded public-source review batch; no outreach or authenticated scraping.. Next: Review each due public profile, preserve a safe dated check record and reconcile only verified changes. Retain the prior capture on failure.
+
+Stop gate: Stop at blocked access, identity ambiguity or a request for private/account data; report the gate rather than advancing the external-check date..
+
 ## Unsent Organizer Questions
 
 Drafts only. No recipient has been contacted, no private artifact attached and no contact detail inferred. Steven must approve outreach and its sender/channel first.
@@ -265,6 +273,11 @@ Source approval/status is unchanged. A reused capture resolves a copy-discovery 
 These are additional signals introduced after the pinned baseline, not silent rewrites of its original request identities.
 
 - `61c003acde1ccfede5f8` / `steven-woods-research/src-steven-2023-uwaterloo-entrepreneurship-impact`: **deferred** (recording_link_gap). Steven's official event listing has no verified recording after removing Natalie Gordon's video. Public searching only; keep the future Math Innovation contact route, do not contact anyone.
+- `1bae03787052bcf1a937` / `sei-pittsburgh-research/src-sei-current-steve-woods-author-profile`: **ready** (external_review_due). Current-profile review is due. Perform a bounded public-source check and record actual dated evidence; an existing capture or a fresh render does not renew verification.
+- `4281377f58a46acb9f6f` / `steven-woods-research/src-steven-current-inovia-team-profile`: **ready** (external_review_due). Current-profile review is due. Perform a bounded public-source check and record actual dated evidence; an existing capture or a fresh render does not renew verification.
+- `6ee4f661b4492e13dab8` / `steven-woods-research/src-steven-current-about-me-profile`: **ready** (external_review_due). Current-profile review is due. Perform a bounded public-source check and record actual dated evidence; an existing capture or a fresh render does not renew verification.
+- `9ea50061bfdf6927d95f` / `steven-woods-research/src-steven-current-bio-link`: **ready** (external_review_due). Current-profile review is due. Perform a bounded public-source check and record actual dated evidence; an existing capture or a fresh render does not renew verification.
+- `b464425ab9c2c432ab1b` / `sei-pittsburgh-research/src-sei-current-jeromy-carriere-author-profile`: **ready** (external_review_due). Current-profile review is due. Perform a bounded public-source check and record actual dated evidence; an existing capture or a fresh render does not renew verification.
 
 ## Maintenance
 

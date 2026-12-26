@@ -18,8 +18,8 @@ def render_freshness(payload, observation=None, now=None):
             + html.escape(format_local_datetime(checked_at)) + ' (America/Toronto)</time>.'
         )
         now = now or datetime.now(timezone.utc)
-        if now - checked_at > timedelta(days=8):
-            messages.append("This observation is over eight days old; another check is needed.")
+        if now - checked_at > timedelta(hours=48):
+            messages.append("This observation is over 48 hours old; another check is needed.")
     else:
         messages.append("The hub has not yet completed a successful repository check for this page.")
 

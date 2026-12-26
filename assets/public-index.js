@@ -1,5 +1,6 @@
 (() => {
     const SITE_TZ = "America/Toronto";
+    const OBSERVATION_MAX_AGE_MS = 48 * 60 * 60 * 1000;
 
     function parseJsonScript(id) {
         const node = document.getElementById(id);
@@ -145,7 +146,7 @@
             .replaceAll('"', "&quot;");
     }
 
-    function sourceComparison(project, observation) {
+    function sourceComparison(project, observation, now = Date.now()) {
         if (!observation || observation.state === "not_observed") return "No public repository observation";
         if (observation.state === "check_failed") return "Check failed; previous observation retained";
         if (project.source_dirty) return "Export included uncommitted changes; review source";
@@ -156,8 +157,8 @@
             dirty_snapshot: "Export included uncommitted changes", newer_commit: "Newer than reported snapshot",
             legacy_unverified: "Commit identity unavailable", awaiting_export: "Awaiting first published export",
         };
-        const stale = Date.now() - Date.parse(observation.checked_at) > 8 * 86400000;
-        return (labels[observation.state] || "Comparison unavailable") + (stale ? " (check over eight days old)" : "");
+        const stale = now - Date.parse(observation.checked_at) > OBSERVATION_MAX_AGE_MS;
+        return (labels[observation.state] || "Comparison unavailable") + (stale ? " (check over 48 hours old)" : "");
     }
 
     function renderProjectCard(project, observation) {
@@ -208,13 +209,13 @@
                 </article>`;
     }
 
-    function privateDetails(metadata) {
+    function privateDetails(metadata, now = Date.now()) {
         const date = (value) => value ? formatLocalDateTime(value) : "Not reported";
         const activity = metadata.activity;
         return [
             ["Visibility", "Private code and data; approved summary only"],
             ["Metadata checked", date(metadata.checked_at)],
-            ["Metadata freshness", Date.now() - Date.parse(metadata.checked_at) > 8 * 86400000 ? "Report over eight days old; review needed" : "Recorded metadata check; not a live repository check"],
+            ["Metadata freshness", now - Date.parse(metadata.checked_at) > OBSERVATION_MAX_AGE_MS ? "Report over 48 hours old; review needed" : "Recorded metadata check; not a live repository check"],
             ["Report basis", metadata.report_basis],
             ["Default-branch commit date", date(metadata.last_default_branch_commit_at)],
             ["Release", metadata.release_version ? `${metadata.release_version}; ${date(metadata.released_at)}` : "Not verified; no release claimed"],
@@ -327,16 +328,21 @@
         return counts;
     }
 
-    function countsForProject(project, row, bucketStarts, bucketEnds) {
+    function countsForProject(project, row, bucketStarts, bucketEnds, now = Date.now()) {
         const unavailable = bucketStarts.map(() => null);
         if (!row || row.state !== "ok" || row.repo !== project.repo ||
             JSON.stringify(row.paths) !== JSON.stringify(project.paths) ||
             JSON.stringify(row.exclude_paths || []) !== JSON.stringify(project.exclude_paths || [])) return unavailable;
         const dates = new Map(row.commits.map((commit) => [commit.sha, new Date(commit.date)]));
         const counts = bucketCounts([...dates.values()], bucketStarts, bucketEnds);
-        return counts.map((count, index) =>
-            Date.parse(row.window_start) <= bucketStarts[index].getTime() && Date.parse(row.checked_at) >= bucketStarts[index].getTime()
-                ? count : null);
+        return counts.map((count, index) => {
+            const start = bucketStarts[index].getTime();
+            const end = bucketEnds[index].getTime();
+            // Only the current period may be partial through its recorded check time.
+            const requiredEnd = end <= now ? end : start;
+            return start <= now && Date.parse(row.window_start) <= start && Date.parse(row.checked_at) >= requiredEnd
+                ? count : null;
+        });
     }
 
     function renderActivityData(chart, config, weeks, message) {
@@ -474,9 +480,9 @@
             const checks = config.projects.map((project) => snapshot.projects[project.project_id]?.checked_at).filter(Boolean).sort((a, b) => Date.parse(a) - Date.parse(b));
             config.checked_at = checks[0] || null;
             const missing = config.projects.filter((project, index) => countsByProject[index].includes(null)).map((project) => project.label);
-            const stale = config.checked_at && Date.now() - Date.parse(config.checked_at) > 8 * 86400000;
+            const stale = config.checked_at && Date.now() - Date.parse(config.checked_at) > OBSERVATION_MAX_AGE_MS;
             renderActivityData(chart, config, weeks,
-                `Published public default-branch history, counted by committer date. Current periods are partial. Commits do not measure effort, quality, or releases.${missing.length ? ` Unavailable: ${missing.join(", ")}.` : ""}${stale ? " History check is over eight days old." : ""}`);
+                `Published public default-branch history, counted by committer date. Current periods are partial. Commits do not measure effort, quality, or releases.${missing.length ? ` Unavailable: ${missing.join(", ")}.` : ""}${stale ? " History check is over 48 hours old." : ""}`);
         } catch (error) {
             if (statusNode) {
                 statusNode.textContent = "Could not reload published activity data; showing the rendered history snapshot with its recorded check time.";

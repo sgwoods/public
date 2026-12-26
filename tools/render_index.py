@@ -276,19 +276,28 @@ def load_activity_snapshot() -> dict:
     return json.loads(path.read_text()) if path.exists() else {"projects": {}}
 
 
-def activity_count(snapshot: dict, project: dict, start: datetime, end: datetime) -> int | None:
+def activity_count(
+    snapshot: dict, project: dict, start: datetime, end: datetime, *, now: datetime | None = None,
+) -> int | None:
+    now = now or datetime.now(timezone.utc)
     row = snapshot.get("projects", {}).get(project["project_id"], {})
     if (row.get("state") != "ok" or row.get("repo") != project["repo"]
             or row.get("paths") != project["pathspecs"]
             or row.get("exclude_paths", []) != project.get("exclude_paths", [])):
         return None
-    if parse_datetime(row["window_start"]) > start or parse_datetime(row["checked_at"]) < start:
+    # Only the current period may be partial through its recorded check time.
+    required_end = end if end <= now else start
+    if (start > now or parse_datetime(row["window_start"]) > start
+            or parse_datetime(row["checked_at"]) < required_end):
         return None
     return sum(start <= parse_datetime(commit["date"]) < end for commit in row["commits"])
 
 
-def load_weekly_activity_buckets(projects: list[dict[str, Any]], num_weeks: int = 8) -> list[ActivityBucket]:
-    start = current_week_start() - timedelta(weeks=num_weeks - 1)
+def load_weekly_activity_buckets(
+    projects: list[dict[str, Any]], num_weeks: int = 8, *, now: datetime | None = None,
+) -> list[ActivityBucket]:
+    now = now or datetime.now(timezone.utc)
+    start = current_week_start(now.astimezone(LOCAL_TZ).date()) - timedelta(weeks=num_weeks - 1)
     weeks: list[ActivityBucket] = []
     snapshot = load_activity_snapshot()
     for offset in range(num_weeks):
@@ -296,7 +305,7 @@ def load_weekly_activity_buckets(projects: list[dict[str, Any]], num_weeks: int 
         week_end = week_start + timedelta(weeks=1)
         counts: dict[str, int | None] = {}
         for project in projects:
-            counts[project["project_id"]] = activity_count(snapshot, project, week_start, week_end)
+            counts[project["project_id"]] = activity_count(snapshot, project, week_start, week_end, now=now)
         weeks.append(
             ActivityBucket(
                 start=week_start,
@@ -308,8 +317,11 @@ def load_weekly_activity_buckets(projects: list[dict[str, Any]], num_weeks: int 
     return weeks
 
 
-def load_daily_activity_buckets(projects: list[dict[str, Any]], num_days: int = 7) -> list[ActivityBucket]:
-    start = current_day_start() - timedelta(days=num_days - 1)
+def load_daily_activity_buckets(
+    projects: list[dict[str, Any]], num_days: int = 7, *, now: datetime | None = None,
+) -> list[ActivityBucket]:
+    now = now or datetime.now(timezone.utc)
+    start = current_day_start(now.astimezone(LOCAL_TZ).date()) - timedelta(days=num_days - 1)
     days: list[ActivityBucket] = []
     snapshot = load_activity_snapshot()
     for offset in range(num_days):
@@ -317,7 +329,7 @@ def load_daily_activity_buckets(projects: list[dict[str, Any]], num_days: int = 
         day_end = day_start + timedelta(days=1)
         counts: dict[str, int | None] = {}
         for project in projects:
-            counts[project["project_id"]] = activity_count(snapshot, project, day_start, day_end)
+            counts[project["project_id"]] = activity_count(snapshot, project, day_start, day_end, now=now)
         days.append(
             ActivityBucket(
                 start=day_start,
@@ -599,7 +611,8 @@ def render_style_guide_note() -> str:
         </section>"""
 
 
-def observation_label(observation: dict) -> str:
+def observation_label(observation: dict, *, now: datetime | None = None) -> str:
+    now = now or datetime.now(timezone.utc)
     state = observation.get("state", "not_observed")
     labels = {"matches": "Matches exported source", "different_commit": "Different source commit; review export",
               "content_matches": "Archive content matches snapshot", "content_changed": "Archive content changed; review snapshot",
@@ -608,8 +621,8 @@ def observation_label(observation: dict) -> str:
               "awaiting_export": "Awaiting first published export",
               "not_observed": "No public repository observation", "check_failed": "Check failed; retained observation"}
     checked = observation.get("checked_at")
-    stale = not checked or datetime.now(timezone.utc) - parse_datetime(checked) > timedelta(days=8)
-    return labels.get(state, "Comparison unavailable") + (" (check over eight days old)" if stale and state != "not_observed" else "")
+    stale = not checked or now - parse_datetime(checked) > timedelta(hours=48)
+    return labels.get(state, "Comparison unavailable") + (" (check over 48 hours old)" if stale and state != "not_observed" else "")
 
 
 def render_observations() -> str:
@@ -634,7 +647,7 @@ def render_observations() -> str:
     latest = html.escape(format_local_date(max(dates))) if dates else "Unknown"
     return f'''<section class="panel" id="repository-activity">
             <h2>Repository Activity</h2>
-            <p>Latest observed public commit: <strong>{latest}</strong>. Observations track public default branches and archive-specific paths, independently of published releases. Scoped commits can include metadata edits; they are not evidence of new research. Checks older than eight days are marked stale. All times use America/Toronto.</p>
+            <p>Latest observed public commit: <strong>{latest}</strong>. Observations track public default branches and archive-specific paths, independently of published releases. Scoped commits can include metadata edits; they are not evidence of new research. Checks over 48 hours old are marked stale. All times use America/Toronto.</p>
             <div class="repositoryTable"><table><thead><tr><th>Project</th><th>Commit date</th><th>Snapshot comparison</th><th>Last successful check</th></tr></thead><tbody>{''.join(rows)}</tbody></table></div>
             <p><a href="data/shared/repository-observations.json">Observation data</a> · <a href="PROJECT-STATUS-CONTRACT.md">Status contract and maintenance</a></p>
         </section>'''

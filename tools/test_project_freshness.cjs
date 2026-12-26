@@ -32,7 +32,7 @@ test("failures and missing checks cannot claim freshness", () => {
     const failed = describe(source, false, { ...observation, state: "check_failed" }, now).join(" ");
     assert.match(failed, /latest repository check failed/);
     assert.doesNotMatch(failed, /matched this page/);
-    assert.match(describe(source, false, { ...observation, checked_at: "2026-10-01T10:00:00Z" }, now).join(" "), /over eight days old/);
+    assert.match(describe(source, false, { ...observation, checked_at: "2026-10-01T10:00:00Z" }, now).join(" "), /over 48 hours old/);
 });
 
 test("the widget fetches hub data and uses text nodes even for untrusted values", async () => {

@@ -38,7 +38,7 @@ local edits, runtime health, and hosted release lanes require a separate review.
 
 The GitHub workflow checks daily at 13:17 UTC, on relevant hub changes, and on
 workflow dispatch. It updates the coordination pages and opted-in external project
-pages. An eight-day threshold marks observations stale. Hub-generated project
+pages. A 48-hour threshold marks observations stale, independently of release age. Hub-generated project
 pages show the last successful check and its comparison with the published build;
 failed checks retain the previous observation and visibly report the failure.
 The workflow explicitly requests a Pages rebuild after publishing, using the

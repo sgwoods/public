@@ -19,6 +19,7 @@ Start here in this repo:
 - [REPOSITORY-PERSISTENCE.md](REPOSITORY-PERSISTENCE.md): what is saved, tool/interface map, recovery snapshot, and remaining preservation gaps.
 - [ARCHIVE-PRESERVATION.md](ARCHIVE-PRESERVATION.md): six newly preserved source records, the LinkedIn access blocker, and the repeatable capture/coverage process.
 - [PROJECT-SUITE-OVERVIEW.md](PROJECT-SUITE-OVERVIEW.md)
+- [Latest portfolio refresh](PORTFOLIO-AUDIT-2026-12-26.md): verified changes, stale reporting, refresh cadence and next work.
 - [REPOSITORY-HANDOFFS.md](REPOSITORY-HANDOFFS.md)
 - [PRIVATE-PROJECT-STATUS.md](PRIVATE-PROJECT-STATUS.md)
 - [PUBLIC-REPOSITORY-INVENTORY.md](PUBLIC-REPOSITORY-INVENTORY.md)

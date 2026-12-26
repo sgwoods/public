@@ -119,8 +119,27 @@ anything requiring a hub-owned change. Do not call unapproved work released.
 
 ## Completion record
 
-No source-repository handoff has been completed as part of this queue yet.
-Next newly requested action: send the AI Briefing working-activity prompt unless
-the Quotes handoff is already running, then bring the reply back for verification.
-No source exporter has been installed by this hub-only implementation. Do not
-mark a handoff complete on a prompt, a baseline, or a successful hub render alone.
+### December 26, 2026: owner-side reporting correction
+
+An owner-approved private reporting broker now measures mapped GitHub branch
+histories for all nine currently registered software projects. The hub validates
+and publishes only approved aggregate reports, plus refreshed metadata for the
+three already approved private summaries. It does not receive private source
+credentials, histories, identities, messages or content. The owner-side refresh
+is scheduled every six hours on the owner's Mac; it requires an awake machine,
+Codex and authenticated GitHub access. This is not a hosted 24/7 service.
+
+The initial reports cover November 29 through December 26 (last date partial),
+deduplicate commits across mapped branches and label all volume unclassified.
+They do not establish coverage of unpushed edits or other-machine working lanes.
+Source-owned exports can replace these reports under the same interface once
+their real coverage and upkeep have been verified. No source exporter was
+installed or changed by this hub correction, and no release was inferred from
+activity. The prompts above remain historical handoff instructions, not evidence
+that their source-side changes ran.
+
+Remaining handoffs: Quotes needs owner review of its complete approved export;
+Aurora's owning machine needs a privacy-safe report of its actual working lane;
+Virtual Bookshelf registration PR 18 needs conflict reconciliation, validation
+and merge/publication approval. See [the dated audit](PORTFOLIO-AUDIT-2026-12-26.md).
+Do not mark any of those complete on a prompt or a successful hub render alone.

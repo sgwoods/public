@@ -68,8 +68,8 @@ def details(metadata, format_time):
     return [
         ("Visibility", "Private code and data; approved summary only"),
         ("Metadata checked", date(metadata["checked_at"])),
-        ("Metadata freshness", "Report over eight days old; review needed" if
-         (datetime.now(timezone.utc) - timestamp(metadata["checked_at"])).total_seconds() > 8 * 86400 else
+        ("Metadata freshness", "Report over 48 hours old; review needed" if
+         (datetime.now(timezone.utc) - timestamp(metadata["checked_at"])).total_seconds() > 48 * 3600 else
          "Recorded metadata check; not a live repository check"),
         ("Report basis", metadata["report_basis"]),
         ("Default-branch commit date", date(metadata["last_default_branch_commit_at"])),
@@ -111,7 +111,7 @@ def render(payload, format_time):
             <p>Status summary exported: {escape(format_time(timestamp(payload["status_generated_at"])))}.
             Metadata checks are not release dates. These are fixed-window commit counts, not effort,
             code-only edits, runtime health, or all-branch/local activity. Zero does not mean no work.</p>
-            <p>The public hub does not poll this private repository. Reports older than eight days
+            <p>The public hub does not poll this private repository. Reports older than 48 hours
             need review; compare the recorded check time above, not the homepage render time.</p>
         </section>
         <section class="panel">

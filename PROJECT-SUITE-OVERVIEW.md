@@ -1,8 +1,8 @@
 # Project Suite Overview
 
-Updated: `2026-10-27`
+Updated: `2026-12-26`
 
-Repo-owned portfolio coordination: 16 active summaries, comprising six public software/publication projects, seven archives, and three private projects with approved public metadata only. Windigo is the Costa Rica rental portal under confidential-project, separate from personal financial planning and the Woods Financial Dashboard. Kanban is excluded. Star Swarm is an entirely separate parallel comparison with Aurora, developed using Claude and Firstmate; Firstmate is tooling, not a separate portfolio project or work series. Thirteen public histories feed the public commit/archive charts. Working Activity reports approved daily aggregates; AI Briefing has a 391-commit unclassified assisted baseline, not 391 verified code changes or installed upkeep. Other projects, including Star Swarm and Aurora separately, await source-owned reports. No activity measure changes release labels. See REPOSITORY-HANDOFFS.md for one-at-a-time coordination.
+Repo-owned portfolio coordination: 16 active summaries, comprising six public software/publication projects, seven archives, and three private projects with approved public metadata only. Windigo is the Costa Rica rental portal, separate from Financial Planner and Woods Financial Dashboard. Public commit charts and approved working-history volume are independent lenses, never summed. Private work reports contain dates/counts only; unclassified commits are not coding hours, quality or releases. Factual release/status fields remain project-owned, while priorities and these narrative judgments require deliberate review. See PORTFOLIO-AUDIT-2026-12-26.md for verified changes, reporting coverage and next work.
 
 This overview tracks the current repo coordination state in this checkout.
 Per-project manifests remain the factual status layer; this overview is the portfolio judgment layer.
@@ -82,11 +82,11 @@ Current branch snapshot: `main`
 - Priority now: Protect public surfaces
 - Time-energy-value: energy medium; value high; horizon short
 - Current manifest state: Current release: 1.4.2. Current focus: 1.4.2 is user-approved for production from accepted beta5, after final production gates. The deployed lane build-info.json is the authority for current identity. Expert consistency remains limited.. Snapshot source date: October 24, 2026.
-- Likely current work: Public main at 148f82e (October 15) records a beta dry-run pass and music acceptance hold. The live production build-info.json still identifies Aurora 1.4.1 build 1164, source 54398ff5, from June 11; the older exported production date is accurate.
-- Next step: On the active machine, review the full working history and prepare an approved daily aggregate report under WORKING-ACTIVITY-INTERFACE.md after the AI Briefing setup. Keep production source metadata tied to the released build; this does not authorize promotion or change release ownership.
+- Likely current work: Production and development remain separate release lanes. December 26 verification found the production build matches the exported release, while public development includes later input/HUD, formation qualification and release-contract work.
+- Next step: On the owning machine, qualify the narrow-screen controls/accessibility and human-versus-automated movement contract. Reconcile the stale active-work note separately. Publish only after the source release gates; newer branch activity alone is not promotion.
 - Quality: This is the strongest product-style public surface in the suite, so small inconsistencies are disproportionately expensive.
-- Coordination note: High-value continuity task: preserve and review current local work before starting another gameplay or publication batch.
-- Drift note: October 22: source main differs from the exported production commit, while the hosted production build matches that export. Review development on its owning machine; do not manufacture a fresh production date.
+- Coordination note: Keep Aurora and Star Swarm histories, work reports and release authority separate. Approved working-volume reporting does not change production facts.
+- Drift note: December 26 audit verified production/export agreement and a later source branch. Exact version and source identity are rendered from the manifest above rather than duplicated in this manual narrative.
 - Public links: [Project page](aurora-galactica.html), [Dashboard](https://sgwoods.github.io/Aurora-Galactica/release-dashboard.html), [Live experience](https://sgwoods.github.io/Aurora-Galactica/), [Repository](https://github.com/sgwoods/Codex-Test1), [Open beta build](https://sgwoods.github.io/Aurora-Galactica/beta/), [Open project guide](https://sgwoods.github.io/Aurora-Galactica/project-guide.html), [Open Platinum guide](https://sgwoods.github.io/Aurora-Galactica/platinum-guide.html)
 
 ### Star Swarm
@@ -96,11 +96,11 @@ Current branch snapshot: `main`
 - Priority now: Protect public surfaces
 - Time-energy-value: energy medium; value high; horizon short
 - Current manifest state: Published build: Build e5c1602. Project direction: Playable formation shooter and promptable content system; canonical architecture and roadmap remain in the source repository.. Snapshot source date: December 7, 2026.
-- Likely current work: Independent Star Swarm game/content-platform development using Claude and Firstmate, as a parallel comparative attempt entirely separate from Aurora. October 22 deployment, notification, and hub import identify clean build 65d1434; source-owned docs remain authoritative for tested features.
-- Next step: Follow the source roadmap: configurable pack/stage editing and playability validation, broader lab previews, and art/audio provenance review. Choose one bounded batch; do not treat roadmap items as shipped.
+- Likely current work: Independent game/content-platform development using Claude and Firstmate, entirely separate from Aurora. Source-owned architecture describes the tested variants, simulation, pack/editing, forge and replay tools; the hub imports the deployed build identity.
+- Next step: Review the source-owned milestone-documentation PR after its checks, then choose one bounded replay-identity or reproducible-capture item. Do not treat unmerged roadmap corrections as shipped features.
 - Quality: State documentation is checked by tests, and deployment is gated by CI. This audit verified build identity and CI, not exhaustive gameplay quality.
-- Coordination note: Firstmate names the development platform used to build Star Swarm, not another project to measure. Attribute Star Swarm's working report to star-swarm, never Firstmate's own repository or agent-state backups. Keep Aurora's code, activity, releases, and roadmap separate. Agent-neutral deployed-build imports and the verified post-deployment notification remain unchanged.
-- Drift note: The hub imports clean deployed build.json identities on refresh. Default-branch development is observed separately; detailed feature claims remain in the source architecture.
+- Coordination note: Firstmate is development tooling, not a separate portfolio work series. Measure only Star Swarm's own history. Source architecture and roadmap remain authoritative; this hub does not duplicate a changing feature checklist.
+- Drift note: December 26 audit verified a clean deployed build matching public main and a successful deployment/notification run. A rebuilt bundle can have a newer build time without a newer source commit.
 - Public links: [Project page](star-swarm.html), [Dashboard](https://github.com/sgwoods/star-swarm/actions/workflows/ci.yml), [Live experience](https://sgwoods.github.io/star-swarm/), [Repository](https://github.com/sgwoods/star-swarm), [Canonical architecture](https://github.com/sgwoods/star-swarm/blob/main/docs/ARCHITECTURE.md), [Roadmap](https://github.com/sgwoods/star-swarm/blob/main/docs/ROADMAP.md), [Deployed build identity](https://sgwoods.github.io/star-swarm/build.json)
 
 ### Windigo Portfolio Portal
@@ -109,12 +109,12 @@ Current branch snapshot: `main`
 - Visibility: Private code and data / approved public summary
 - Priority now: Private tracking
 - Time-energy-value: energy medium; value high; horizon ongoing
-- Current manifest state: Public status: Private development; release not verified. Scope: Reviewable property operations and reconciliation. Visibility: Private code and data; approved summary only; Metadata checked: October 22, 2026 at 1:49 PM; Metadata freshness: Report over eight days old; review needed; Report basis: Hub-assisted metadata review; Default-branch commit date: April 6, 2026 at 10:39 AM; Release: Not verified; no release claimed; Reported default-branch activity: 0 commits; August 31, 2026 at 12:00 AM to October 22, 2026 at 1:49 PM; Activity scope: Fixed window; includes merges and all file types; excludes other branches and local edits.
+- Current manifest state: Public status: Private development; release not verified. Scope: Reviewable property operations and reconciliation. Visibility: Private code and data; approved summary only; Metadata checked: December 26, 2026 at 3:11 PM; Metadata freshness: Recorded metadata check; not a live repository check; Report basis: Owner-approved export; Default-branch commit date: April 6, 2026 at 10:39 AM; Release: Not verified; no release claimed; Reported default-branch activity: 0 commits; November 29, 2026 at 12:00 AM to December 26, 2026 at 3:11 PM; Activity scope: Fixed window; includes merges and all file types; excludes other branches and local edits.
 - Likely current work: Owner-facing reconciliation, evidence review, and property operations. These are scope observations, not a verified release or current runtime assessment.
-- Next step: On the owning machine, review the active work lane and establish a sanitized status export under PRIVATE-PROJECT-STATUS.md. Verify a real release before naming it publicly.
+- Next step: Maintain owner-approved aggregate status/work reporting on the private owner machine, then verify the active runtime and any release privately. Keep property operations separate from personal finance.
 - Quality: Public boundary is explicit. Application correctness and deployment were not tested in this metadata review.
-- Coordination note: Private code and data remain fully private. Only approved descriptions, aggregate commit activity, and verified release metadata may be exported.
-- Drift note: User confirmed this is the former Plan private rental portal entry. Keep the confidential-project id and page for link compatibility. Default-branch activity excludes other branches and local work; zero is not inactivity.
+- Coordination note: Private code, records, addresses and deployment details remain excluded. Only the existing approved summary and aggregate counts/dates may cross the owner-side reporting boundary.
+- Drift note: The previous October default-branch-only zero was a fixed historical window, not inactivity. Use the newly measured report's exact window and scope; local uncommitted work is separate and no release is inferred.
 - Public links: [Project page](confidential-project.html)
 
 ### Financial Planner
@@ -123,12 +123,12 @@ Current branch snapshot: `main`
 - Visibility: Private code and data / approved public summary
 - Priority now: Private tracking
 - Time-energy-value: energy medium; value high; horizon ongoing
-- Current manifest state: Public status: Private development; release not verified. Scope: Evidence-backed planning and explicit assumptions. Visibility: Private code and data; approved summary only; Metadata checked: October 22, 2026 at 1:49 PM; Metadata freshness: Report over eight days old; review needed; Report basis: Hub-assisted metadata review; Default-branch commit date: September 27, 2026 at 9:37 AM; Release: Not verified; no release claimed; Reported default-branch activity: 63 commits; August 31, 2026 at 12:00 AM to October 22, 2026 at 1:49 PM; Activity scope: Fixed window; includes merges and all file types; excludes other branches and local edits.
+- Current manifest state: Public status: Private development; release not verified. Scope: Evidence-backed planning and explicit assumptions. Visibility: Private code and data; approved summary only; Metadata checked: December 26, 2026 at 3:11 PM; Metadata freshness: Recorded metadata check; not a live repository check; Report basis: Owner-approved export; Default-branch commit date: October 22, 2026 at 1:59 PM; Release: Not verified; no release claimed; Reported default-branch activity: 0 commits; November 29, 2026 at 12:00 AM to December 26, 2026 at 3:11 PM; Activity scope: Fixed window; includes merges and all file types; excludes other branches and local edits.
 - Likely current work: Financial planning with explicit assumptions, source provenance, and review workflows. Current execution and release readiness need owner confirmation.
-- Next step: Establish a sanitized owner-approved status export; validate the active runtime, tests, and release policy privately before publishing a release label.
+- Next step: Keep the approved owner-side metadata and daily-volume report current; review runtime, tests and release policy privately. No financial records, assumptions or results may enter the public report.
 - Quality: High-level documentation describes structured planning and auditability. This hub review did not validate calculations or financial advice.
-- Coordination note: Separate from Woods Financial Dashboard and Windigo. Keep all implementation and planning data private.
-- Drift note: Initial metadata review reports 63 default-branch commits in the fixed August 31 to October 22 window. Counts are not code-only changes, effort, financial-data freshness, or a release.
+- Coordination note: Separate from Woods Financial Dashboard and the rental-property portal. Owner-side reporting publishes approved counts/dates only; implementation and planning data remain private.
+- Drift note: The October fixed-window count is historical, not a current work metric. Read the report's measured dates and scope; commit volume is not code-only work, hours, financial-data freshness or deployment.
 - Public links: [Project page](financial-planner.html)
 
 ### Woods Financial Dashboard
@@ -137,12 +137,12 @@ Current branch snapshot: `main`
 - Visibility: Private code and data / approved public summary
 - Priority now: Private tracking
 - Time-energy-value: energy medium; value high; horizon ongoing
-- Current manifest state: Public status: Private development; release not verified. Scope: Source-faithful financial review with clear modeling assumptions. Visibility: Private code and data; approved summary only; Metadata checked: October 22, 2026 at 1:49 PM; Metadata freshness: Report over eight days old; review needed; Report basis: Hub-assisted metadata review; Default-branch commit date: May 4, 2026 at 9:02 AM; Release: Not verified; no release claimed; Reported default-branch activity: 0 commits; August 31, 2026 at 12:00 AM to October 22, 2026 at 1:49 PM; Activity scope: Fixed window; includes merges and all file types; excludes other branches and local edits.
-- Likely current work: Local-first source-faithful financial review and reconciliation; the current work lane needs owner confirmation.
-- Next step: Review the discrepancy ledger privately, confirm the active runtime, and establish a sanitized owner-approved status export without publishing financial records.
+- Current manifest state: Public status: Private development; release not verified. Scope: Source-faithful financial review with clear modeling assumptions. Visibility: Private code and data; approved summary only; Metadata checked: December 26, 2026 at 3:13 PM; Metadata freshness: Recorded metadata check; not a live repository check; Report basis: Owner-approved export; Default-branch commit date: December 26, 2026 at 3:00 PM; Release: Not verified; no release claimed; Reported default-branch activity: 110 commits; November 29, 2026 at 12:00 AM to December 26, 2026 at 3:13 PM; Activity scope: Fixed window; includes merges and all file types; excludes other branches and local edits.
+- Likely current work: Active local-first personal-finance review and reconciliation with source-faithful modeling and recovery discipline. The hub reports only approved aggregate work/status, never holdings, balances, private documents or application content.
+- Next step: Maintain the owner-side metadata and daily-volume reporting, while the source owner privately validates reconciliation, recovery, current runtime and any release. Preserve unrelated local work; no public release is inferred.
 - Quality: This is a distinct personal-finance dashboard, not the rental portal. The hub has not validated its calculations or current data.
-- Coordination note: Keep source documents, balances, model details, code, and deployment addresses private. Publish approved aggregates only.
-- Drift note: No default-branch commits in the reported fixed window does not establish that no local or branch work occurred. Release remains unverified.
+- Coordination note: Keep this dashboard separate from Financial Planner and Windigo. Publish approved aggregate counts/dates only; private source identities, files, financial data and deployment addresses stay outside the hub.
+- Drift note: The October default-branch date and zero-count window were stale metadata, not an absence of recent work. Refresh from a real private measurement and display all-branch volume separately from local uncommitted changes.
 - Public links: [Project page](woods-financial-dashboard.html)
 
 ### AI Dystopia Quotes
@@ -154,10 +154,10 @@ Current branch snapshot: `main`
 - Current manifest state: Current stage: Active curation + publishing. Current focus: Growing the approved canon and widening discovery. Snapshot source date: October 3, 2026.
 - Evidence status: Approved corpus: 32 entries.
 - Likely current work: Public main a0e7cc8 (October 4) adds cached artwork, work links, and editorial updates. The hub still represents the approved October 3 export from 3cbaf56; one source commit is ahead of the public export.
-- Next step: Have the owning project review a0e7cc8 and deliberately publish its approved JSON, page, and local artwork assets through its exporter. Do not update the manifest alone to imply those outputs were deployed.
+- Next step: Have the owning project review the outstanding editorial/work-link/artwork commit and its publication rights, then export the complete approved bundle if accepted. Do not advance only the manifest.
 - Quality: The public page already reads cleanly and feels complete enough to trust; the main question is breadth and selection quality.
 - Coordination note: Source metadata reconciled. Measure future curation value by approved additions rather than scan count.
-- Drift note: October 22 audit confirms a one-commit source/export difference. Public links work; the source owner must decide whether to publish the editorial and artwork batch.
+- Drift note: December 26 public check still finds one source commit beyond the approved export. This is a review signal; approval and full publication, including asset rights, remain with the source owner.
 - Public links: [Project page](ai-dystopia-quotes.html), [Repository](https://github.com/sgwoods/sci-fi-ai-dystopian-project), [Open approved JSON](data/ai-dystopia-quotes.approved.json), [Open project manifest](data/projects/ai-dystopia-quotes.json)
 
 ### AI Briefing
@@ -167,11 +167,11 @@ Current branch snapshot: `main`
 - Priority now: Protect public surfaces
 - Time-energy-value: energy medium; value high; horizon short
 - Current manifest state: Current release: v0.2.91-beta · edition 2026-12-26 + deep dive. Current focus: Beta: aggressive fact checking before email and audio, wider source coverage; podcast listing after four green weeks.. Snapshot source date: December 25, 2026.
-- Likely current work: Beta publication, reader feedback, and development/release workflow improvements. The verified hub export is v0.1.4-beta, public source e701aaca, with the October 22 edition and deep dive.
-- Next step: Implement the separate approved daily working-activity report using REPOSITORY-HANDOFFS.md. Classify the private working history without exposing it, preserving the existing two-file release export and release facts. Then prioritize editorial accuracy and bounded reader feedback.
-- Quality: The 19-field export, public tag, canonical page, links, and freshness panel are verified. This audit did not validate editorial accuracy, email delivery, or audio quality.
-- Coordination note: Release exports own data/projects/ai-briefing.json and ai-briefing.html. The new independent working report may own only data/activity/ai-briefing.json. Source-owned upkeep remains to be installed; daily public checks cannot refresh private working activity. Keep operational and subscriber data private.
-- Drift note: Initial registration gaps are resolved: the canonical manifest points to news-pipeline, source identity matches v0.1.4-beta, and its page loads current hub observations. Public code commit counts exclude private operations and editions.
+- Likely current work: Daily beta briefing, newsletter and podcast publication, aggressive fact-checking, quality tracking and bounded reader feedback. Exact release/edition/source facts are rendered from the owner-maintained manifest, not copied into this manual narrative.
+- Next step: Maintain the existing release export and reviewed working-volume report as separate interfaces. Reconcile roadmap labels against shipped releases and measure sustained quality before podcast-listing or audience expansion.
+- Quality: December 26 release, public tag, status page and hub identity agreed. Editorial correctness, delivery and audio quality require source quality-gate evidence; a matching export is not proof of those outcomes.
+- Coordination note: Keep operational, subscriber and editorial data private. The public code mirror and private working history have different scopes and must not be summed. No release promotion follows a work-volume update.
+- Drift note: The release exporter is operating. The October working-activity baseline had become stale because public refreshes cannot read private working history; only an approved owner-side aggregate report can refresh that lens.
 - Public links: [Project page](ai-briefing.html), [Live experience](https://sgwoods.github.io/ai-briefing/), [Repository](https://github.com/sgwoods/news-pipeline), [Read AI Briefing](https://sgwoods.github.io/ai-briefing/), [Public code](https://github.com/sgwoods/news-pipeline), [Podcast feed](https://sgwoods.github.io/ai-briefing/podcast.xml), [Hub export handoff](AI-BRIEFING-EXPORT.md)
 
 ### PhD renovation project
@@ -211,10 +211,10 @@ Current branch snapshot: `main`
 - Current manifest state: Current phase: Active research archive. Current focus: Text-first recovery, private Riddick transcription, and verified media attribution. Snapshot source date: October 27, 2026.
 - Evidence status: Evidence baseline: 22 approved / 0 deferred / 0 rejected (22 total).
 - Likely current work: Person-centric continuity work, baseline identity tightening, profile preservation, and keeping the source-manifest and review-ledger split deliberate.
-- Next step: Use the content inventory to recover prior private transcripts, review existing first-person Q&A and resolve source identity/edition gaps. Keep LinkedIn exports and unreviewed transcripts in a private working repo; public copies need explicit approval.
+- Next step: Review the existing private Riddick draft before producing any attributed derivative; do not duplicate transcription. Resolve source identity/edition gaps and triage current-profile review signals. LinkedIn exports and unreviewed text remain private.
 - Quality: Clear role boundaries and continuity surfaces; 21 of 22 approved records now have local artifacts. New Inovia and bio.link copies are explicit public-browser transcriptions, not original page dumps.
 - Coordination note: Use this as the canonical person-centric layer, not a dumping ground for company-depth material.
-- Drift note: October 26 added Inovia, bio.link and attributed Wikipedia content captures. LinkedIn remains uncaptured; capture dates do not replace original source/review dates. Committed content fingerprints do not prove multimedia completeness.
+- Drift note: The committed archive fingerprint still matches; that is not evidence of fresh external checks or complete multimedia. Public metadata records an unreviewed private draft and source-access/identity gaps without exposing private text.
 - Public links: [Project page](https://sgwoods.github.io/public/steven-woods-research.html), [Open one-page CV](steven-woods-cv.pdf), [Open work plan](steven-woods-research/WORK-PLAN.md), [Open review ledger](steven-woods-research/research/media-sources-review.md), [Open preservation register](ARCHIVE-PRESERVATION.md)
 
 ### Steven at Google Canada Archive

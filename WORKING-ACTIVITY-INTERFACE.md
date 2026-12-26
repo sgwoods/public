@@ -102,7 +102,7 @@ agent-state backups. Never combine Star Swarm and Aurora histories for this view
 
 A missing report is **N/A**, not zero. Zero rows are legitimate only after a
 complete successful measurement. Report windows can differ, so do not sum projects
-as though coverage were identical. Reports over eight days old are flagged. Never
+as though coverage were identical. Reports over 48 hours old are flagged. Never
 sum this view with public history: the same work can be represented in both.
 
 ## Export and upkeep
@@ -142,3 +142,27 @@ keep presentation current but cannot independently refresh private source report
 
 First source setup: AI Briefing, using the prompt in `REPOSITORY-HANDOFFS.md`.
 Star Swarm and Aurora separately remain awaiting source reports, not zero-activity projects.
+
+## Owner-Approved Broker and Coverage (December 26, 2026)
+
+The owner approved private working-volume reporting for the existing portfolio
+project IDs. An owner-side private broker may measure explicitly mapped project
+histories and produce these exact aggregate-only reports. Source mappings and
+per-commit evidence stay private. No new or unregistered private project becomes
+public merely because repository discovery finds it.
+
+Use deduplicated all-branch histories where measured, with `working-all-branches`.
+Until an owner-reviewed classification policy is available, every measured commit
+is `unclassified`: a volume measure, not an estimate of coding, time or effort.
+Keep public default-branch charts and this working-history lens separate; never
+sum them. Daily bars are aggregate counts only, and current-day coverage is partial
+through `checked_at`. Archives retain their separate public-content history view.
+
+The broker is scheduled six-hourly on the authorized owner machine; offline or
+failed collection retains the last successful report. The hub never generates
+private counts or advances private check times itself. Every dashboard software
+project must have a current measured report or an explicit N/A coverage row.
+Mapped GitHub histories do not establish coverage of unpushed work or an
+unavailable working checkout on another machine. In particular, source snapshots
+and private artifact/agent-state backups must not be presented as a complete
+human-development history. A measured zero is only zero in the reported scope.

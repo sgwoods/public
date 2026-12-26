@@ -42,7 +42,7 @@ Use the existing 15 base fields, **plus exactly** `status_sync` and
   fields such as `source_commit` to this private-summary interface.
 - `status_generated_at` is the actual approved-summary export time.
 - `private_metadata.checked_at` records the actual successful private review.
-  The hub renderer never advances it. Reports over eight days old need review.
+  The hub renderer never advances it. Reports over 48 hours old need review.
 - `report_basis` is `Owner-approved export`, or `Hub-assisted metadata review`
   for the initial owner-authorized audit. Do not relabel the initial audit as an
   automated source-owned export.
@@ -87,3 +87,25 @@ repository access to the public hub workflow**, poll private APIs from visitors'
 browsers, or place private commit records in the public activity dataset. On a
 failed source check, retain the last good report without advancing its check time;
 report failure privately. Disable export until confidentiality can be verified.
+
+## Owner-Side Reporting Broker (December 26, 2026)
+
+The owner has approved recurring aggregate reporting for these same three project
+identities. A private owner-side broker may perform the source measurement on
+their behalf. Its repository mapping, credentials, pinned commits and receipts
+remain outside this public repository. It is not the public hub workflow and
+must not grant that workflow private-source access.
+
+The broker may update only the existing three canonical private-summary files
+and approved `data/activity/<project_id>.json` daily-volume reports. It must use
+an explicit owner-reviewed allowlist, not repository discovery. All report fields
+retain the existing validators. Unknown releases remain null; public text remains
+owner-approved; failures retain the last good report without advancing its date.
+Every export is reviewed/validated before publication, and a normal hub push
+triggers the independent public render and Pages build.
+
+The owner-side cadence is six-hourly while the authorized local runner is
+available. It depends on an awake Mac, Codex and authenticated GitHub access;
+it is not continuous monitoring. A 48-hour stale warning makes missed private
+checks visible. Remote commit volume excludes uncommitted edits and is not
+financial-data freshness, hours, quality or release readiness.

@@ -17,6 +17,9 @@ SCOPES = {
 }
 BASES = {"hub-assisted-baseline": "Baseline only; source export not yet established",
          "owner-approved-export": "Owner-approved source export"}
+CHART_DAYS = 28
+CHART_COLORS = {"development": "#67e6a8", "publication": "#79b8ff",
+                "automation": "#ffd66b", "unclassified": "#9fa8b5"}
 
 
 def timestamp(value):
@@ -99,12 +102,84 @@ def totals(report):
     return {key: sum(row[key] for row in report["days"]) for key in CATEGORIES}
 
 
+def render_chart(project_id, name, report, checked_text, state):
+    escape = html.escape
+    end = calendar_date(report["window_end"])
+    start = end - timedelta(days=CHART_DAYS)
+    report_start = calendar_date(report["window_start"])
+    # Anchor to the source window, never the rendering date; uncovered dates are N/A.
+    days = {calendar_date(row["date"]): row for row in report["days"]
+            if max(start, report_start) <= calendar_date(row["date"]) < end}
+    daily_totals = {day: sum(row[key] for key in CATEGORIES) for day, row in days.items()}
+    peak = max(daily_totals.values(), default=0)
+    checked_day = timestamp(report["checked_at"]).astimezone(LOCAL_TZ).date()
+    period = f'{start.isoformat()} through {(end - timedelta(days=1)).isoformat()}'
+    label = (f'{name}: 28-day working commit chart, {period}, America/Toronto; '
+             f'{len(days)} of 28 dates reported; {sum(daily_totals.values())} reported commits. '
+             'Uncovered dates are N/A, not zero. Counts are not hours or effort.')
+    bars, descriptions = [], []
+    for offset in range(CHART_DAYS):
+        day = start + timedelta(days=offset)
+        x = 40 + offset * 23
+        row = days.get(day)
+        if row is None:
+            description = f'{day.isoformat()}: N/A, outside report coverage'
+            bars.append(f'<g data-date="{day.isoformat()}" data-total="N/A">'
+                        f'<title>{escape(description)}</title>'
+                        f'<rect x="{x}" y="22" width="17" height="100" fill="none" '
+                        'stroke="currentColor" stroke-opacity="0.25" stroke-dasharray="2 3" /></g>')
+        else:
+            total = daily_totals[day]
+            partial = day == checked_day
+            breakdown = "; ".join(f'{row[key]} {key}' for key in CATEGORIES)
+            description = (f'{day.isoformat()}: {total} reported commits; {breakdown}'
+                           + ('; partial through recorded check time' if partial else ''))
+            segments = []
+            y = 122.0
+            for key in CATEGORIES:
+                height = row[key] / max(peak, 1) * 100
+                y -= height
+                segments.append(f'<rect data-category="{key}" data-count="{row[key]}" '
+                                f'x="{x}" y="{y:.3f}" width="17" height="{height:.3f}" '
+                                f'fill="{CHART_COLORS[key]}" />')
+            bars.append(f'<g data-date="{day.isoformat()}" data-total="{total}" '
+                        f'data-partial="{str(partial).lower()}"><title>{escape(description)}</title>'
+                        + ''.join(segments) + '</g>')
+        descriptions.append(description)
+    legend = ''.join(f'<span class="activityLegendItem"><span class="activityLegendSwatch" '
+                     f'style="background: {CHART_COLORS[key]}" aria-hidden="true"></span>'
+                     f'{"Classified development" if key == "development" else key.capitalize()}</span>'
+                     for key in CATEGORIES)
+    return f'''<figure data-working-chart="{escape(project_id)}" style="margin: 20px 0">
+        <figcaption><strong>{escape(name)}: 28-day working commits</strong><br>
+        Graph window: {escape(period)} (America/Toronto); {len(days)} of 28 dates reported.
+        Chart subtotal: {sum(daily_totals.values())} reported commits within this graph window only.<br>
+        Source checked: {escape(checked_text)}. {escape(state)}.</figcaption>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 155" width="700" height="155"
+             style="display: block; width: 100%; height: auto" role="img" aria-label="{escape(label)}">
+            <title>{escape(label)}</title><desc>{escape('. '.join(descriptions))}</desc>
+            <path d="M36 22H684 M36 122H684" fill="none" stroke="currentColor" stroke-opacity="0.25" />
+            <g fill="currentColor" font-size="11" font-family="sans-serif">
+                <text x="30" y="26" text-anchor="end">{peak}</text>
+                <text x="30" y="126" text-anchor="end">0</text>
+                <text x="40" y="147">{start.isoformat()}</text>
+                <text x="678" y="147" text-anchor="end">{(end - timedelta(days=1)).isoformat()}</text>
+            </g>{''.join(bars)}
+        </svg>
+        <div class="activityLegend">{legend}</div>
+        <p>Each bar stacks reported commit categories; vertical scales are per project (peak {peak}).
+        Dashed slots are N/A, not zero. Unclassified counts are not a code or effort measure.
+        Current-day counts are partial through the recorded check time, not live.
+        Exact daily counts are in the details below.</p>
+    </figure>'''
+
+
 def render(projects, root: Path, now=None):
     now = now or datetime.now(timezone.utc)
     registry = project_registry(projects)
     reports = load_reports(root, registry, now)
     escape = html.escape
-    rows, details = [], []
+    rows, details, charts = [], [], []
     for key, project in registry.items():
         name = escape(project["name"])
         link = f'<a href="{escape(project["href"], quote=True)}">{name}</a>'
@@ -112,12 +187,17 @@ def render(projects, root: Path, now=None):
         if not report:
             rows.append(f'<tr><td>{link}</td><td>Awaiting source report</td><td>N/A</td>'
                         '<td>Unknown, not zero</td><td>Not reported</td></tr>')
+            charts.append(f'<figure data-working-chart="{escape(key)}" style="margin: 20px 0">'
+                          f'<figcaption><strong>{name}: 28-day working commits</strong></figcaption>'
+                          '<p>N/A: no approved report. Graph window and counts are unknown, not zero; '
+                          'no bars inferred.</p></figure>')
             continue
         counts = totals(report)
         checked = timestamp(report["checked_at"])
         checked_text = checked.astimezone(LOCAL_TZ).strftime("%B %-d, %Y at %-I:%M %p")
-        stale = now - checked > timedelta(days=8)
-        state = BASES[report["report_basis"]] + ("; report over eight days old" if stale else "")
+        stale = now - checked > timedelta(hours=48)
+        state = BASES[report["report_basis"]] + ("; report over 48 hours old" if stale else "")
+        charts.append(render_chart(key, project["name"], report, checked_text, state))
         last_day = calendar_date(report["window_end"]) - timedelta(days=1)
         period = f'{report["window_start"]} through {last_day.isoformat()}'
         breakdown = (f'{counts["development"]} classified development; {counts["publication"]} publication; '
@@ -153,6 +233,11 @@ def render(projects, root: Path, now=None):
             <p>Each row has its own fixed reporting window. Missing reports are unknown, not zero.
             Unclassified commits can include code, content, publication, and automated backups;
             they are not all coding. The hub never advances source report times during rendering.</p>
+            <h3>28-Day Working-Volume Charts</h3>
+            <p>Each graph ends on its report's last covered date, not today. Short reports leave N/A slots;
+            longer reports show only their final 28 days. Table totals below cover each full report window.
+            These commit counts are not code volume or effort, and must not be added to public graph totals.</p>
+            {''.join(charts)}
             <div class="repositoryTable"><table><caption>Working-history coverage and reported commit counts</caption>
             <thead><tr><th scope="col">Project / scope</th><th scope="col">Reported window</th>
             <th scope="col">Working commits</th><th scope="col">Classification</th>

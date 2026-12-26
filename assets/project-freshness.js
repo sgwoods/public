@@ -11,7 +11,7 @@
         const checked = Date.parse(observation.checked_at);
         if (Number.isFinite(checked)) {
             messages.push(`Hub last successfully checked: ${format(checked)} (America/Toronto).`);
-            if (now - checked > 8 * 86400000) messages.push("This observation is over eight days old; another check is needed.");
+            if (now - checked > 48 * 3600000) messages.push("This observation is over 48 hours old; another check is needed.");
         } else {
             messages.push("The hub has not yet completed a successful repository check for this project.");
         }

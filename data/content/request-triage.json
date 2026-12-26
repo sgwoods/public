@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
   "schema_ref": "data/content/schema.json#/$defs/request_triage",
-  "reviewed_on": "2026-10-27",
+  "reviewed_on": "2026-12-26",
   "maintainer": "sgwoods/public",
   "baseline": {
     "commit": "68b94d9b7178a5e2a9a248a2ac7d804d2ef74f8d",
     "requests_sha256": "a69424b5c3c8aa1e9b7c4035245f02776d5a84fef6a3268464bc3c3d3e0ed353",
     "request_count": 57
   },
-  "summary": "Text-first recovery and parallel work approved by Steven. No existing private transcript is known; local Riddick ASR production is tracked separately and is not a reviewed/public transcript. Three private paper-reading copies were produced. A wrong-speaker video association was removed, a short promo/date misclassification corrected, and the 2017 joint presentation verified. Search-only outreach policy and LinkedIn deferral are explicit. Source approval/release labels remain unchanged; no raw transcript or reading text is published.",
+  "summary": "December 26 portfolio/reporting audit retained the prior text-first decisions and privacy boundaries and triaged five newly due current-profile review signals. Existing private production remains unreviewed; source approval, identity and release labels are unchanged. No outreach, raw text publication or new external verification is asserted by this triage.",
   "questions": [
     {
       "question_id": "Q1",
@@ -192,6 +192,15 @@
       "effort": "Defer; approximately 10-20 minutes for private identity/duration review if later justified",
       "next_action": "Retain the public file as bytes, not a verified Steven transcript or voice sample.",
       "stop_gate": "Do not spend transcription/review effort or infer speaker identity from its filename"
+    },
+    {
+      "batch_id": "current-profile-reviews",
+      "rank": 12,
+      "title": "Bounded current-profile reviews",
+      "value": "Keep changeable profiles honest without treating old historical publications as expired.",
+      "effort": "One bounded public-source review batch; no outreach or authenticated scraping.",
+      "next_action": "Review each due public profile, preserve a safe dated check record and reconcile only verified changes. Retain the prior capture on failure.",
+      "stop_gate": "Stop at blocked access, identity ambiguity or a request for private/account data; report the gate rather than advancing the external-check date."
     }
   ],
   "outreach_drafts": [
@@ -1226,6 +1235,86 @@
       "automatic_fetch": false,
       "changes_release_status": false,
       "introduced_on": "2026-10-27"
+    },
+    {
+      "request_id": "1bae03787052bcf1a937",
+      "content_id": "sei-pittsburgh-research/src-sei-current-steve-woods-author-profile",
+      "owner": "sei-pittsburgh-research",
+      "reason": "external_review_due",
+      "title": "Steve Woods",
+      "canonical_url": "https://www.sei.cmu.edu/authors/steve-woods/",
+      "state": "ready",
+      "batch_id": "current-profile-reviews",
+      "decision": "Current-profile review is due. Perform a bounded public-source check and record actual dated evidence; an existing capture or a fresh render does not renew verification.",
+      "evidence_paths": [],
+      "question_ids": [],
+      "automatic_fetch": false,
+      "changes_release_status": false,
+      "introduced_on": "2026-12-26"
+    },
+    {
+      "request_id": "4281377f58a46acb9f6f",
+      "content_id": "steven-woods-research/src-steven-current-inovia-team-profile",
+      "owner": "steven-woods-research",
+      "reason": "external_review_due",
+      "title": "Steve Woods",
+      "canonical_url": "https://www.inovia.vc/team/steve-woods/",
+      "state": "ready",
+      "batch_id": "current-profile-reviews",
+      "decision": "Current-profile review is due. Perform a bounded public-source check and record actual dated evidence; an existing capture or a fresh render does not renew verification.",
+      "evidence_paths": [],
+      "question_ids": [],
+      "automatic_fetch": false,
+      "changes_release_status": false,
+      "introduced_on": "2026-12-26"
+    },
+    {
+      "request_id": "6ee4f661b4492e13dab8",
+      "content_id": "steven-woods-research/src-steven-current-about-me-profile",
+      "owner": "steven-woods-research",
+      "reason": "external_review_due",
+      "title": "Steven Woods on about.me",
+      "canonical_url": "https://about.me/sgw",
+      "state": "ready",
+      "batch_id": "current-profile-reviews",
+      "decision": "Current-profile review is due. Perform a bounded public-source check and record actual dated evidence; an existing capture or a fresh render does not renew verification.",
+      "evidence_paths": [],
+      "question_ids": [],
+      "automatic_fetch": false,
+      "changes_release_status": false,
+      "introduced_on": "2026-12-26"
+    },
+    {
+      "request_id": "9ea50061bfdf6927d95f",
+      "content_id": "steven-woods-research/src-steven-current-bio-link",
+      "owner": "steven-woods-research",
+      "reason": "external_review_due",
+      "title": "bio.link / sgwoods",
+      "canonical_url": "https://bio.link/sgwoods",
+      "state": "ready",
+      "batch_id": "current-profile-reviews",
+      "decision": "Current-profile review is due. Perform a bounded public-source check and record actual dated evidence; an existing capture or a fresh render does not renew verification.",
+      "evidence_paths": [],
+      "question_ids": [],
+      "automatic_fetch": false,
+      "changes_release_status": false,
+      "introduced_on": "2026-12-26"
+    },
+    {
+      "request_id": "b464425ab9c2c432ab1b",
+      "content_id": "sei-pittsburgh-research/src-sei-current-jeromy-carriere-author-profile",
+      "owner": "sei-pittsburgh-research",
+      "reason": "external_review_due",
+      "title": "Jeromy Carriere",
+      "canonical_url": "https://www.sei.cmu.edu/authors/s-carriere/",
+      "state": "ready",
+      "batch_id": "current-profile-reviews",
+      "decision": "Current-profile review is due. Perform a bounded public-source check and record actual dated evidence; an existing capture or a fresh render does not renew verification.",
+      "evidence_paths": [],
+      "question_ids": [],
+      "automatic_fetch": false,
+      "changes_release_status": false,
+      "introduced_on": "2026-12-26"
     }
   ]
 }

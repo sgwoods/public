@@ -44,7 +44,7 @@ class ActivityTests(unittest.TestCase):
         self.assertEqual(row["commits"], [{"sha": "content", "date": "2026-10-22T01:00:00Z"}])
         self.assertTrue(any("sha=head" in call for call in calls))
         start = renderer.current_day_start(date(2026, 10, 21))
-        self.assertEqual(renderer.activity_count(result, self.project, start, start + timedelta(days=1)), 1)
+        self.assertEqual(renderer.activity_count(result, self.project, start, start + timedelta(days=1), now=self.now), 1)
 
     def test_failure_retains_evidence_but_never_becomes_zero(self):
         previous = {"projects": {"archive": {"repo": self.project["repo"], "paths": self.project["pathspecs"],
@@ -57,8 +57,8 @@ class ActivityTests(unittest.TestCase):
         self.assertEqual(row["state"], "check_failed")
         self.assertEqual(row["commits"][0]["sha"], "old")
         self.assertEqual(row["checked_at"], "2026-10-21T18:00:00Z")
-        self.assertIsNone(renderer.activity_count(result, self.project, self.now - timedelta(days=1), self.now))
-        self.assertIsNone(renderer.activity_count({}, self.project, self.now - timedelta(days=1), self.now))
+        self.assertIsNone(renderer.activity_count(result, self.project, self.now - timedelta(days=1), self.now, now=self.now))
+        self.assertIsNone(renderer.activity_count({}, self.project, self.now - timedelta(days=1), self.now, now=self.now))
         self.assertIsNone(renderer.ActivityBucket(self.now, self.now, "Today", {"archive": None}).total)
 
     def test_private_history_is_never_requested_or_retained(self):
@@ -85,9 +85,68 @@ class ActivityTests(unittest.TestCase):
             "exclude_paths": self.project["exclude_paths"], "window_start": "2026-10-01T00:00:00Z",
             "checked_at": "2026-11-03T00:00:00Z", "commits": [
                 {"sha": "inside", "date": "2026-11-02T04:30:00Z"}, {"sha": "next-day", "date": "2026-11-02T05:00:00Z"}]}}}
-        self.assertEqual(renderer.activity_count(snapshot, self.project, start, end), 1)
-        snapshot["projects"]["archive"]["window_start"] = end.isoformat()
-        self.assertIsNone(renderer.activity_count(snapshot, self.project, start, end))
+        now = renderer.parse_datetime("2026-11-03T00:00:00Z")
+        self.assertEqual(renderer.activity_count(snapshot, self.project, start, end, now=now), 1)
+        row = snapshot["projects"]["archive"]
+        row["checked_at"] = "2026-11-02T04:00:00Z"
+        self.assertIsNone(renderer.activity_count(snapshot, self.project, start, end, now=now))
+        row["checked_at"] = end.isoformat()
+        self.assertEqual(renderer.activity_count(snapshot, self.project, start, end, now=now), 1)
+        row["window_start"] = end.isoformat()
+        self.assertIsNone(renderer.activity_count(snapshot, self.project, start, end, now=now))
+
+    def test_completed_days_and_weeks_require_full_coverage(self):
+        for length in (1, 7):
+            start = renderer.current_day_start(date(2026, 10, 19))
+            end = start + timedelta(days=length)
+            checked = start + timedelta(hours=12)
+            row = {"state": "ok", "repo": self.project["repo"], "paths": self.project["pathspecs"],
+                   "exclude_paths": self.project["exclude_paths"], "window_start": start.isoformat(),
+                   "checked_at": checked.isoformat(), "commits": []}
+            snapshot = {"projects": {"archive": row}}
+            for commits in ([], [{"sha": "one", "date": (start + timedelta(hours=1)).isoformat()}]):
+                row["commits"] = commits
+                with self.subTest(days=length, commits=len(commits)):
+                    row["checked_at"] = checked.isoformat()
+                    self.assertEqual(renderer.activity_count(snapshot, self.project, start, end, now=checked), len(commits))
+                    self.assertIsNone(renderer.activity_count(snapshot, self.project, start, end, now=end))
+                    self.assertIsNone(renderer.activity_count(snapshot, self.project, start, end, now=end + timedelta(days=1)))
+                    row["checked_at"] = (end - timedelta(microseconds=1)).isoformat()
+                    self.assertIsNone(renderer.activity_count(snapshot, self.project, start, end, now=end))
+                    row["checked_at"] = end.isoformat()
+                    self.assertEqual(renderer.activity_count(snapshot, self.project, start, end, now=end), len(commits))
+                    self.assertIsNone(renderer.activity_count(snapshot, self.project, start, end, now=start - timedelta(seconds=1)))
+                    row["window_start"] = (start + timedelta(seconds=1)).isoformat()
+                    self.assertIsNone(renderer.activity_count(snapshot, self.project, start, end, now=end))
+                    row["window_start"] = start.isoformat()
+
+    def test_bucket_loaders_use_one_frozen_toronto_now(self):
+        now = renderer.parse_datetime("2026-10-23T02:00:00Z")  # Still October 22 in Toronto.
+        row = {"state": "ok", "repo": self.project["repo"], "paths": self.project["pathspecs"],
+               "exclude_paths": self.project["exclude_paths"], "window_start": "2026-10-01T00:00:00Z",
+               "checked_at": "2026-10-22T18:00:00Z", "commits": []}
+        with patch.object(renderer, "load_activity_snapshot", return_value={"projects": {"archive": row}}):
+            daily = renderer.load_daily_activity_buckets([self.project], num_days=2, now=now)
+            weekly = renderer.load_weekly_activity_buckets([self.project], num_weeks=2, now=now)
+            self.assertEqual([bucket.start.date() for bucket in daily], [date(2026, 10, 21), date(2026, 10, 22)])
+            self.assertEqual([bucket.start.date() for bucket in weekly], [date(2026, 10, 12), date(2026, 10, 19)])
+            self.assertEqual([bucket.total for bucket in daily], [0, 0])
+            self.assertEqual([bucket.total for bucket in weekly], [0, 0])
+            row["checked_at"] = "2026-10-21T18:00:00Z"
+            self.assertEqual([bucket.total for bucket in renderer.load_daily_activity_buckets([self.project], num_days=2, now=now)], [None, None])
+            row["checked_at"] = "2026-10-18T18:00:00Z"
+            self.assertEqual([bucket.total for bucket in renderer.load_weekly_activity_buckets([self.project], num_weeks=2, now=now)], [None, None])
+
+    def test_observation_freshness_has_48_hour_grace_without_advancing_check_time(self):
+        for hours, stale in ((24, False), (47, False), (48, False), (49, True)):
+            observation = {"state": "matches", "checked_at": (self.now - timedelta(hours=hours)).isoformat()}
+            before = dict(observation)
+            with self.subTest(hours=hours):
+                label = renderer.observation_label(observation, now=self.now)
+                self.assertEqual("over 48 hours old" in label, stale)
+                self.assertEqual(observation, before)
+        observation = {"state": "matches", "checked_at": (self.now - timedelta(hours=48, microseconds=1)).isoformat()}
+        self.assertIn("over 48 hours old", renderer.observation_label(observation, now=self.now))
 
     def test_archive_url_becomes_a_git_path_and_unknown_is_rendered_explicitly(self):
         project = SimpleNamespace(project_id="archive", display_name="Archive", project_page_href="https://sgwoods.github.io/public/archive.html")
