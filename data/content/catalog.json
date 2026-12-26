@@ -5388,9 +5388,9 @@
   ],
   "outputs_sha256": {
     "CONTENT-INVENTORY.md": "f86b02ace884f826df59d556d22b330c4346997561b25518ed4df378e8329d8f",
-    "data/content/artifacts.jsonl": "b70fad0258f4e39af155d9b5cfafab697d7b91db860a79bee9b673d0af010249",
+    "data/content/artifacts.jsonl": "0314cc897b6f51b8d6ff276e7717fbd4c3a4de63ae6da0faf8b5fa027ea13a61",
     "data/content/sources.json": "6290107f2fcdd1edc9313549ee90a140d49425ac5b57757a7b542c07a5eb94c5",
-    "data/content/update-requests.json": "67a4112b62a09349a9590437fa82a61338958ed339619dcf5794c58545a89762"
+    "data/content/update-requests.json": "75ede3f4bf8c738cb735e0772ce34c6507e1bf122100056c8ea2f949dbefca55"
   },
   "project_status_manifests": [
     "canberra-research/project-manifest.json",
@@ -5427,7 +5427,7 @@
   "schema_version": "1.0",
   "scope": "Every versioned regular file plus descriptors for the five generated inventory outputs; no ignored/untracked/private files or other repositories.",
   "source_records": 136,
-  "source_tree_sha256": "f98c07e13d574d39f47cc2a8f48f6bb69237312e7e686b8341496d95f3be8959",
+  "source_tree_sha256": "8a82a7f174154bb6689eab7be48c87a925f20bddda5948ad8a7114beb404f878",
   "sources": "data/content/sources.json",
   "update_requests": "data/content/update-requests.json"
 }
