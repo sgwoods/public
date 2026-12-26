@@ -5,7 +5,7 @@ public default-branch history and project-owned released status. It answers
 "where is committed working activity occurring?", not "what has shipped?" or
 "how many hours did this take?". The homepage links it at `#working-activity`.
 
-## Why a separate view
+## Why a separate view: October 22 baseline
 
 - AI Briefing exports an allowlisted public code mirror. Its eight public commits
   were all dated October 22 at this audit, while its private working history had
@@ -20,8 +20,8 @@ public default-branch history and project-owned released status. It answers
   Firstmate is the development platform, not a separate work project in this suite.
   Do not substitute its repository or private agent-state backups for Star Swarm work.
 
-The initial AI Briefing report is a **hub-assisted baseline**, not an installed
-source exporter. All 391 commits are **unclassified**, not presumed coding.
+The initial AI Briefing report was a **hub-assisted baseline**, not an installed
+source exporter. All 391 commits were **unclassified**, not presumed coding.
 Its daily dates use America/Toronto; for example early-UTC October 15 work can
 belong to October 14 locally. Counts were collected from a pinned head with all
 pages read; only date aggregates were retained. The public workflow must never
@@ -140,8 +140,11 @@ a Pages build. If the chosen mechanism suppresses push workflows, use the existi
 supported hub notification after the approved report lands. Daily public refreshes
 keep presentation current but cannot independently refresh private source reports.
 
-First source setup: AI Briefing, using the prompt in `REPOSITORY-HANDOFFS.md`.
-Star Swarm and Aurora separately remain awaiting source reports, not zero-activity projects.
+The October handoff queue requested source-owned reporters, starting with AI
+Briefing. The December 26 owner-side broker now supplies measured mapped GitHub
+history for all nine registered software projects. Source-owned upkeep and any
+unavailable other-machine working lanes remain separate handoff work; a mapped
+remote-history zero does not establish no development.
 
 ## Owner-Approved Broker and Coverage (December 26, 2026)
 

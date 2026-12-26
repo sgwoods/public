@@ -7,18 +7,20 @@ over making the dashboard appear newly updated.
 
 | Order | Project | State / bounded outcome |
 | --- | --- | --- |
-| Activity priority | AI Briefing | Ready to send: owner-approved daily working report and classified upkeep. Prompt below; existing release export remains unchanged. |
+| Activity follow-up | AI Briefing | Broker reporting is live; source-owned classification/upkeep is optional follow-up. Existing release export remains unchanged. |
 | 1 | AI Dystopia Quotes | Ready to send: review the one source/export difference, deliberately publish only if approved, add shared freshness support. Prompt below. |
-| 2 | Windigo Portfolio Portal | Awaiting handoff: establish sanitized export for existing `confidential-project` identity, verify active branch/runtime/release privately. |
-| 3 | Financial Planner | Awaiting handoff: owner-reviewed sanitized export; confirm active runtime and release policy without exporting planning data. |
-| 4 | Woods Financial Dashboard | Awaiting handoff: sanitized export and private discrepancy/runtime review; keep separate from the other two applications. |
+| 2 | Windigo Portfolio Portal | Approved broker metadata/activity live; verify active branch/runtime/release privately. Keep existing `confidential-project` identity. |
+| 3 | Financial Planner | Approved broker metadata/activity live; confirm active runtime and release policy without exporting planning data. |
+| 4 | Woods Financial Dashboard | Approved broker metadata/activity live; private discrepancy/runtime review remains source-owned and separate. |
+| Other-machine coverage | Aurora | Obtain an approved aggregate of the actual working lane; public GitHub history is not complete private/local development coverage. |
+| Registration | Virtual Bookshelf | Reconcile conflicted PR 18, validate against current main, then obtain merge/publication approval. |
 
 AI Briefing's release export and Star Swarm's deployment notification were verified
-in the October 22 audit. AI Briefing now needs the separate working-activity export,
-not another release-export repair. Aurora is managed on another machine: its
-working-history report follows AI Briefing, without changing its release lane.
-Star Swarm's separate working report follows that, measured from Star Swarm's
-actual working history. Firstmate is the development platform used to build it,
+in the October 22 audit and rechecked December 26. The broker now supplies their
+mapped GitHub working-volume reports; this does not establish source-owned
+classification or other-machine coverage. Aurora is managed on another machine:
+its actual working lane needs an approved report without changing its release
+lane. Firstmate is the development platform used to build Star Swarm,
 not a separate source-report handoff. Never combine Star Swarm and Aurora work.
 MMath and PhD
 freshness-template improvements can be considered after the active queue; their
@@ -27,8 +29,8 @@ the portfolio overview and are not another cross-repository setup campaign.
 
 If the previously supplied Quotes prompt is already running, verify that reply
 first; do not start two source handoffs concurrently. Its numbered section below
-is intentionally unchanged so existing forwarded prompts stay valid. Otherwise
-the next newly requested handoff is AI Briefing working activity.
+is intentionally unchanged so existing forwarded prompts stay valid. Use the
+current queue above rather than repeating an already completed broker setup.
 
 ## AI Briefing working activity: prompt to send
 
