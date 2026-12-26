@@ -57,7 +57,7 @@ Current branch snapshot: `main`
 | Project | Surface Class | Visibility | Priority | Current Manifest State |
 | --- | --- | --- | --- | --- |
 | [Aurora Galactica](aurora-galactica.html) | Standalone repo export | Public | Protect public surfaces | 1.4.2; 1.4.2 is user-approved for production from accepted beta5, after final production gates. The deployed lane build-info.json is the authority for current identity. Expert consistency remains limited. |
-| [Star Swarm](star-swarm.html) | Standalone repo / hosted build import | Public | Protect public surfaces | Build e5c1602; Playable formation shooter and promptable content system; canonical architecture and roadmap remain in the source repository. |
+| [Star Swarm](star-swarm.html) | Standalone repo / hosted build import | Public | Protect public surfaces | Build a0a7af4; Playable formation shooter and promptable content system; canonical architecture and roadmap remain in the source repository. |
 | [Windigo Portfolio Portal](confidential-project.html) | Private project summary | Private code and data / approved public summary | Private tracking | Private development; release not verified; Reviewable property operations and reconciliation |
 | [Financial Planner](financial-planner.html) | Private project summary | Private code and data / approved public summary | Private tracking | Private development; release not verified; Evidence-backed planning and explicit assumptions |
 | [Woods Financial Dashboard](woods-financial-dashboard.html) | Private project summary | Private code and data / approved public summary | Private tracking | Private development; release not verified; Source-faithful financial review with clear modeling assumptions |
@@ -95,7 +95,7 @@ Current branch snapshot: `main`
 - Visibility: Public
 - Priority now: Protect public surfaces
 - Time-energy-value: energy medium; value high; horizon short
-- Current manifest state: Published build: Build e5c1602. Project direction: Playable formation shooter and promptable content system; canonical architecture and roadmap remain in the source repository.. Snapshot source date: December 7, 2026.
+- Current manifest state: Published build: Build a0a7af4. Project direction: Playable formation shooter and promptable content system; canonical architecture and roadmap remain in the source repository.. Snapshot source date: December 26, 2026.
 - Likely current work: Independent game/content-platform development using Claude and Firstmate, entirely separate from Aurora. Source-owned architecture describes the tested variants, simulation, pack/editing, forge and replay tools; the hub imports the deployed build identity.
 - Next step: Review the source-owned milestone-documentation PR after its checks, then choose one bounded replay-identity or reproducible-capture item. Do not treat unmerged roadmap corrections as shipped features.
 - Quality: State documentation is checked by tests, and deployment is gated by CI. This audit verified build identity and CI, not exhaustive gameplay quality.
