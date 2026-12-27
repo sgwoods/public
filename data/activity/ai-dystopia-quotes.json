@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-27T14:29:30.347608Z",
+  "checked_at": "2026-12-27T20:31:21.429288Z",
   "days": [
     {
       "automation": 0,
@@ -198,7 +198,7 @@
       "unclassified": 0
     }
   ],
-  "generated_at": "2026-12-27T14:29:33.896570Z",
+  "generated_at": "2026-12-27T20:31:25.376084Z",
   "project_id": "ai-dystopia-quotes",
   "report_basis": "owner-approved-export",
   "schema_version": "1.0",
