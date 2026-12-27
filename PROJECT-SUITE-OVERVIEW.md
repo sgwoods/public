@@ -62,7 +62,7 @@ Current branch snapshot: `main`
 | [Financial Planner](financial-planner.html) | Private project summary | Private code and data / approved public summary | Private tracking | Private development; release not verified; Evidence-backed planning and explicit assumptions |
 | [Woods Financial Dashboard](woods-financial-dashboard.html) | Private project summary | Private code and data / approved public summary | Private tracking | Private development; release not verified; Source-faithful financial review with clear modeling assumptions |
 | [AI Dystopia Quotes](ai-dystopia-quotes.html) | Standalone repo export | Public | Steady advance | Active curation + publishing; Growing the approved canon and widening discovery |
-| [AI Briefing](ai-briefing.html) | Standalone repo export | Public code and publication / private operations | Protect public surfaces | v0.2.91-beta · edition 2026-12-26 + deep dive; Beta: aggressive fact checking before email and audio, wider source coverage; podcast listing after four green weeks. |
+| [AI Briefing](ai-briefing.html) | Standalone repo export | Public code and publication / private operations | Protect public surfaces | v0.2.91-beta · edition 2026-12-27 + deep dive; Beta: aggressive fact checking before email and audio, wider source coverage; podcast listing after four green weeks. |
 | [PhD renovation project](phd-renovation.html) | Standalone repo export | Public | Steady advance | 1.0.0; Intake triage |
 | [Masters of Mathematics renovation project](mmath-renovation.html) | Standalone repo export | Public | Protect public surfaces | 1.0.0-rc.1; Portability hardening and disciplined post-RC continuation |
 | [Steven Woods Public Record Project](https://sgwoods.github.io/public/steven-woods-research.html) | Shared-public archive subproject | Public | Steady advance | Active research archive; Text-first recovery, private Riddick transcription, and verified media attribution |
@@ -166,7 +166,7 @@ Current branch snapshot: `main`
 - Visibility: Public code and publication / private operations
 - Priority now: Protect public surfaces
 - Time-energy-value: energy medium; value high; horizon short
-- Current manifest state: Current release: v0.2.91-beta · edition 2026-12-26 + deep dive. Current focus: Beta: aggressive fact checking before email and audio, wider source coverage; podcast listing after four green weeks.. Snapshot source date: December 25, 2026.
+- Current manifest state: Current release: v0.2.91-beta · edition 2026-12-27 + deep dive. Current focus: Beta: aggressive fact checking before email and audio, wider source coverage; podcast listing after four green weeks.. Snapshot source date: December 25, 2026.
 - Likely current work: Daily beta briefing, newsletter and podcast publication, aggressive fact-checking, quality tracking and bounded reader feedback. Exact release/edition/source facts are rendered from the owner-maintained manifest, not copied into this manual narrative.
 - Next step: Maintain the existing release export and reviewed working-volume report as separate interfaces. Reconcile roadmap labels against shipped releases and measure sustained quality before podcast-listing or audience expansion.
 - Quality: December 26 release, public tag, status page and hub identity agreed. Editorial correctness, delivery and audio quality require source quality-gate evidence; a matching export is not proof of those outcomes.
