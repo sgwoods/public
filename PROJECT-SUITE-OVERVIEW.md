@@ -97,7 +97,7 @@ Current branch snapshot: `main`
 - Time-energy-value: energy medium; value high; horizon short
 - Current manifest state: Published build: Build a0a7af4. Project direction: Playable formation shooter and promptable content system; canonical architecture and roadmap remain in the source repository.. Snapshot source date: December 26, 2026.
 - Likely current work: Independent game/content-platform development using Claude and Firstmate, entirely separate from Aurora. Source-owned architecture describes the tested variants, simulation, pack/editing, forge and replay tools; the hub imports the deployed build identity.
-- Next step: Review the source-owned milestone-documentation PR after its checks, then choose one bounded replay-identity or reproducible-capture item. Do not treat unmerged roadmap corrections as shipped features.
+- Next step: The milestone-documentation PR merged and deployed on December 26, and Milestone 3 is recorded as complete. Next, land the licence and provenance fix for the public build, then run the footage-to-pack derivation experiment for the second Aurora claim. Do not treat unmerged work as shipped features.
 - Quality: State documentation is checked by tests, and deployment is gated by CI. This audit verified build identity and CI, not exhaustive gameplay quality.
 - Coordination note: Firstmate is development tooling, not a separate portfolio work series. Measure only Star Swarm's own history. Source architecture and roadmap remain authoritative; this hub does not duplicate a changing feature checklist.
 - Drift note: December 26 audit verified a clean deployed build matching public main and a successful deployment/notification run. A rebuilt bundle can have a newer build time without a newer source commit.
