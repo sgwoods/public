@@ -1,13 +1,6 @@
 {
-  "checked_at": "2026-12-27T02:27:37.606237Z",
+  "checked_at": "2026-12-27T08:28:32.923704Z",
   "days": [
-    {
-      "automation": 0,
-      "date": "2026-11-29",
-      "development": 0,
-      "publication": 0,
-      "unclassified": 0
-    },
     {
       "automation": 0,
       "date": "2026-11-30",
@@ -196,15 +189,22 @@
       "development": 0,
       "publication": 0,
       "unclassified": 0
+    },
+    {
+      "automation": 0,
+      "date": "2026-12-27",
+      "development": 0,
+      "publication": 0,
+      "unclassified": 0
     }
   ],
-  "generated_at": "2026-12-27T02:27:40.272893Z",
+  "generated_at": "2026-12-27T08:28:35.711349Z",
   "project_id": "financial-planner",
   "report_basis": "owner-approved-export",
   "schema_version": "1.0",
   "scope": "working-all-branches",
   "timezone": "America/Toronto",
   "uncommitted_work": "not_checked",
-  "window_end": "2026-12-27",
-  "window_start": "2026-11-29"
+  "window_end": "2026-12-28",
+  "window_start": "2026-11-30"
 }
