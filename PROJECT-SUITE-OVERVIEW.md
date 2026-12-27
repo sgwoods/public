@@ -7,7 +7,7 @@ Repo-owned portfolio coordination: 16 active summaries, comprising six public so
 This overview tracks the current repo coordination state in this checkout.
 Per-project manifests remain the factual status layer; this overview is the portfolio judgment layer.
 
-Current branch snapshot: `fm/hub-star-swarm-next`
+Current branch snapshot: `main`
 
 ## What This Page Is For
 
