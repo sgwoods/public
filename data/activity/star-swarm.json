@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-26T20:11:48.253085Z",
+  "checked_at": "2026-12-27T02:27:48.823930Z",
   "days": [
     {
       "automation": 0,
@@ -195,10 +195,10 @@
       "date": "2026-12-26",
       "development": 0,
       "publication": 0,
-      "unclassified": 1
+      "unclassified": 2
     }
   ],
-  "generated_at": "2026-12-26T20:13:26.243216Z",
+  "generated_at": "2026-12-27T02:29:23.696587Z",
   "project_id": "star-swarm",
   "report_basis": "owner-approved-export",
   "schema_version": "1.0",
