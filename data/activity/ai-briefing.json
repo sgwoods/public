@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-27T08:24:22.707005Z",
+  "checked_at": "2026-12-27T14:27:29.160992Z",
   "days": [
     {
       "automation": 0,
@@ -188,17 +188,17 @@
       "date": "2026-12-26",
       "development": 0,
       "publication": 0,
-      "unclassified": 3
+      "unclassified": 10
     },
     {
       "automation": 0,
       "date": "2026-12-27",
       "development": 0,
       "publication": 0,
-      "unclassified": 0
+      "unclassified": 1
     }
   ],
-  "generated_at": "2026-12-27T08:26:19.082903Z",
+  "generated_at": "2026-12-27T14:29:30.339795Z",
   "project_id": "ai-briefing",
   "report_basis": "owner-approved-export",
   "schema_version": "1.0",
