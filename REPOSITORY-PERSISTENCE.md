@@ -6,6 +6,8 @@ branch `main`. This inventories local persistence, not a new release or research
 completeness claim. Private projects' code/data must remain in their own private
 repositories; only their approved summaries belong here.
 
+Current shared baseline, added December 28, 2026: [Project Safety And Recovery Standard 1.0.0](PROJECT-SAFETY-AND-RECOVERY.md), with a [private adoption template and reusable prompt](PROJECT-SAFETY-AND-RECOVERY-TEMPLATE.md). It defines secret-store, exposure-check, remote-persistence and independent-restore requirements. The inventory below remains a dated audit, not a current compliance claim; project-specific evidence stays private.
+
 ## Findings and actions
 
 - The initial working tree was clean: no staged, modified, deleted, or untracked

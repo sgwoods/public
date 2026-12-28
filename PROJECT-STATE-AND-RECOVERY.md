@@ -2,6 +2,8 @@
 
 Updated: 2026-05-09
 
+Shared policy added December 28, 2026: [Project Safety And Recovery Standard 1.0.0](PROJECT-SAFETY-AND-RECOVERY.md) is the current generic baseline for secrets, persistence and independently tested recovery. Use its [adoption template](PROJECT-SAFETY-AND-RECOVERY-TEMPLATE.md) in approved private storage. This policy addition does not refresh the historical recovery observations below or establish full-system recovery.
+
 ## Current recommended working model
 
 This section supersedes the earlier recovery-only framing below.

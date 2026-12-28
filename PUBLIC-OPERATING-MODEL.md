@@ -1,6 +1,6 @@
 # Public Repo Operating Model
 
-Updated: `2026-12-26`
+Updated: `2026-12-28` (shared safety/recovery policy added; historical observations retain their dates)
 
 This file defines the intended ongoing role of `sgwoods/public`.
 
@@ -43,6 +43,10 @@ Use these classes consistently when deciding where work belongs.
 | Legacy, compatibility, or deprecated patterns | Transitional aliases, duplicate publication paths, or older local clone habits that should not expand casually | `data/projects/codex-test1.json`, `codex-test1.html`, the bridge `data/projects/quack-com.json`, the bridge `data/projects/kinitos-neoedge.json`, older sparse single-purpose local clones of `public`, deprecated `/Users/stevenwoods/GitPages/public` checkout, optional recovery-lane iCloud clones | Keep only when needed for continuity or compatibility; label them clearly |
 
 ## Ongoing ownership model
+
+### Shared safety and recovery standard
+
+`public` owns [Project Safety And Recovery Standard 1.0.0](PROJECT-SAFETY-AND-RECOVERY.md) and its [generic adoption template](PROJECT-SAFETY-AND-RECOVERY-TEMPLATE.md). Projects reference a reviewed version/commit from their normal instructions and maintain their own implementation and dated evidence privately. Only generic policy and unfilled templates belong here; credential inventories, vault references, recovery locations, detailed findings and receipts do not. This creates no public registry of private projects and expands no publication allowlist. Policy adoption and verified implementation are separate states.
 
 ### Public-information maintainer and consumer machines
 

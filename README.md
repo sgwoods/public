@@ -11,6 +11,7 @@ It is not just a standalone project site. Its job is to provide one clear public
 
 Start here in this repo:
 
+- [PROJECT-SAFETY-AND-RECOVERY.md](PROJECT-SAFETY-AND-RECOVERY.md): shared versioned standard for secrets, durable state and tested recovery; [private adoption template and reusable prompt](PROJECT-SAFETY-AND-RECOVERY-TEMPLATE.md).
 - [CONTENT-INVENTORY.md](CONTENT-INVENTORY.md): repository-wide file, text, recording, transcript and provenance inventory.
 - [Machine content catalog](data/content/catalog.json): start here for programmatic discovery; [consumer contract](CONTENT-INVENTORY-INTERFACE.md).
 - [CONTENT-REQUEST-TRIAGE.md](CONTENT-REQUEST-TRIAGE.md): per-request dispositions, ranked next work and decisions for Steven; [machine decision register](data/content/request-triage.json).
