@@ -1,13 +1,6 @@
 {
-  "checked_at": "2026-12-28T02:30:39.000806Z",
+  "checked_at": "2026-12-28T08:32:05.954885Z",
   "days": [
-    {
-      "automation": 0,
-      "date": "2026-11-30",
-      "development": 0,
-      "publication": 0,
-      "unclassified": 15
-    },
     {
       "automation": 0,
       "date": "2026-12-01",
@@ -195,16 +188,23 @@
       "date": "2026-12-27",
       "development": 0,
       "publication": 0,
-      "unclassified": 23
+      "unclassified": 24
+    },
+    {
+      "automation": 0,
+      "date": "2026-12-28",
+      "development": 0,
+      "publication": 0,
+      "unclassified": 1
     }
   ],
-  "generated_at": "2026-12-28T02:32:53.036332Z",
+  "generated_at": "2026-12-28T08:34:27.523536Z",
   "project_id": "ai-briefing",
   "report_basis": "owner-approved-export",
   "schema_version": "1.0",
   "scope": "working-all-branches",
   "timezone": "America/Toronto",
   "uncommitted_work": "not_checked",
-  "window_end": "2026-12-28",
-  "window_start": "2026-11-30"
+  "window_end": "2026-12-29",
+  "window_start": "2026-12-01"
 }
