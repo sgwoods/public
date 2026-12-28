@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28T08:37:07.351361Z",
+  "checked_at": "2026-12-28T14:37:49.128199Z",
   "days": [
     {
       "automation": 0,
@@ -198,7 +198,7 @@
       "unclassified": 0
     }
   ],
-  "generated_at": "2026-12-28T08:37:12.385864Z",
+  "generated_at": "2026-12-28T14:37:53.852976Z",
   "project_id": "mmath-renovation",
   "report_basis": "owner-approved-export",
   "schema_version": "1.0",
