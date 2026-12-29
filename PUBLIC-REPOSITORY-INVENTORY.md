@@ -9,6 +9,7 @@ public-only classification; private project details are intentionally excluded.
 | --- | --- | --- |
 | [news-pipeline](https://github.com/sgwoods/news-pipeline) | AI Briefing public code | Active verified exporter, v0.1.4-beta at the October 22 audit |
 | [ai-briefing](https://github.com/sgwoods/ai-briefing) | AI Briefing publication and podcast hosting | Attached to AI Briefing; not a duplicate project |
+| [drive-auditor](https://github.com/sgwoods/drive-auditor) | Drive Auditor source | Added December 29, 2026; exports its own page and status |
 | [star-swarm](https://github.com/sgwoods/star-swarm) | Independent game/content platform built using Claude and Firstmate; a parallel comparative attempt entirely separate from Aurora | Track its own source activity, working report, deployment, and roadmap under `star-swarm` |
 | [firstmate](https://github.com/sgwoods/firstmate) | Supporting development platform used for Star Swarm; public fork of kunchenguid/firstmate | Reference only; not a separate portfolio project or working-activity series. Do not substitute Firstmate repository activity or agent-state backups for Star Swarm development |
 | [Codex-Test1](https://github.com/sgwoods/Codex-Test1) | Aurora source | Already tracked; other-machine exporter handoff remains |

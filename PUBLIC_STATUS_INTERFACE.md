@@ -32,6 +32,7 @@ Examples:
 - `mmath-renovation`
 - `ai-dystopia-quotes`
 - `ai-briefing`
+- `drive-auditor`
 
 This document is not the default publishing contract for shared-public
 subprojects such as:
@@ -86,6 +87,7 @@ Current canonical standalone-project files:
 - `data/projects/mmath-renovation.json`
 - `data/projects/ai-dystopia-quotes.json`
 - `data/projects/ai-briefing.json`
+- `data/projects/drive-auditor.json`
 - `data/projects/star-swarm.json` (hub-managed deployed-build import)
 - `data/projects/confidential-project.json`
 

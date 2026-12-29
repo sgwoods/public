@@ -1,13 +1,13 @@
 # Project Suite Overview
 
-Updated: `2026-12-26`
+Updated: `2026-12-29`
 
-Repo-owned portfolio coordination: 16 active summaries, comprising six public software/publication projects, seven archives, and three private projects with approved public metadata only. Windigo is the Costa Rica rental portal, separate from Financial Planner and Woods Financial Dashboard. Public commit charts and approved working-history volume are independent lenses, never summed. Private work reports contain dates/counts only; unclassified commits are not coding hours, quality or releases. Factual release/status fields remain project-owned, while priorities and these narrative judgments require deliberate review. See PORTFOLIO-AUDIT-2026-12-26.md for verified changes, reporting coverage and next work.
+Repo-owned portfolio coordination: 17 active summaries, comprising seven public software/publication projects, seven archives, and three private projects with approved public metadata only. Windigo is the Costa Rica rental portal, separate from Financial Planner and Woods Financial Dashboard. Public commit charts and approved working-history volume are independent lenses, never summed. Private work reports contain dates/counts only; unclassified commits are not coding hours, quality or releases. Factual release/status fields remain project-owned, while priorities and these narrative judgments require deliberate review. See PORTFOLIO-AUDIT-2026-12-26.md for verified changes, reporting coverage and next work.
 
 This overview tracks the current repo coordination state in this checkout.
 Per-project manifests remain the factual status layer; this overview is the portfolio judgment layer.
 
-Current branch snapshot: `main`
+Current branch snapshot: `drive-auditor-listing`
 
 ## What This Page Is For
 
@@ -33,7 +33,7 @@ Current branch snapshot: `main`
 
 - **Protect public surfaces** (4): Keep already-public software, docs, and dashboards trustworthy before expanding scope.
 - **Publish local progress** (0): High-value, usually lower-energy work where repo docs or manifests are already ahead of the public surface.
-- **Steady advance** (8): Important ongoing work that benefits from regular small batches rather than a one-off push.
+- **Steady advance** (9): Important ongoing work that benefits from regular small batches rather than a one-off push.
 - **Seed and clarify** (1): Early-stage areas where a small baseline is more valuable than broad exploration.
 - **Private tracking** (3): Keep only a high-level public summary while the underlying work remains private.
 
@@ -63,6 +63,7 @@ Current branch snapshot: `main`
 | [Woods Financial Dashboard](woods-financial-dashboard.html) | Private project summary | Private code and data / approved public summary | Private tracking | Continuing project; Financial Planner v0 archived; Unified financial information, source records and explicit planning assumptions |
 | [AI Dystopia Quotes](ai-dystopia-quotes.html) | Standalone repo export | Public | Steady advance | Active curation + publishing; Growing the approved canon and widening discovery |
 | [AI Briefing](ai-briefing.html) | Standalone repo export | Public code and publication / private operations | Protect public surfaces | v0.2.91-beta · edition 2026-12-27 + deep dive; Beta: aggressive fact checking before email and audio, wider source coverage; podcast listing after four green weeks. |
+| [Drive Auditor](drive-auditor.html) | Standalone repo export | Public code / private use on the owner's Mac | Steady advance | 0.1.012 · in use, still being built; Saving own copies of files other people own, and a private checklist for closing old accounts. |
 | [PhD renovation project](phd-renovation.html) | Standalone repo export | Public | Steady advance | 1.0.0; Intake triage |
 | [Masters of Mathematics renovation project](mmath-renovation.html) | Standalone repo export | Public | Protect public surfaces | 1.0.0-rc.1; Portability hardening and disciplined post-RC continuation |
 | [Steven Woods Public Record Project](https://sgwoods.github.io/public/steven-woods-research.html) | Shared-public archive subproject | Public | Steady advance | Active research archive; Text-first recovery, private Riddick transcription, and verified media attribution |
@@ -173,6 +174,20 @@ Current branch snapshot: `main`
 - Coordination note: Keep operational, subscriber and editorial data private. The public code mirror and private working history have different scopes and must not be summed. No release promotion follows a work-volume update.
 - Drift note: The release exporter is operating. The October working-activity baseline had become stale because public refreshes cannot read private working history; only an approved owner-side aggregate report can refresh that lens.
 - Public links: [Project page](ai-briefing.html), [Live experience](https://sgwoods.github.io/ai-briefing/), [Repository](https://github.com/sgwoods/news-pipeline), [Read AI Briefing](https://sgwoods.github.io/ai-briefing/), [Public code](https://github.com/sgwoods/news-pipeline), [Podcast feed](https://sgwoods.github.io/ai-briefing/podcast.xml), [Hub export handoff](AI-BRIEFING-EXPORT.md)
+
+### Drive Auditor
+
+- Surface class: Standalone repo export
+- Visibility: Public code / private use on the owner's Mac
+- Priority now: Steady advance
+- Time-energy-value: energy medium; value high; horizon short
+- Current manifest state: Current version: 0.1.012 · in use, still being built. Current focus: Saving own copies of files other people own, and a private checklist for closing old accounts.. Snapshot source date: December 29, 2026.
+- Likely current work: Fixing Google Drive sharing with the tool while its next actions are built. The exact version and commit come from the project's own manifest.
+- Next step: Add own copies of files other people own and a private checklist for closing old accounts, then matching everything inside a folder to the folder's sharing.
+- Quality: Changes to Drive are tested against a stand-in for Google, never a real account. A matching export shows which code was published, not that every change has been proven on real files.
+- Coordination note: Drive contents, file names, people and audit results are private and never belong in either repository. The project writes only drive-auditor.html and data/projects/drive-auditor.json here.
+- Drift note: The project exports its status by hand after an approved update, so main can be ahead of this listing.
+- Public links: [Project page](drive-auditor.html), [Repository](https://github.com/sgwoods/drive-auditor), [Public code](https://github.com/sgwoods/drive-auditor), [Privacy and safety](https://github.com/sgwoods/drive-auditor/blob/main/docs/PRIVACY-AND-SAFETY.md), [Roadmap](https://github.com/sgwoods/drive-auditor/blob/main/docs/ROADMAP.md)
 
 ### PhD renovation project
 

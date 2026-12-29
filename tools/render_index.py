@@ -31,6 +31,7 @@ PROJECT_ORDER = [
     "woods-financial-dashboard",
     "ai-dystopia-quotes",
     "ai-briefing",
+    "drive-auditor",
     "phd-renovation",
     "mmath-renovation",
     "steven-woods-research",

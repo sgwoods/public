@@ -79,11 +79,11 @@
                 <a class="heroHomeLink" href="index.html">Steven Woods</a>
             </div>
             <h1>Project Suite Overview</h1>
-            <p class="lead">Repo-owned portfolio coordination: 16 active summaries, comprising six public software/publication projects, seven archives, and three private projects with approved public metadata only. Windigo is the Costa Rica rental portal, separate from Financial Planner and Woods Financial Dashboard. Public commit charts and approved working-history volume are independent lenses, never summed. Private work reports contain dates/counts only; unclassified commits are not coding hours, quality or releases. Factual release/status fields remain project-owned, while priorities and these narrative judgments require deliberate review. See PORTFOLIO-AUDIT-2026-12-26.md for verified changes, reporting coverage and next work.</p>
+            <p class="lead">Repo-owned portfolio coordination: 17 active summaries, comprising seven public software/publication projects, seven archives, and three private projects with approved public metadata only. Windigo is the Costa Rica rental portal, separate from Financial Planner and Woods Financial Dashboard. Public commit charts and approved working-history volume are independent lenses, never summed. Private work reports contain dates/counts only; unclassified commits are not coding hours, quality or releases. Factual release/status fields remain project-owned, while priorities and these narrative judgments require deliberate review. See PORTFOLIO-AUDIT-2026-12-26.md for verified changes, reporting coverage and next work.</p>
             <div class="meta">
                 <div class="metaCard">
                     <span class="metaLabel">Tracked projects</span>
-                    <span class="metaValue">16</span>
+                    <span class="metaValue">17</span>
                     <div class="metaNote">Active project lines currently carried by this overview.</div>
                 </div>
                 <div class="metaCard">
@@ -98,7 +98,7 @@
                 </div>
                 <div class="metaCard">
                     <span class="metaLabel">Updated</span>
-                    <span class="metaValue">2026-12-26</span>
+                    <span class="metaValue">2026-12-29</span>
                     <div class="metaNote">Update this when the portfolio judgment layer changes materially.</div>
                 </div>
             </div>
@@ -114,7 +114,7 @@
             <div class="metaList">
                 <div class="notePanel">Keep one durable portfolio-level mental model in the repo instead of in chat only.</div><div class="notePanel">Separate factual project status from portfolio judgment, so the manifest exports can stay factual while priority and time-energy-value tradeoffs can change faster.</div><div class="notePanel">Make reprioritization explicit by editing one small source file and rerendering the public and repo-readable overview surfaces.</div>
             </div>
-            <div class="notePanel"><strong>Current branch snapshot:</strong> <code>main</code>. This page reflects the repo coordination state in this checkout, so it can run ahead of or behind the live public site until changes are published.</div>
+            <div class="notePanel"><strong>Current branch snapshot:</strong> <code>drive-auditor-listing</code>. This page reflects the repo coordination state in this checkout, so it can run ahead of or behind the live public site until changes are published.</div>
         </section>
 
         <section class="panel">
@@ -151,7 +151,7 @@
                 <article class="card">
                     <h3>Steady advance</h3>
                     <div class="detailList">
-                        <div><strong>Projects</strong> 8</div>
+                        <div><strong>Projects</strong> 9</div>
                     </div>
                     <p>Important ongoing work that benefits from regular small batches rather than a one-off push.</p>
                 </article>
@@ -403,6 +403,30 @@
 <div class="notePanel"><strong>Drift note</strong> The release exporter is operating. The October working-activity baseline had become stale because public refreshes cannot read private working history; only an approved owner-side aggregate report can refresh that lens.</div>
                 <div class="links">
                     <a class="button button--ghost" href="ai-briefing.html">Project page</a> <a class="button button--ghost" href="https://sgwoods.github.io/ai-briefing/">Live experience</a> <a class="button button--ghost" href="https://github.com/sgwoods/news-pipeline">Repository</a> <a class="button button--ghost" href="https://sgwoods.github.io/ai-briefing/">Read AI Briefing</a> <a class="button button--ghost" href="https://github.com/sgwoods/news-pipeline">Public code</a> <a class="button button--ghost" href="https://sgwoods.github.io/ai-briefing/podcast.xml">Podcast feed</a> <a class="button button--ghost" href="AI-BRIEFING-EXPORT.md">Hub export handoff</a>
+                </div>
+            </article>
+            <article class="entry suiteEntry" id="project-drive-auditor">
+                <div class="suiteEntryTop">
+                    <div>
+                        <h3 class="entryTitle">Drive Auditor</h3>
+                        <span class="entryMeta"><strong>Current manifest state</strong> Current version: 0.1.012 · in use, still being built. Current focus: Saving own copies of files other people own, and a private checklist for closing old accounts.. Snapshot source date: December 29, 2026.</span>
+                    </div>
+                    <a class="button" href="drive-auditor.html">Open project page</a>
+                </div>
+                <div class="badgeRow">
+                    <span class="badge">Standalone repo export</span><span class="badge">Public code / private use on the owner&#x27;s Mac</span><span class="badge">Steady advance</span><span class="badge">Energy medium</span><span class="badge">Value high</span><span class="badge">Horizon short</span>
+                </div>
+                <p class="suiteSummary">A private tool for the Mac that shows who can open your Google Drive files, points out the risky ones, and helps fix them, with a preview and a record of every change.</p>
+                <ul class="suiteFacts">
+                    <li><strong>Likely current work:</strong> Fixing Google Drive sharing with the tool while its next actions are built. The exact version and commit come from the project&#x27;s own manifest.</li>
+                    <li><strong>Next step:</strong> Add own copies of files other people own and a private checklist for closing old accounts, then matching everything inside a folder to the folder&#x27;s sharing.</li>
+                    <li><strong>Quality:</strong> Changes to Drive are tested against a stand-in for Google, never a real account. A matching export shows which code was published, not that every change has been proven on real files.</li>
+                    <li><strong>Coordination note:</strong> Drive contents, file names, people and audit results are private and never belong in either repository. The project writes only drive-auditor.html and data/projects/drive-auditor.json here.</li>
+
+                </ul>
+<div class="notePanel"><strong>Drift note</strong> The project exports its status by hand after an approved update, so main can be ahead of this listing.</div>
+                <div class="links">
+                    <a class="button button--ghost" href="drive-auditor.html">Project page</a> <a class="button button--ghost" href="https://github.com/sgwoods/drive-auditor">Repository</a> <a class="button button--ghost" href="https://github.com/sgwoods/drive-auditor">Public code</a> <a class="button button--ghost" href="https://github.com/sgwoods/drive-auditor/blob/main/docs/PRIVACY-AND-SAFETY.md">Privacy and safety</a> <a class="button button--ghost" href="https://github.com/sgwoods/drive-auditor/blob/main/docs/ROADMAP.md">Roadmap</a>
                 </div>
             </article>
             <article class="entry suiteEntry" id="project-phd-renovation">
