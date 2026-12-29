@@ -1,13 +1,6 @@
 {
-  "checked_at": "2026-12-29T02:47:11.707612Z",
+  "checked_at": "2026-12-29T08:43:24.888080Z",
   "days": [
-    {
-      "automation": 0,
-      "date": "2026-12-01",
-      "development": 0,
-      "publication": 0,
-      "unclassified": 0
-    },
     {
       "automation": 0,
       "date": "2026-12-02",
@@ -196,15 +189,22 @@
       "development": 0,
       "publication": 0,
       "unclassified": 23
+    },
+    {
+      "automation": 0,
+      "date": "2026-12-29",
+      "development": 0,
+      "publication": 0,
+      "unclassified": 0
     }
   ],
-  "generated_at": "2026-12-29T02:49:33.464412Z",
+  "generated_at": "2026-12-29T08:45:51.317045Z",
   "project_id": "aurora-galactica",
   "report_basis": "owner-approved-export",
   "schema_version": "1.0",
   "scope": "working-all-branches",
   "timezone": "America/Toronto",
   "uncommitted_work": "not_checked",
-  "window_end": "2026-12-29",
-  "window_start": "2026-12-01"
+  "window_end": "2026-12-30",
+  "window_start": "2026-12-02"
 }

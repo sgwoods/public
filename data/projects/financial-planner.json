@@ -9,10 +9,10 @@
   "private_metadata": {
     "activity": {
       "commit_count": 1,
-      "window_end": "2026-12-29T02:49:39.386939Z",
-      "window_start": "2026-12-01T05:00:00Z"
+      "window_end": "2026-12-29T08:45:57.235930Z",
+      "window_start": "2026-12-02T05:00:00Z"
     },
-    "checked_at": "2026-12-29T02:49:42.509384Z",
+    "checked_at": "2026-12-29T08:46:00.325717Z",
     "last_default_branch_commit_at": "2026-12-28T16:21:51Z",
     "release_version": null,
     "released_at": null,
@@ -23,7 +23,7 @@
   "repo_pushed_at": null,
   "repo_url": null,
   "schema_version": "1.0",
-  "status_generated_at": "2026-12-29T02:49:42.509544Z",
+  "status_generated_at": "2026-12-29T08:46:00.325914Z",
   "status_label": "Public status",
   "status_sync": "private-summary-v1",
   "status_value": "Private development; release not verified"
