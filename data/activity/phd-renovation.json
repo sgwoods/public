@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28T20:43:32.474920Z",
+  "checked_at": "2026-12-29T02:49:47.248768Z",
   "days": [
     {
       "automation": 0,
@@ -198,7 +198,7 @@
       "unclassified": 0
     }
   ],
-  "generated_at": "2026-12-28T20:43:36.100617Z",
+  "generated_at": "2026-12-29T02:49:50.975353Z",
   "project_id": "phd-renovation",
   "report_basis": "owner-approved-export",
   "schema_version": "1.0",

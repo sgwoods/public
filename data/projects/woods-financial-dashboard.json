@@ -8,12 +8,12 @@
   "focus_value": "Source-faithful financial review with clear modeling assumptions",
   "private_metadata": {
     "activity": {
-      "commit_count": 143,
-      "window_end": "2026-12-28T20:45:16.738678Z",
+      "commit_count": 156,
+      "window_end": "2026-12-29T02:51:34.159565Z",
       "window_start": "2026-12-01T05:00:00Z"
     },
-    "checked_at": "2026-12-28T20:45:20.694154Z",
-    "last_default_branch_commit_at": "2026-12-28T20:32:53Z",
+    "checked_at": "2026-12-29T02:51:37.987822Z",
+    "last_default_branch_commit_at": "2026-12-28T23:21:12Z",
     "release_version": null,
     "released_at": null,
     "report_basis": "Owner-approved export"
@@ -23,7 +23,7 @@
   "repo_pushed_at": null,
   "repo_url": null,
   "schema_version": "1.0",
-  "status_generated_at": "2026-12-28T20:45:20.694605Z",
+  "status_generated_at": "2026-12-29T02:51:37.988425Z",
   "status_label": "Public status",
   "status_sync": "private-summary-v1",
   "status_value": "Private development; release not verified"
