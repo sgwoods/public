@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "attempted_at": "2026-12-29T19:59:31+00:00",
+  "attempted_at": "2026-12-29T20:28:52+00:00",
   "date_basis": "committer",
   "definition": "Reachable public default-branch commits; archive scopes exclude their own project manifest. Includes merges; not a progress or release metric.",
   "projects": {
@@ -8,11 +8,11 @@
       "repo": "sgwoods/Codex-Test1",
       "paths": [],
       "exclude_paths": [],
-      "attempted_at": "2026-12-29T19:59:31+00:00",
+      "attempted_at": "2026-12-29T20:28:52+00:00",
       "state": "ok",
       "branch": "main",
       "branch_commit": "a3d07bb133162893ccacd1112043cc3722a56c81",
-      "checked_at": "2026-12-29T19:59:31+00:00",
+      "checked_at": "2026-12-29T20:28:52+00:00",
       "window_start": "2026-11-09T05:00:00+00:00",
       "commits": [
         {
@@ -165,11 +165,11 @@
       "repo": "sgwoods/star-swarm",
       "paths": [],
       "exclude_paths": [],
-      "attempted_at": "2026-12-29T19:59:31+00:00",
+      "attempted_at": "2026-12-29T20:28:52+00:00",
       "state": "ok",
       "branch": "main",
       "branch_commit": "a916b2994e0ba2a78d85a184cc12be39c9b7cef8",
-      "checked_at": "2026-12-29T19:59:31+00:00",
+      "checked_at": "2026-12-29T20:28:52+00:00",
       "window_start": "2026-11-09T05:00:00+00:00",
       "commits": [
         {
@@ -190,11 +190,11 @@
       "repo": "sgwoods/sci-fi-ai-dystopian-project",
       "paths": [],
       "exclude_paths": [],
-      "attempted_at": "2026-12-29T19:59:31+00:00",
+      "attempted_at": "2026-12-29T20:28:52+00:00",
       "state": "ok",
       "branch": "main",
       "branch_commit": "a0e7cc899512bdb0c3973903851387f993387b99",
-      "checked_at": "2026-12-29T19:59:31+00:00",
+      "checked_at": "2026-12-29T20:28:52+00:00",
       "window_start": "2026-11-09T05:00:00+00:00",
       "commits": []
     },
@@ -202,11 +202,11 @@
       "repo": "sgwoods/news-pipeline",
       "paths": [],
       "exclude_paths": [],
-      "attempted_at": "2026-12-29T19:59:31+00:00",
+      "attempted_at": "2026-12-29T20:28:52+00:00",
       "state": "ok",
       "branch": "main",
       "branch_commit": "1ca8826cee805e3c40bca1aa240c69df243c8a8b",
-      "checked_at": "2026-12-29T19:59:31+00:00",
+      "checked_at": "2026-12-29T20:28:52+00:00",
       "window_start": "2026-11-09T05:00:00+00:00",
       "commits": [
         {
@@ -319,10 +319,10 @@
       "repo": "sgwoods/drive-auditor",
       "paths": [],
       "exclude_paths": [],
-      "attempted_at": "2026-12-29T19:59:31+00:00",
+      "attempted_at": "2026-12-29T20:28:52+00:00",
       "branch": "main",
-      "branch_commit": "508345ebdbbab829914bbec848236822064902a8",
-      "checked_at": "2026-12-29T19:59:31+00:00",
+      "branch_commit": "d81da8a9671e03b57fb7a2d1140e4af661587da3",
+      "checked_at": "2026-12-29T20:28:52+00:00",
       "window_start": "2026-11-09T05:00:00+00:00",
       "state": "ok",
       "commits": [
@@ -373,6 +373,30 @@
         {
           "sha": "508345ebdbbab829914bbec848236822064902a8",
           "date": "2026-12-29T19:50:55Z"
+        },
+        {
+          "sha": "5ac497760fc65fad19aada58ed896eabb34a9e4e",
+          "date": "2026-12-29T20:02:11Z"
+        },
+        {
+          "sha": "f191c5981c4f841ddd9756dd48664805b57ad87b",
+          "date": "2026-12-29T20:06:55Z"
+        },
+        {
+          "sha": "32701bbf8eff5dc7b2b3dfebb9b3ab28433f8e7d",
+          "date": "2026-12-29T20:14:33Z"
+        },
+        {
+          "sha": "294d357956c103736d67ad289d9ffd996dc18906",
+          "date": "2026-12-29T20:19:08Z"
+        },
+        {
+          "sha": "16002555b667359a9f2354ab42fe30f59958a33f",
+          "date": "2026-12-29T20:24:32Z"
+        },
+        {
+          "sha": "d81da8a9671e03b57fb7a2d1140e4af661587da3",
+          "date": "2026-12-29T20:27:51Z"
         }
       ]
     },
@@ -380,11 +404,11 @@
       "repo": "sgwoods/phd-renovation",
       "paths": [],
       "exclude_paths": [],
-      "attempted_at": "2026-12-29T19:59:31+00:00",
+      "attempted_at": "2026-12-29T20:28:52+00:00",
       "state": "ok",
       "branch": "main",
       "branch_commit": "f5eea43d71fd35a48bd235b96088e495ce6d157d",
-      "checked_at": "2026-12-29T19:59:31+00:00",
+      "checked_at": "2026-12-29T20:28:52+00:00",
       "window_start": "2026-11-09T05:00:00+00:00",
       "commits": []
     },
@@ -392,11 +416,11 @@
       "repo": "sgwoods/mmath-renovation",
       "paths": [],
       "exclude_paths": [],
-      "attempted_at": "2026-12-29T19:59:31+00:00",
+      "attempted_at": "2026-12-29T20:28:52+00:00",
       "state": "ok",
       "branch": "main",
       "branch_commit": "408c9330f9dc7abfca86b8ae30a13808a6c4073c",
-      "checked_at": "2026-12-29T19:59:31+00:00",
+      "checked_at": "2026-12-29T20:28:52+00:00",
       "window_start": "2026-11-09T05:00:00+00:00",
       "commits": []
     },
@@ -409,11 +433,11 @@
       "exclude_paths": [
         "steven-woods-research/project-manifest.json"
       ],
-      "attempted_at": "2026-12-29T19:59:31+00:00",
+      "attempted_at": "2026-12-29T20:28:52+00:00",
       "state": "ok",
       "branch": "main",
-      "branch_commit": "7f844d34e7a493268b070d9578f8ad7305bf2fda",
-      "checked_at": "2026-12-29T19:59:31+00:00",
+      "branch_commit": "5b0a2a644af3c2995c449af5e7c51d68916e04ec",
+      "checked_at": "2026-12-29T20:28:52+00:00",
       "window_start": "2026-11-09T05:00:00+00:00",
       "commits": []
     },
@@ -426,11 +450,11 @@
       "exclude_paths": [
         "google-canada-research/project-manifest.json"
       ],
-      "attempted_at": "2026-12-29T19:59:31+00:00",
+      "attempted_at": "2026-12-29T20:28:52+00:00",
       "state": "ok",
       "branch": "main",
-      "branch_commit": "7f844d34e7a493268b070d9578f8ad7305bf2fda",
-      "checked_at": "2026-12-29T19:59:31+00:00",
+      "branch_commit": "5b0a2a644af3c2995c449af5e7c51d68916e04ec",
+      "checked_at": "2026-12-29T20:28:52+00:00",
       "window_start": "2026-11-09T05:00:00+00:00",
       "commits": []
     },
@@ -443,11 +467,11 @@
       "exclude_paths": [
         "inovia-research/project-manifest.json"
       ],
-      "attempted_at": "2026-12-29T19:59:31+00:00",
+      "attempted_at": "2026-12-29T20:28:52+00:00",
       "state": "ok",
       "branch": "main",
-      "branch_commit": "7f844d34e7a493268b070d9578f8ad7305bf2fda",
-      "checked_at": "2026-12-29T19:59:31+00:00",
+      "branch_commit": "5b0a2a644af3c2995c449af5e7c51d68916e04ec",
+      "checked_at": "2026-12-29T20:28:52+00:00",
       "window_start": "2026-11-09T05:00:00+00:00",
       "commits": []
     },
@@ -460,11 +484,11 @@
       "exclude_paths": [
         "canberra-research/project-manifest.json"
       ],
-      "attempted_at": "2026-12-29T19:59:31+00:00",
+      "attempted_at": "2026-12-29T20:28:52+00:00",
       "state": "ok",
       "branch": "main",
-      "branch_commit": "7f844d34e7a493268b070d9578f8ad7305bf2fda",
-      "checked_at": "2026-12-29T19:59:31+00:00",
+      "branch_commit": "5b0a2a644af3c2995c449af5e7c51d68916e04ec",
+      "checked_at": "2026-12-29T20:28:52+00:00",
       "window_start": "2026-11-09T05:00:00+00:00",
       "commits": []
     },
@@ -477,11 +501,11 @@
       "exclude_paths": [
         "sei-pittsburgh-research/project-manifest.json"
       ],
-      "attempted_at": "2026-12-29T19:59:31+00:00",
+      "attempted_at": "2026-12-29T20:28:52+00:00",
       "state": "ok",
       "branch": "main",
-      "branch_commit": "7f844d34e7a493268b070d9578f8ad7305bf2fda",
-      "checked_at": "2026-12-29T19:59:31+00:00",
+      "branch_commit": "5b0a2a644af3c2995c449af5e7c51d68916e04ec",
+      "checked_at": "2026-12-29T20:28:52+00:00",
       "window_start": "2026-11-09T05:00:00+00:00",
       "commits": []
     },
@@ -494,11 +518,11 @@
       "exclude_paths": [
         "quack/project-manifest.json"
       ],
-      "attempted_at": "2026-12-29T19:59:31+00:00",
+      "attempted_at": "2026-12-29T20:28:52+00:00",
       "state": "ok",
       "branch": "main",
-      "branch_commit": "7f844d34e7a493268b070d9578f8ad7305bf2fda",
-      "checked_at": "2026-12-29T19:59:31+00:00",
+      "branch_commit": "5b0a2a644af3c2995c449af5e7c51d68916e04ec",
+      "checked_at": "2026-12-29T20:28:52+00:00",
       "window_start": "2026-11-09T05:00:00+00:00",
       "commits": []
     },
@@ -511,11 +535,11 @@
       "exclude_paths": [
         "kinitos-neoedge/project-manifest.json"
       ],
-      "attempted_at": "2026-12-29T19:59:31+00:00",
+      "attempted_at": "2026-12-29T20:28:52+00:00",
       "state": "ok",
       "branch": "main",
-      "branch_commit": "7f844d34e7a493268b070d9578f8ad7305bf2fda",
-      "checked_at": "2026-12-29T19:59:31+00:00",
+      "branch_commit": "5b0a2a644af3c2995c449af5e7c51d68916e04ec",
+      "checked_at": "2026-12-29T20:28:52+00:00",
       "window_start": "2026-11-09T05:00:00+00:00",
       "commits": []
     }
