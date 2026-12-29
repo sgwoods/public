@@ -7,7 +7,7 @@ Repo-owned portfolio coordination: 17 active summaries, comprising seven public 
 This overview tracks the current repo coordination state in this checkout.
 Per-project manifests remain the factual status layer; this overview is the portfolio judgment layer.
 
-Current branch snapshot: `drive-auditor-listing`
+Current branch snapshot: `main`
 
 ## What This Page Is For
 
