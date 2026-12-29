@@ -5388,7 +5388,7 @@
   ],
   "outputs_sha256": {
     "CONTENT-INVENTORY.md": "b74576e045872d51db860b5fa7009e37ff09cf76e21a4128b1fcf0f3cc1e44a2",
-    "data/content/artifacts.jsonl": "f1bcd54442df4ac6125c9b2b3258783cb54a19bc177a92b85b4f5b6b19fb39e8",
+    "data/content/artifacts.jsonl": "bad9d6edb547e165bbeba91cd03b088e2d3368459343b3b890b02dcc8a3b8bf1",
     "data/content/sources.json": "29afeaf0d337e2276886f2b893216e0493f656c7410c55f557dc88bf9604b2c9",
     "data/content/update-requests.json": "6b30db34cc8bc87313f7e437f9f855c6c050b4c6b5c20a1c352ad69faac152c0"
   },
