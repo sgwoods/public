@@ -1,0 +1,210 @@
+{
+  "schema_version": "1.0",
+  "project_id": "drive-auditor",
+  "generated_at": "2026-12-29T20:28:18Z",
+  "checked_at": "2026-12-29T20:28:18Z",
+  "timezone": "America/Toronto",
+  "scope": "working-all-branches",
+  "report_basis": "owner-approved-export",
+  "uncommitted_work": "not_checked",
+  "window_start": "2026-12-02",
+  "window_end": "2026-12-30",
+  "days": [
+    {
+      "date": "2026-12-02",
+      "development": 0,
+      "publication": 0,
+      "automation": 0,
+      "unclassified": 0
+    },
+    {
+      "date": "2026-12-03",
+      "development": 0,
+      "publication": 0,
+      "automation": 0,
+      "unclassified": 0
+    },
+    {
+      "date": "2026-12-04",
+      "development": 0,
+      "publication": 0,
+      "automation": 0,
+      "unclassified": 0
+    },
+    {
+      "date": "2026-12-05",
+      "development": 0,
+      "publication": 0,
+      "automation": 0,
+      "unclassified": 0
+    },
+    {
+      "date": "2026-12-06",
+      "development": 0,
+      "publication": 0,
+      "automation": 0,
+      "unclassified": 0
+    },
+    {
+      "date": "2026-12-07",
+      "development": 0,
+      "publication": 0,
+      "automation": 0,
+      "unclassified": 0
+    },
+    {
+      "date": "2026-12-08",
+      "development": 0,
+      "publication": 0,
+      "automation": 0,
+      "unclassified": 0
+    },
+    {
+      "date": "2026-12-09",
+      "development": 0,
+      "publication": 0,
+      "automation": 0,
+      "unclassified": 0
+    },
+    {
+      "date": "2026-12-10",
+      "development": 0,
+      "publication": 0,
+      "automation": 0,
+      "unclassified": 0
+    },
+    {
+      "date": "2026-12-11",
+      "development": 0,
+      "publication": 0,
+      "automation": 0,
+      "unclassified": 0
+    },
+    {
+      "date": "2026-12-12",
+      "development": 0,
+      "publication": 0,
+      "automation": 0,
+      "unclassified": 0
+    },
+    {
+      "date": "2026-12-13",
+      "development": 0,
+      "publication": 0,
+      "automation": 0,
+      "unclassified": 0
+    },
+    {
+      "date": "2026-12-14",
+      "development": 0,
+      "publication": 0,
+      "automation": 0,
+      "unclassified": 0
+    },
+    {
+      "date": "2026-12-15",
+      "development": 0,
+      "publication": 0,
+      "automation": 0,
+      "unclassified": 0
+    },
+    {
+      "date": "2026-12-16",
+      "development": 0,
+      "publication": 0,
+      "automation": 0,
+      "unclassified": 0
+    },
+    {
+      "date": "2026-12-17",
+      "development": 0,
+      "publication": 0,
+      "automation": 0,
+      "unclassified": 0
+    },
+    {
+      "date": "2026-12-18",
+      "development": 0,
+      "publication": 0,
+      "automation": 0,
+      "unclassified": 0
+    },
+    {
+      "date": "2026-12-19",
+      "development": 0,
+      "publication": 0,
+      "automation": 0,
+      "unclassified": 0
+    },
+    {
+      "date": "2026-12-20",
+      "development": 0,
+      "publication": 0,
+      "automation": 0,
+      "unclassified": 0
+    },
+    {
+      "date": "2026-12-21",
+      "development": 0,
+      "publication": 0,
+      "automation": 0,
+      "unclassified": 0
+    },
+    {
+      "date": "2026-12-22",
+      "development": 0,
+      "publication": 0,
+      "automation": 0,
+      "unclassified": 0
+    },
+    {
+      "date": "2026-12-23",
+      "development": 0,
+      "publication": 0,
+      "automation": 0,
+      "unclassified": 0
+    },
+    {
+      "date": "2026-12-24",
+      "development": 0,
+      "publication": 0,
+      "automation": 0,
+      "unclassified": 0
+    },
+    {
+      "date": "2026-12-25",
+      "development": 0,
+      "publication": 0,
+      "automation": 0,
+      "unclassified": 0
+    },
+    {
+      "date": "2026-12-26",
+      "development": 0,
+      "publication": 0,
+      "automation": 0,
+      "unclassified": 0
+    },
+    {
+      "date": "2026-12-27",
+      "development": 0,
+      "publication": 0,
+      "automation": 0,
+      "unclassified": 0
+    },
+    {
+      "date": "2026-12-28",
+      "development": 0,
+      "publication": 0,
+      "automation": 0,
+      "unclassified": 7
+    },
+    {
+      "date": "2026-12-29",
+      "development": 0,
+      "publication": 0,
+      "automation": 0,
+      "unclassified": 11
+    }
+  ]
+}
