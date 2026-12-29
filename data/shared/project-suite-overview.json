@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-26",
-  "summary": "Repo-owned portfolio coordination: 16 active summaries, comprising six public software/publication projects, seven archives, and three private projects with approved public metadata only. Windigo is the Costa Rica rental portal, separate from Financial Planner and Woods Financial Dashboard. Public commit charts and approved working-history volume are independent lenses, never summed. Private work reports contain dates/counts only; unclassified commits are not coding hours, quality or releases. Factual release/status fields remain project-owned, while priorities and these narrative judgments require deliberate review. See PORTFOLIO-AUDIT-2026-12-26.md for verified changes, reporting coverage and next work.",
+  "updated_at": "2026-12-29",
+  "summary": "Repo-owned portfolio coordination: 17 active summaries, comprising seven public software/publication projects, seven archives, and three private projects with approved public metadata only. Windigo is the Costa Rica rental portal, separate from Financial Planner and Woods Financial Dashboard. Public commit charts and approved working-history volume are independent lenses, never summed. Private work reports contain dates/counts only; unclassified commits are not coding hours, quality or releases. Factual release/status fields remain project-owned, while priorities and these narrative judgments require deliberate review. See PORTFOLIO-AUDIT-2026-12-26.md for verified changes, reporting coverage and next work.",
   "use_this_page_for": [
     "Keep one durable portfolio-level mental model in the repo instead of in chat only.",
     "Separate factual project status from portfolio judgment, so the manifest exports can stay factual while priority and time-energy-value tradeoffs can change faster.",
@@ -167,6 +167,33 @@
         {
           "label": "Hub export handoff",
           "url": "AI-BRIEFING-EXPORT.md"
+        }
+      ]
+    },
+    "drive-auditor": {
+      "surface_class": "Standalone repo export",
+      "visibility": "Public code / private use on the owner's Mac",
+      "priority_now": "steady",
+      "energy": "medium",
+      "value": "high",
+      "time_horizon": "short",
+      "likely_current_work": "Fixing Google Drive sharing with the tool while its next actions are built. The exact version and commit come from the project's own manifest.",
+      "next_step": "Add own copies of files other people own and a private checklist for closing old accounts, then matching everything inside a folder to the folder's sharing.",
+      "quality_note": "Changes to Drive are tested against a stand-in for Google, never a real account. A matching export shows which code was published, not that every change has been proven on real files.",
+      "drift_note": "The project exports its status by hand after an approved update, so main can be ahead of this listing.",
+      "coordination_note": "Drive contents, file names, people and audit results are private and never belong in either repository. The project writes only drive-auditor.html and data/projects/drive-auditor.json here.",
+      "extra_links": [
+        {
+          "label": "Public code",
+          "url": "https://github.com/sgwoods/drive-auditor"
+        },
+        {
+          "label": "Privacy and safety",
+          "url": "https://github.com/sgwoods/drive-auditor/blob/main/docs/PRIVACY-AND-SAFETY.md"
+        },
+        {
+          "label": "Roadmap",
+          "url": "https://github.com/sgwoods/drive-auditor/blob/main/docs/ROADMAP.md"
         }
       ]
     },
