@@ -59,8 +59,8 @@ Current branch snapshot: `main`
 | [Aurora Galactica](aurora-galactica.html) | Standalone repo export | Public | Protect public surfaces | 1.4.2; 1.4.2 is user-approved for production from accepted beta5, after final production gates. The deployed lane build-info.json is the authority for current identity. Expert consistency remains limited. |
 | [Star Swarm](star-swarm.html) | Standalone repo / hosted build import | Public | Protect public surfaces | Build a916b29; Playable formation shooter and promptable content system; canonical architecture and roadmap remain in the source repository. |
 | [Windigo Portfolio Portal](confidential-project.html) | Private project summary | Private code and data / approved public summary | Private tracking | Private development; release not verified; Reviewable property operations and reconciliation |
-| [Financial Planner](financial-planner.html) | Private project summary | Private code and data / approved public summary | Private tracking | Private development; release not verified; Evidence-backed planning and explicit assumptions |
-| [Woods Financial Dashboard](woods-financial-dashboard.html) | Private project summary | Private code and data / approved public summary | Private tracking | Private development; release not verified; Source-faithful financial review with clear modeling assumptions |
+| [Financial Planner v0 (archived)](financial-planner.html) | Private project summary | Private code and data / approved public summary | Private tracking | v0 abandoned; private read-only archive; Woods Financial Dashboard |
+| [Woods Financial Dashboard](woods-financial-dashboard.html) | Private project summary | Private code and data / approved public summary | Private tracking | Continuing project; Financial Planner v0 archived; Unified financial information, source records and explicit planning assumptions |
 | [AI Dystopia Quotes](ai-dystopia-quotes.html) | Standalone repo export | Public | Steady advance | Active curation + publishing; Growing the approved canon and widening discovery |
 | [AI Briefing](ai-briefing.html) | Standalone repo export | Public code and publication / private operations | Protect public surfaces | v0.2.91-beta · edition 2026-12-27 + deep dive; Beta: aggressive fact checking before email and audio, wider source coverage; podcast listing after four green weeks. |
 | [PhD renovation project](phd-renovation.html) | Standalone repo export | Public | Steady advance | 1.0.0; Intake triage |
@@ -117,17 +117,17 @@ Current branch snapshot: `main`
 - Drift note: The previous October default-branch-only zero was a fixed historical window, not inactivity. Use the newly measured report's exact window and scope; local uncommitted work is separate and no release is inferred.
 - Public links: [Project page](confidential-project.html)
 
-### Financial Planner
+### Financial Planner v0 (archived)
 
 - Surface class: Private project summary
 - Visibility: Private code and data / approved public summary
 - Priority now: Private tracking
 - Time-energy-value: energy medium; value high; horizon ongoing
-- Current manifest state: Public status: Private development; release not verified. Scope: Evidence-backed planning and explicit assumptions. Visibility: Private code and data; approved summary only; Metadata checked: December 29, 2026 at 9:44 AM; Metadata freshness: Recorded metadata check; not a live repository check; Report basis: Owner-approved export; Default-branch commit date: December 28, 2026 at 11:21 AM; Release: Not verified; no release claimed; Reported default-branch activity: 1 commits; December 2, 2026 at 12:00 AM to December 29, 2026 at 9:44 AM; Activity scope: Fixed window; includes merges and all file types; excludes other branches and local edits.
-- Likely current work: Financial planning with explicit assumptions, source provenance, and review workflows. Current execution and release readiness need owner confirmation.
-- Next step: Keep the approved owner-side metadata and daily-volume report current; review runtime, tests and release policy privately. No financial records, assumptions or results may enter the public report.
+- Current manifest state: Project status: v0 abandoned; private read-only archive. Successor: Woods Financial Dashboard. Visibility: Private code and data; approved summary only; Metadata checked: December 29, 2026 at 2:46 PM; Metadata freshness: Recorded metadata check; not a live repository check; Report basis: Owner-approved export; Default-branch commit date: December 29, 2026 at 2:43 PM; Release: Not verified; no release claimed; Reported default-branch activity: 2 commits; December 2, 2026 at 12:00 AM to December 29, 2026 at 2:46 PM; Activity scope: Fixed window; includes merges and all file types; excludes other branches and local edits.
+- Likely current work: Historical reference only. Financial Planner v0 is abandoned and privately archived; continuing financial work belongs in Woods Financial Dashboard.
+- Next step: Retain the archived historical record and direct future financial updates to Woods Financial Dashboard. Keep financial evidence private.
 - Quality: High-level documentation describes structured planning and auditability. This hub review did not validate calculations or financial advice.
-- Coordination note: Separate from Woods Financial Dashboard and the rental-property portal. Owner-side reporting publishes approved counts/dates only; implementation and planning data remain private.
+- Coordination note: Archived predecessor of Woods Financial Dashboard. Preserve distinct historical reporting identities; Windigo remains a separate property-operations application.
 - Drift note: The October fixed-window count is historical, not a current work metric. Read the report's measured dates and scope; commit volume is not code-only work, hours, financial-data freshness or deployment.
 - Public links: [Project page](financial-planner.html)
 
@@ -137,11 +137,11 @@ Current branch snapshot: `main`
 - Visibility: Private code and data / approved public summary
 - Priority now: Private tracking
 - Time-energy-value: energy medium; value high; horizon ongoing
-- Current manifest state: Public status: Private development; release not verified. Scope: Source-faithful financial review with clear modeling assumptions. Visibility: Private code and data; approved summary only; Metadata checked: December 29, 2026 at 9:46 AM; Metadata freshness: Recorded metadata check; not a live repository check; Report basis: Owner-approved export; Default-branch commit date: December 28, 2026 at 6:21 PM; Release: Not verified; no release claimed; Reported default-branch activity: 156 commits; December 2, 2026 at 12:00 AM to December 29, 2026 at 9:46 AM; Activity scope: Fixed window; includes merges and all file types; excludes other branches and local edits.
-- Likely current work: Active local-first personal-finance review and reconciliation with source-faithful modeling and recovery discipline. The hub reports only approved aggregate work/status, never holdings, balances, private documents or application content.
+- Current manifest state: Project status: Continuing project; Financial Planner v0 archived. Scope: Unified financial information, source records and explicit planning assumptions. Visibility: Private code and data; approved summary only; Metadata checked: December 29, 2026 at 2:46 PM; Metadata freshness: Recorded metadata check; not a live repository check; Report basis: Owner-approved export; Default-branch commit date: December 29, 2026 at 2:41 PM; Release: Not verified; no release claimed; Reported default-branch activity: 164 commits; December 2, 2026 at 12:00 AM to December 29, 2026 at 2:46 PM; Activity scope: Fixed window; includes merges and all file types; excludes other branches and local edits.
+- Likely current work: Continuing unified financial workspace after incorporation of useful Financial Planner records and features. Detailed financial review stays private.
 - Next step: Maintain the owner-side metadata and daily-volume reporting, while the source owner privately validates reconciliation, recovery, current runtime and any release. Preserve unrelated local work; no public release is inferred.
 - Quality: This is a distinct personal-finance dashboard, not the rental portal. The hub has not validated its calculations or current data.
-- Coordination note: Keep this dashboard separate from Financial Planner and Windigo. Publish approved aggregate counts/dates only; private source identities, files, financial data and deployment addresses stay outside the hub.
+- Coordination note: Successor to archived Financial Planner v0. Windigo remains separate; private records and source details stay outside this public hub.
 - Drift note: The October default-branch date and zero-count window were stale metadata, not an absence of recent work. Refresh from a real private measurement and display all-branch volume separately from local uncommitted changes.
 - Public links: [Project page](woods-financial-dashboard.html)
 

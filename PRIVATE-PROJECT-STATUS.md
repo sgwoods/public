@@ -11,9 +11,13 @@ private project. Its existing identifier and URL stay stable.
 | Financial Planner | `data/projects/financial-planner.json` | `financial-planner.html` |
 | Woods Financial Dashboard | `data/projects/woods-financial-dashboard.json` | `woods-financial-dashboard.html` |
 
-These are three distinct applications. Do not consolidate their implementation,
-financial records, release lanes, or priorities. Only Windigo is the old generic
-confidential entry, as confirmed by the owner.
+These began as three distinct applications. On December 29, 2026, the owner
+completed the Financial Planner consolidation into Woods Financial Dashboard.
+Financial Planner v0 is an abandoned, private read-only historical archive; the
+Dashboard is the continuing financial workspace. Keep their reporting identities
+and historical activity distinct. Windigo remains a separate application and is
+the old generic confidential entry. This status change publishes no financial
+records and expands no private-project publication allowlist.
 
 ## What may be published
 

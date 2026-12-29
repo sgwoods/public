@@ -94,11 +94,11 @@
       "energy": "medium",
       "value": "high",
       "time_horizon": "ongoing",
-      "likely_current_work": "Financial planning with explicit assumptions, source provenance, and review workflows. Current execution and release readiness need owner confirmation.",
-      "next_step": "Keep the approved owner-side metadata and daily-volume report current; review runtime, tests and release policy privately. No financial records, assumptions or results may enter the public report.",
+      "likely_current_work": "Historical reference only. Financial Planner v0 is abandoned and privately archived; continuing financial work belongs in Woods Financial Dashboard.",
+      "next_step": "Retain the archived historical record and direct future financial updates to Woods Financial Dashboard. Keep financial evidence private.",
       "quality_note": "High-level documentation describes structured planning and auditability. This hub review did not validate calculations or financial advice.",
       "drift_note": "The October fixed-window count is historical, not a current work metric. Read the report's measured dates and scope; commit volume is not code-only work, hours, financial-data freshness or deployment.",
-      "coordination_note": "Separate from Woods Financial Dashboard and the rental-property portal. Owner-side reporting publishes approved counts/dates only; implementation and planning data remain private."
+      "coordination_note": "Archived predecessor of Woods Financial Dashboard. Preserve distinct historical reporting identities; Windigo remains a separate property-operations application."
     },
     "woods-financial-dashboard": {
       "surface_class": "Private project summary",
@@ -107,11 +107,11 @@
       "energy": "medium",
       "value": "high",
       "time_horizon": "ongoing",
-      "likely_current_work": "Active local-first personal-finance review and reconciliation with source-faithful modeling and recovery discipline. The hub reports only approved aggregate work/status, never holdings, balances, private documents or application content.",
+      "likely_current_work": "Continuing unified financial workspace after incorporation of useful Financial Planner records and features. Detailed financial review stays private.",
       "next_step": "Maintain the owner-side metadata and daily-volume reporting, while the source owner privately validates reconciliation, recovery, current runtime and any release. Preserve unrelated local work; no public release is inferred.",
       "quality_note": "This is a distinct personal-finance dashboard, not the rental portal. The hub has not validated its calculations or current data.",
       "drift_note": "The October default-branch date and zero-count window were stale metadata, not an absence of recent work. Refresh from a real private measurement and display all-branch volume separately from local uncommitted changes.",
-      "coordination_note": "Keep this dashboard separate from Financial Planner and Windigo. Publish approved aggregate counts/dates only; private source identities, files, financial data and deployment addresses stay outside the hub."
+      "coordination_note": "Successor to archived Financial Planner v0. Windigo remains separate; private records and source details stay outside this public hub."
     },
     "ai-dystopia-quotes": {
       "surface_class": "Standalone repo export",

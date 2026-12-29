@@ -1,19 +1,19 @@
 {
   "active": true,
   "dashboard_url": null,
-  "description": "Private financial-planning application with explicit assumptions, source provenance, and review workflows.",
-  "display_name": "Financial Planner",
+  "description": "Archived predecessor to Woods Financial Dashboard. Retained for historical reference; continuing work is in the Dashboard.",
+  "display_name": "Financial Planner v0 (archived)",
   "experience_url": null,
-  "focus_label": "Scope",
-  "focus_value": "Evidence-backed planning and explicit assumptions",
+  "focus_label": "Successor",
+  "focus_value": "Woods Financial Dashboard",
   "private_metadata": {
     "activity": {
-      "commit_count": 1,
-      "window_end": "2026-12-29T14:44:28.174517Z",
+      "commit_count": 2,
+      "window_end": "2026-12-29T19:46:02.186117Z",
       "window_start": "2026-12-02T05:00:00Z"
     },
-    "checked_at": "2026-12-29T14:44:31.861143Z",
-    "last_default_branch_commit_at": "2026-12-28T16:21:51Z",
+    "checked_at": "2026-12-29T19:46:06.036728Z",
+    "last_default_branch_commit_at": "2026-12-29T19:43:34Z",
     "release_version": null,
     "released_at": null,
     "report_basis": "Owner-approved export"
@@ -23,8 +23,8 @@
   "repo_pushed_at": null,
   "repo_url": null,
   "schema_version": "1.0",
-  "status_generated_at": "2026-12-29T14:44:31.861400Z",
-  "status_label": "Public status",
+  "status_generated_at": "2026-12-29T19:46:06.036995Z",
+  "status_label": "Project status",
   "status_sync": "private-summary-v1",
-  "status_value": "Private development; release not verified"
+  "status_value": "v0 abandoned; private read-only archive"
 }
