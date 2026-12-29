@@ -5366,13 +5366,13 @@
     "legacy_text": 807,
     "pdf": 45,
     "recording": 2,
-    "structured_data": 71,
+    "structured_data": 72,
     "text": 232
   },
   "handoff": "IMAC-CONTENT-HANDOFF.md",
   "human_overview": "CONTENT-INVENTORY.md",
-  "indexed_paths": 3299,
-  "input_files": 3294,
+  "indexed_paths": 3300,
+  "input_files": 3295,
   "operating_model": {
     "other_machines": "consume_approved_content_and_request_updates",
     "private_production": "maintainer_controlled_private_staging_only",
@@ -5387,10 +5387,10 @@
     "CONTENT-INVENTORY.md"
   ],
   "outputs_sha256": {
-    "CONTENT-INVENTORY.md": "b74576e045872d51db860b5fa7009e37ff09cf76e21a4128b1fcf0f3cc1e44a2",
-    "data/content/artifacts.jsonl": "e8fd99439eac2287dad1ed624acd852ec19683f91cd1458fd77b96cabd5223ac",
+    "CONTENT-INVENTORY.md": "645d1fbc5f7acc7a17b717bf53c0e14ce82d6da109ddda9e997bd442a40126cd",
+    "data/content/artifacts.jsonl": "dd2d499d7f6199be5e2966ca06f5a46acdc88ab2e68f1a73b7712e520ded309f",
     "data/content/sources.json": "29afeaf0d337e2276886f2b893216e0493f656c7410c55f557dc88bf9604b2c9",
-    "data/content/update-requests.json": "6142d16d788e94197710e9e891792269cd55d1c079e40bc0c3ffc660cf46c754"
+    "data/content/update-requests.json": "f5f6ed48b9a64ab871565641183147e3147614a110183483eee811a05275bf49"
   },
   "project_status_manifests": [
     "canberra-research/project-manifest.json",
@@ -5428,7 +5428,7 @@
   "schema_version": "1.0",
   "scope": "Every versioned regular file plus descriptors for the five generated inventory outputs; no ignored/untracked/private files or other repositories.",
   "source_records": 136,
-  "source_tree_sha256": "8597eb7ac38fa29dddfdbdb1b4d19b022a8a209406e3850101011a1f2837e4f1",
+  "source_tree_sha256": "8f975d696bd00c3f2a2d2658d5955af5806a571af07d5fdd126cb010ca91ae6e",
   "sources": "data/content/sources.json",
   "update_requests": "data/content/update-requests.json"
 }
