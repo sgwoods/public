@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-29T20:48:29.058395Z",
+  "checked_at": "2026-12-30T02:47:09.534054Z",
   "days": [
     {
       "automation": 0,
@@ -198,7 +198,7 @@
       "unclassified": 1
     }
   ],
-  "generated_at": "2026-12-29T20:48:32.061520Z",
+  "generated_at": "2026-12-30T02:47:12.943164Z",
   "project_id": "financial-planner",
   "report_basis": "owner-approved-export",
   "schema_version": "1.0",
