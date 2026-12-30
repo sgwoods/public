@@ -63,7 +63,7 @@ Current branch snapshot: `main`
 | [Woods Financial Dashboard](woods-financial-dashboard.html) | Private project summary | Private code and data / approved public summary | Private tracking | Continuing project; Financial Planner v0 archived; Unified financial information, source records and explicit planning assumptions |
 | [AI Dystopia Quotes](ai-dystopia-quotes.html) | Standalone repo export | Public | Steady advance | Active curation + publishing; Growing the approved canon and widening discovery |
 | [AI Briefing](ai-briefing.html) | Standalone repo export | Public code and publication / private operations | Protect public surfaces | v0.2.91-beta · edition 2026-12-27 + deep dive; Beta: aggressive fact checking before email and audio, wider source coverage; podcast listing after four green weeks. |
-| [Drive Auditor](drive-auditor.html) | Standalone repo export | Public code / private use on the owner's Mac | Steady advance | 0.1.036 · in use, still being built; Working through sharing problems worst first, on your own files and on what others share, without losing access to anything by accident. |
+| [Drive Auditor](drive-auditor.html) | Standalone repo export | Public code / private use on the owner's Mac | Steady advance | 0.9.001 beta · in use by its owner, not yet proven in every part; Working through sharing problems worst first, on your own files and on what others share, without losing access to anything by accident. |
 | [PhD renovation project](phd-renovation.html) | Standalone repo export | Public | Steady advance | 1.0.0; Intake triage |
 | [Masters of Mathematics renovation project](mmath-renovation.html) | Standalone repo export | Public | Protect public surfaces | 1.0.0-rc.1; Portability hardening and disciplined post-RC continuation |
 | [Steven Woods Public Record Project](https://sgwoods.github.io/public/steven-woods-research.html) | Shared-public archive subproject | Public | Steady advance | Active research archive; Text-first recovery, private Riddick transcription, and verified media attribution |
@@ -181,7 +181,7 @@ Current branch snapshot: `main`
 - Visibility: Public code / private use on the owner's Mac
 - Priority now: Steady advance
 - Time-energy-value: energy medium; value high; horizon short
-- Current manifest state: Current version: 0.1.036 · in use, still being built. Current focus: Working through sharing problems worst first, on your own files and on what others share, without losing access to anything by accident.. Snapshot source date: December 30, 2026.
+- Current manifest state: Current version: 0.9.001 beta · in use by its owner, not yet proven in every part. Current focus: Working through sharing problems worst first, on your own files and on what others share, without losing access to anything by accident.. Snapshot source date: December 30, 2026.
 - Likely current work: Fixing Google Drive sharing with the tool while its next actions are built. The exact version and commit come from the project's own manifest.
 - Next step: Add own copies of files other people own and a private checklist for closing old accounts, then matching everything inside a folder to the folder's sharing.
 - Quality: Changes to Drive are tested against a stand-in for Google, never a real account. A matching export shows which code was published, not that every change has been proven on real files.
