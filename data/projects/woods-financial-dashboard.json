@@ -9,10 +9,10 @@
   "private_metadata": {
     "activity": {
       "commit_count": 181,
-      "window_end": "2026-12-30T08:47:38.153828Z",
+      "window_end": "2026-12-30T14:55:16.325176Z",
       "window_start": "2026-12-03T05:00:00Z"
     },
-    "checked_at": "2026-12-30T08:47:42.226400Z",
+    "checked_at": "2026-12-30T14:55:20.736498Z",
     "last_default_branch_commit_at": "2026-12-30T00:22:39Z",
     "release_version": null,
     "released_at": null,
@@ -23,7 +23,7 @@
   "repo_pushed_at": null,
   "repo_url": null,
   "schema_version": "1.0",
-  "status_generated_at": "2026-12-30T08:47:42.226892Z",
+  "status_generated_at": "2026-12-30T14:55:20.736964Z",
   "status_label": "Project status",
   "status_sync": "private-summary-v1",
   "status_value": "Continuing project; Financial Planner v0 archived"

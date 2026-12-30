@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-30T08:47:38.153828Z",
+  "checked_at": "2026-12-30T14:55:16.325176Z",
   "days": [
     {
       "automation": 0,
@@ -198,7 +198,7 @@
       "unclassified": 0
     }
   ],
-  "generated_at": "2026-12-30T08:47:42.226892Z",
+  "generated_at": "2026-12-30T14:55:20.736964Z",
   "project_id": "woods-financial-dashboard",
   "report_basis": "owner-approved-export",
   "schema_version": "1.0",
