@@ -2554,13 +2554,6 @@
     },
     {
       "paths": [
-        "aurora-galactica.html",
-        "codex-test1.html"
-      ],
-      "sha256": "7d04acd79ba77a22ab7143fd4ec4ec8cad4a5510520b7b2ed60a270e07c1793c"
-    },
-    {
-      "paths": [
         "Spectra/Html/Courses/ee150/Fall96/Quiz/Current/ee150-quiz6.tex",
         "Spectra/Html/ee150/Quiz/Current/ee150-quiz6.tex"
       ],
@@ -3701,6 +3694,13 @@
         "Spectra/Html/ee150/Grades/Cumulative/fall96-all.txt1"
       ],
       "sha256": "b227fa7205c666374ec95c6976777f1c97617aa419f776458e11d5845e19ed7d"
+    },
+    {
+      "paths": [
+        "aurora-galactica.html",
+        "codex-test1.html"
+      ],
+      "sha256": "b25758a83ff0d7d1f8e8220546198efdce3182459958de949191b42dda56884e"
     },
     {
       "paths": [
@@ -5388,9 +5388,9 @@
   ],
   "outputs_sha256": {
     "CONTENT-INVENTORY.md": "afaaa1c3b1b568bf4c0da40599e6616790f9fac35e3f1cabe78f64d9eb853be5",
-    "data/content/artifacts.jsonl": "b88002ba9a64c621d0f3591553b6125076a5b9048afcbccf28911c9117cb5c5d",
+    "data/content/artifacts.jsonl": "34f71ff9bcb7f2a7db30d72cea0a611d17a95509d56971ddcd9a69a0f7594496",
     "data/content/sources.json": "a11d089ff600cc2748fdee424a651b5755ddd18a934defc66efaf002212f949d",
-    "data/content/update-requests.json": "fc0d3be419f8dabfc26da37bf29ee94f168cd2ebb9fcb6533a37a6b4893d1159"
+    "data/content/update-requests.json": "af4ad18da85a6202a5844c7ea0f9c755c556c0727375bff274a9e5596cce3598"
   },
   "project_status_manifests": [
     "canberra-research/project-manifest.json",
@@ -5428,7 +5428,7 @@
   "schema_version": "1.0",
   "scope": "Every versioned regular file plus descriptors for the five generated inventory outputs; no ignored/untracked/private files or other repositories.",
   "source_records": 136,
-  "source_tree_sha256": "f23774c6a5732ceb89e1d2de0acc97fd0ee9632390f8445a1e77c439a7d13041",
+  "source_tree_sha256": "6a85db4a445c625aeccc5ee0bf9ed5c8df5732d6167c8d40084cf072e5573322",
   "sources": "data/content/sources.json",
   "update_requests": "data/content/update-requests.json"
 }
