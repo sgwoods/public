@@ -56,7 +56,7 @@ Current branch snapshot: `main`
 
 | Project | Surface Class | Visibility | Priority | Current Manifest State |
 | --- | --- | --- | --- | --- |
-| [Aurora Galactica](aurora-galactica.html) | Standalone repo export | Public | Protect public surfaces | 1.4.2; 1.4.2 is user-approved for production from accepted beta5, after final production gates. The deployed lane build-info.json is the authority for current identity. Expert consistency remains limited. |
+| [Aurora Galactica](aurora-galactica.html) | Standalone repo export | Public | Protect public surfaces | 1.4.3; Verify production build 1384 and Platinum feedback delivery before announcing 1.4.3. |
 | [Star Swarm](star-swarm.html) | Standalone repo / hosted build import | Public | Protect public surfaces | Build a916b29; Playable formation shooter and promptable content system; canonical architecture and roadmap remain in the source repository. |
 | [Windigo Portfolio Portal](confidential-project.html) | Private project summary | Private code and data / approved public summary | Private tracking | Private development; release not verified; Reviewable property operations and reconciliation |
 | [Financial Planner v0 (archived)](financial-planner.html) | Private project summary | Private code and data / approved public summary | Private tracking | v0 abandoned; private read-only archive; Woods Financial Dashboard |
@@ -82,7 +82,7 @@ Current branch snapshot: `main`
 - Visibility: Public
 - Priority now: Protect public surfaces
 - Time-energy-value: energy medium; value high; horizon short
-- Current manifest state: Current release: 1.4.2. Current focus: 1.4.2 is user-approved for production from accepted beta5, after final production gates. The deployed lane build-info.json is the authority for current identity. Expert consistency remains limited.. Snapshot source date: October 24, 2026.
+- Current manifest state: Current release: 1.4.3. Current focus: Verify production build 1384 and Platinum feedback delivery before announcing 1.4.3.. Snapshot source date: December 30, 2026.
 - Likely current work: Production and development remain separate release lanes. December 26 verification found the production build matches the exported release, while public development includes later input/HUD, formation qualification and release-contract work.
 - Next step: On the owning machine, qualify the narrow-screen controls/accessibility and human-versus-automated movement contract. Reconcile the stale active-work note separately. Publish only after the source release gates; newer branch activity alone is not promotion.
 - Quality: This is the strongest product-style public surface in the suite, so small inconsistencies are disproportionately expensive.
