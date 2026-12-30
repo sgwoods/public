@@ -1,22 +1,15 @@
 {
   "schema_version": "1.0",
   "project_id": "drive-auditor",
-  "generated_at": "2026-12-29T22:21:05Z",
-  "checked_at": "2026-12-29T22:21:05Z",
+  "generated_at": "2026-12-30T16:28:08Z",
+  "checked_at": "2026-12-30T16:28:08Z",
   "timezone": "America/Toronto",
   "scope": "working-all-branches",
   "report_basis": "owner-approved-export",
   "uncommitted_work": "not_checked",
-  "window_start": "2026-12-02",
-  "window_end": "2026-12-30",
+  "window_start": "2026-12-03",
+  "window_end": "2026-12-31",
   "days": [
-    {
-      "date": "2026-12-02",
-      "development": 0,
-      "publication": 0,
-      "automation": 0,
-      "unclassified": 0
-    },
     {
       "date": "2026-12-03",
       "development": 0,
@@ -205,6 +198,13 @@
       "publication": 0,
       "automation": 0,
       "unclassified": 20
+    },
+    {
+      "date": "2026-12-30",
+      "development": 0,
+      "publication": 0,
+      "automation": 0,
+      "unclassified": 1
     }
   ]
 }
