@@ -7,14 +7,14 @@
   "repo_url": "https://github.com/sgwoods/Codex-Test1",
   "dashboard_url": "https://sgwoods.github.io/Aurora-Galactica/release-dashboard.html",
   "experience_url": "https://sgwoods.github.io/Aurora-Galactica/",
-  "repo_pushed_at": "2026-10-24T11:39:44-04:00",
-  "status_generated_at": "2026-10-26T18:39:16Z",
-  "source_build_label": "1.4.2+build.1218.sha.ea779a76",
-  "source_commit": "ea779a76aa761a3c34d679bd519e978bddee8cf8",
+  "repo_pushed_at": "2026-12-30T12:37:16-05:00",
+  "status_generated_at": "2026-12-30T20:35:04Z",
+  "source_build_label": "1.4.3+build.1384.sha.832a6301",
+  "source_commit": "832a6301e23dd0c58ee94b932e4a4d6195deb9ee",
   "source_template_sha": "88eb6c96f418",
-  "public_sync_generated_at": "2026-10-26T18:39:16Z",
+  "public_sync_generated_at": "2026-12-30T20:35:04Z",
   "status_label": "Current release",
-  "status_value": "1.4.2",
+  "status_value": "1.4.3",
   "focus_label": "Current focus",
-  "focus_value": "1.4.2 is user-approved for production from accepted beta5, after final production gates. The deployed lane build-info.json is the authority for current identity. Expert consistency remains limited."
+  "focus_value": "Verify production build 1384 and Platinum feedback delivery before announcing 1.4.3."
 }
