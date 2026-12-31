@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T08:58:29.079027Z",
+  "checked_at": "2026-12-31T14:58:30.660729Z",
   "days": [
     {
       "automation": 0,
@@ -198,7 +198,7 @@
       "unclassified": 0
     }
   ],
-  "generated_at": "2026-12-31T09:01:11.754749Z",
+  "generated_at": "2026-12-31T15:01:16.671484Z",
   "project_id": "aurora-galactica",
   "report_basis": "owner-approved-export",
   "schema_version": "1.0",
