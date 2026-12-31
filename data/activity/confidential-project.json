@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T15:01:16.686073Z",
+  "checked_at": "2026-12-31T21:02:23.396283Z",
   "days": [
     {
       "automation": 0,
@@ -195,10 +195,10 @@
       "date": "2026-12-31",
       "development": 0,
       "publication": 0,
-      "unclassified": 0
+      "unclassified": 5
     }
   ],
-  "generated_at": "2026-12-31T15:01:22.881345Z",
+  "generated_at": "2026-12-31T21:02:29.774486Z",
   "project_id": "confidential-project",
   "report_basis": "owner-approved-export",
   "schema_version": "1.0",
