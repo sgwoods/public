@@ -32,9 +32,10 @@
     <ul>
       <li><b>Finds what is shared.</b> It reads file details and sharing from Google Drive, then scores the risky files, such as those anyone with the link can edit.</li>
       <li><b>Lets you look at it your way.</b> Browse and search by folder, file, person, link or type, and gather related files into collections.</li>
-      <li><b>Says what to do first.</b> A Priority To Do list groups the problems, worst first, and recommends a fix for each. One risk score shows how much is left.</li>
+      <li><b>Says what to do first.</b> A Priority To Do list groups the problems, worst first, and recommends a fix for each. One risk score shows how much is left, including what other people's files may reveal about you or your family.</li>
       <li><b>Fixes sharing safely.</b> Turn off link sharing, and remove or lower a person's access, one file at a time or in bulk. Each change has a preview, an encrypted backup first, and a record afterwards.</li>
-      <li><b>Keeps hold of what matters.</b> Save your own copies of files other people own, and see what is yours inside an old folder before you let it go. Move your own files out of someone else's folder.</li>
+      <li><b>Keeps hold of what matters.</b> Save your own copies of files other people own, and see what is yours inside an old folder before you let it go. Exclude what must never be touched.</li>
+      <li><b>Helps you tidy up.</b> File loose files together, give folders better names with the date first, and move things into place, with a preview of who gains or loses access.</li>
       <li><b>Asks others nicely.</b> Save a locked request for someone who uses it too. They accept or decline each fix in their own account.</li>
       <li><b>Checks Dropbox too.</b> See what a Dropbox account shares, worst first. This part only reads.</li>
     </ul>
@@ -45,7 +46,7 @@
     <ul>
       <li>It runs only on your own Mac. There is no hosted version, so there is nothing to open from this page.</li>
       <li>It starts read-only. Changing anything needs a separate permission from Google that you choose to give.</li>
-      <li>It never downloads what is in your files. Previews go straight from Google to your browser.</li>
+      <li>It never keeps what is in your files. Previews go straight from Google to your browser. One small check, which you start yourself, reads up to 50 of your photos in memory and keeps only counts.</li>
       <li>Google and Dropbox sign-ins are kept in the macOS Keychain. The rest stays on your Mac, apart from encrypted backups in a folder you choose.</li>
     </ul>
   </section>
@@ -53,15 +54,15 @@
   <section class="panel">
     <h2>Current version</h2>
     <ul>
-      <li><b>0.9.047 beta</b>, public code commit <a href="https://github.com/sgwoods/drive-auditor/commit/56c525f0f648c9c1f58410653decb11d984bb276"><code>56c525f0f648</code></a> (2027-01-02T20:24:25Z)</li>
-      <li>A beta. Finding what is shared, turning off links and removing access have been used on a real Drive. Leaving other people's files, moving your own, requests between accounts, the Dropbox check and rebuilding from a backup have been tested only with made-up data. The <a href="https://github.com/sgwoods/drive-auditor/blob/main/docs/ROADMAP.md">roadmap</a> shows what works now and what 1.0 needs.</li>
-      <li>Status exported 2027-01-02T20:28:16Z</li>
+      <li><b>0.9.048 beta</b>, public code commit <a href="https://github.com/sgwoods/drive-auditor/commit/3cb9e0b491087ef86b24a0cbde48ba9db03a8fe4"><code>3cb9e0b49108</code></a> (2027-01-02T20:31:00Z)</li>
+      <li>A beta. Finding what is shared, turning off links, removing access, and moving and renaming your own things have been used on a real Drive. Leaving other people's files, requests between accounts, the Dropbox check and rebuilding from a backup have been tested only with made-up data. The <a href="https://github.com/sgwoods/drive-auditor/blob/main/docs/ROADMAP.md">roadmap</a> shows what works now and what 1.0 needs.</li>
+      <li>Status exported 2027-01-02T20:35:18Z</li>
     </ul>
   </section>
 
   <section class="panel" id="repository-freshness"
            data-project-freshness="drive-auditor"
-           data-source-commit="56c525f0f648c9c1f58410653decb11d984bb276"
+           data-source-commit="3cb9e0b491087ef86b24a0cbde48ba9db03a8fe4"
            data-source-dirty="false" aria-live="polite">
     <h2>Repository freshness</h2>
     <p>See <a href="index.html#repository-activity">the latest hub observation</a>.
