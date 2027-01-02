@@ -1,13 +1,6 @@
 {
-  "checked_at": "2027-01-02T03:14:07.698870Z",
+  "checked_at": "2027-01-02T09:16:04.857291Z",
   "days": [
-    {
-      "automation": 0,
-      "date": "2026-12-05",
-      "development": 0,
-      "publication": 0,
-      "unclassified": 0
-    },
     {
       "automation": 0,
       "date": "2026-12-06",
@@ -196,15 +189,22 @@
       "development": 0,
       "publication": 0,
       "unclassified": 0
+    },
+    {
+      "automation": 0,
+      "date": "2027-01-02",
+      "development": 0,
+      "publication": 0,
+      "unclassified": 0
     }
   ],
-  "generated_at": "2027-01-02T03:14:11.544454Z",
+  "generated_at": "2027-01-02T09:16:08.782347Z",
   "project_id": "ai-dystopia-quotes",
   "report_basis": "owner-approved-export",
   "schema_version": "1.0",
   "scope": "working-all-branches",
   "timezone": "America/Toronto",
   "uncommitted_work": "not_checked",
-  "window_end": "2027-01-02",
-  "window_start": "2026-12-05"
+  "window_end": "2027-01-03",
+  "window_start": "2026-12-06"
 }
